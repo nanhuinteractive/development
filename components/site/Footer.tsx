@@ -30,7 +30,6 @@ export default function Footer() {
           <Link href="/process">Our process</Link>
           <Link href="/guarantee">Our commitments</Link>
           <Link href="/standards">Build standards</Link>
-          <Link href="/portal">Client portal</Link>
           <Link href="/apps-site">Apps studio</Link>
         </div>
         <div className="n-footer-links">

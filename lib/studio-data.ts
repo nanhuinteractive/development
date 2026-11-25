@@ -21,7 +21,7 @@ export const projects: Project[] = [
   { slug: "calder-rowe", name: "Calder & Rowe", category: "Professional services", description: "Thoughtful information design for a legal practice concept.", visual: "editorial" },
   { slug: "apex", name: "Apex Performance Lab", category: "Wellness", description: "An energetic experience at the intersection of training and science.", visual: "fitness" },
   { slug: "solis", name: "Solis Dermatology", category: "Healthcare", description: "Balancing clinical clarity with a calm, human visual identity.", visual: "clinic" },
-  { slug: "client-portal", name: "Client workspace", category: "Digital products", description: "One considered space for milestones, feedback, and project delivery.", visual: "ops", label: "Studio product", demo: "/testing-portal" },
+  { slug: "client-portal", name: "Client workspace", category: "Digital products", description: "One considered space for milestones, feedback, and project delivery.", visual: "ops", label: "Studio concept" },
 ];
 export const services = [
   { title: "Strategy & direction", text: "Turn what makes your business valuable into a website people understand. Positioning, content structure, and a clear path to inquiry.", tags: ["Discovery", "Site architecture", "Content direction"] },
