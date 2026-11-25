@@ -31,7 +31,7 @@ export function Featured({ features }: { features: Feature[] }) {
             transition={{ duration: reduced ? 0 : 0.16 }}
           >
             <Link
-              href={"/" + item.slug + "/"}
+              href={"/portfolio/" + item.slug}
               aria-label={"Explore " + item.name}
             >
               <Photo
@@ -49,7 +49,7 @@ export function Featured({ features }: { features: Feature[] }) {
             {String(index + 1).padStart(2, "0")} /{" "}
             {String(features.length).padStart(2, "0")}
           </span>
-          <Link href={"/" + item.slug + "/"}>{item.name}</Link>
+          <Link href={"/portfolio/" + item.slug}>{item.name}</Link>
           <small>{item.sector}</small>
         </div>
         <div className={styles.featureArrows}>

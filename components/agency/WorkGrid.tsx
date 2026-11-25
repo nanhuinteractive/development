@@ -135,7 +135,7 @@ export function WorkGrid({
               transition={{ duration: 0.24, ease: "easeOut" }}
             >
               <Link
-                href={"/" + c.slug + "/"}
+                href={"/portfolio/" + c.slug}
                 className={styles.photoLink}
                 aria-label={"Explore " + c.name}
               >
@@ -151,7 +151,7 @@ export function WorkGrid({
                   <span>{c.locations}</span>
                 </div>
                 <h3>
-                  <Link href={"/" + c.slug + "/"}>{c.name}</Link>
+                  <Link href={"/portfolio/" + c.slug}>{c.name}</Link>
                 </h3>
                 <p>{c.summary}</p>
                 <Link href={c.toolPath} className={styles.studioLink}>
@@ -179,7 +179,7 @@ export function WorkGrid({
         )}
         {!directory && (
           <div className={styles.browse}>
-            <Link className={styles.outline} href="/projects/">
+            <Link className={styles.outline} href="/portfolio">
               Browse all 20 projects{" "}
               <span className="diagonal-arrow" aria-hidden="true" />
             </Link>

@@ -38,6 +38,13 @@ export const projects: Project[] = catalog.map((project) => ({
       href: "/portfolio" + a.href,
     })),
   })),
+  footGroups: project.footGroups.map((g) => ({
+    ...g,
+    links: g.links.map((link) => ({
+      ...link,
+      href: link.href.startsWith("/portfolio") ? link.href : "/portfolio" + link.href,
+    })),
+  })),
   guides: project.guides.map((guide) =>
     present<string | number | boolean>(guide),
   ),
