@@ -1,0 +1,182 @@
+[data-scope="pocket-orbit-home"] {
+  background: #1c2022;
+  color: #f6f2e6;
+}
+[data-scope="pocket-orbit-home"] .opening h1 {
+  color: #fcf3de;
+}
+[data-scope="pocket-orbit-home"] .opening img {
+  border-radius: 0;
+}
+[data-scope="pocket-orbit-home"] .contents article {
+  border-color: #b6a98f;
+}
+[data-scope="pocket-orbit-home"] .opening .go {
+  background: #ede6cb;
+  color: #222;
+}
+
+[data-scope="pocket-orbit-home"] .home-feature,
+[data-scope="pocket-orbit-home"] .home-notes {
+  width: min(92%, 1440px);
+  margin: 0 auto;
+  padding: clamp(30px, 4.5vw, 76px) 0;
+  border-top: 1px solid currentColor;
+}
+[data-scope="pocket-orbit-home"] .home-feature h2,
+[data-scope="pocket-orbit-home"] .home-notes h2 {
+  font:
+    500 clamp(2.1rem, 4vw, 4.4rem) / 1.06 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+  margin: 0 0 0.4em;
+}
+[data-scope="pocket-orbit-home"] .home-feature header,
+[data-scope="pocket-orbit-home"] .home-notes header {
+  max-width: 72ch;
+  display: block;
+  margin: 0 0 26px;
+}
+[data-scope="pocket-orbit-home"] .home-feature p,
+[data-scope="pocket-orbit-home"] .home-notes p {
+  max-width: 65ch;
+}
+[data-scope="pocket-orbit-home"] .home-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 3vw, 48px);
+}
+[data-scope="pocket-orbit-home"] .home-card {
+  padding: 18px 0;
+  border-top: 3px solid var(--tint, currentColor);
+}
+[data-scope="pocket-orbit-home"] .home-card h3,
+[data-scope="pocket-orbit-home"] .home-notes h3 {
+  font:
+    500 clamp(1.55rem, 2.45vw, 2.75rem) / 1.12 Georgia,
+    serif;
+  letter-spacing: -0.045em;
+  margin: 0.18em 0;
+}
+[data-scope="pocket-orbit-home"] .home-card small,
+[data-scope="pocket-orbit-home"] .home-notes small {
+  font: 0.85rem/1.5 monospace;
+}
+[data-scope="pocket-orbit-home"] .home-card p {
+  margin: 12px 0 19px;
+}
+[data-scope="pocket-orbit-home"] .home-card a,
+[data-scope="pocket-orbit-home"] .home-notes a {
+  font-weight: 650;
+  text-underline-offset: 0.25em;
+}
+[data-scope="pocket-orbit-home"] .home-notes {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: clamp(18px, 5vw, 80px);
+}
+[data-scope="pocket-orbit-home"] .home-notes dl {
+  margin: 0;
+}
+[data-scope="pocket-orbit-home"] .home-notes dt {
+  font-weight: bold;
+  margin-top: 1rem;
+}
+[data-scope="pocket-orbit-home"] .home-notes dt:first-child {
+  margin: 0;
+}
+[data-scope="pocket-orbit-home"] .home-notes dd {
+  margin: 3px 0 0;
+  max-width: 65ch;
+}
+[data-scope="pocket-orbit-home"] .home-notes details {
+  border-top: 1px solid;
+  padding: 12px 0;
+}
+[data-scope="pocket-orbit-home"] .home-notes summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+[data-scope="pocket-orbit-home"] .home-notes blockquote {
+  font: italic clamp(1.6rem, 3vw, 3rem) / 1.22 Georgia;
+  margin: 0;
+  padding: clamp(18px, 3vw, 42px);
+  background: #e9dfec;
+  color: #442c46;
+}
+[data-scope="pocket-orbit-home"] .home-notes .vignette {
+  padding: clamp(18px, 3vw, 42px);
+  background: #e6eff0;
+  color: #253940;
+}
+[data-scope="pocket-orbit-home"] .home-notes .vignette strong {
+  display: block;
+  font: 600 clamp(2rem, 4vw, 4rem) / 1.1 Arial;
+  margin: 0.2em 0;
+}
+[data-scope="pocket-orbit-home"] .home-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 16px;
+}
+[data-scope="pocket-orbit-home"] .home-card figure {
+  margin: 0;
+}
+[data-scope="pocket-orbit-home"] .home-feature table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 1rem;
+}
+[data-scope="pocket-orbit-home"] .home-feature th,
+[data-scope="pocket-orbit-home"] .home-feature td {
+  text-align: left;
+  vertical-align: top;
+  padding: 14px 8px;
+  border-bottom: 1px solid #849598;
+}
+[data-scope="pocket-orbit-home"] .home-feature .scroll-table {
+  overflow-x: auto;
+}
+[data-scope="pocket-orbit-home"] .home-feature th {
+  font-weight: bold;
+}
+[data-scope="pocket-orbit-home"] .home-feature td:first-child a {
+  font-weight: bold;
+}
+[data-scope="pocket-orbit-home"] .home-feature .utterance {
+  font:
+    italic 1.38rem/1.35 Georgia,
+    serif;
+}
+[data-scope="pocket-orbit-home"] .home-feature .script {
+  padding: clamp(15px, 2vw, 30px);
+  background: var(--sheet);
+  color: #302e29;
+  border: 0;
+}
+[data-scope="pocket-orbit-home"] .home-feature .script p {
+  margin: 0.5em 0;
+}
+[data-scope="pocket-orbit-home"] .home-feature .script details {
+  margin-top: 1em;
+}
+[data-scope="pocket-orbit-home"] .home-feature .script summary {
+  cursor: pointer;
+}
+[data-scope="pocket-orbit-home"] .contents {
+  padding-top: 1rem;
+}
+@media (max-width: 700px) {
+  [data-scope="pocket-orbit-home"] .home-cards,
+  [data-scope="pocket-orbit-home"] .home-notes {
+    grid-template-columns: 1fr;
+  }
+  [data-scope="pocket-orbit-home"] .home-feature th,
+  [data-scope="pocket-orbit-home"] .home-feature td {
+    padding: 10px 6px;
+  }
+  [data-scope="pocket-orbit-home"] .home-cards {
+    gap: 14px;
+  }
+}

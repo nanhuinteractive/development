@@ -1,0 +1,123 @@
+[data-scope="relay-cycle-home"] .opening h1 {
+  font-family: Arial, sans-serif;
+  font-weight: 750;
+}
+[data-scope="relay-cycle-home"] .opening img {
+  aspect-ratio: 1.23;
+}
+@media (min-width: 800px) {
+  [data-scope="relay-cycle-home"] .opening img {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  [data-scope="relay-cycle-home"] .opening > div {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
+[data-scope="relay-cycle-home"] .home-feature {
+  width: min(92%, 1440px);
+  margin: 0 auto clamp(48px, 6vw, 90px);
+}
+[data-scope="relay-cycle-home"] .home-feature h2,
+[data-scope="relay-cycle-home"] .home-feature h3 {
+  font-family: Georgia, serif;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  font-weight: 400;
+}
+[data-scope="relay-cycle-home"] .home-feature h2 {
+  font-size: clamp(2rem, 4.5vw, 4.6rem);
+  margin: 0.1em 0 0.35em;
+}
+[data-scope="relay-cycle-home"] .home-feature h3 {
+  font-size: clamp(1.45rem, 2.6vw, 2.6rem);
+  margin: 0.25em 0;
+}
+[data-scope="relay-cycle-home"] .home-feature p {
+  max-width: 64ch;
+  line-height: 1.57;
+}
+[data-scope="relay-cycle-home"] .home-feature a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+[data-scope="relay-cycle-home"] .home-feature .label {
+  display: block;
+  font: 500 0.9rem/1.4 monospace;
+  letter-spacing: 0.025em;
+}
+[data-scope="relay-cycle-home"] .home-feature .columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 3vw, 48px);
+}
+[data-scope="relay-cycle-home"] .home-feature .split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(22px, 5vw, 76px);
+}
+[data-scope="relay-cycle-home"] .home-feature .datum {
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+[data-scope="relay-cycle-home"] .home-feature .sheet {
+  padding: clamp(20px, 3vw, 42px);
+}
+[data-scope="relay-cycle-home"] .home-feature article p {
+  margin: 0.65em 0;
+}
+[data-scope="relay-cycle-home"] .home-feature h2 + p {
+  margin-top: 0.6em;
+  margin-bottom: 1.7em;
+}
+[data-scope="relay-cycle-home"] .home-feature dl {
+  margin: 0;
+}
+[data-scope="relay-cycle-home"] .home-feature dt {
+  font-weight: 700;
+  margin-top: 12px;
+}
+[data-scope="relay-cycle-home"] .home-feature dd {
+  margin: 3px 0 12px;
+}
+@media (max-width: 720px) {
+  [data-scope="relay-cycle-home"] .home-feature .columns,
+  [data-scope="relay-cycle-home"] .home-feature .split {
+    grid-template-columns: 1fr;
+  }
+  [data-scope="relay-cycle-home"] .home-feature .columns {
+    gap: 18px;
+  }
+}
+[data-scope="relay-cycle-home"] .technical {
+  padding: 16px 22px;
+  background: #e4eadc;
+}
+[data-scope="relay-cycle-home"] .technical dl {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  column-gap: 12px;
+}
+[data-scope="relay-cycle-home"] .technical dt,
+[data-scope="relay-cycle-home"] .technical dd {
+  padding: 9px 0;
+  border-bottom: 1px solid #bbc6ad;
+  margin: 0;
+}
+[data-scope="relay-cycle-home"] .rc-rides article:first-child {
+  background: #234737;
+  color: #f5f4de;
+}
+[data-scope="relay-cycle-home"] .rc-rides article:last-child {
+  background: #dbe5e7;
+  color: #233a43;
+}
+[data-scope="relay-cycle-home"] .rc-parts article {
+  border-top: 2px solid #35492c;
+  padding-top: 16px;
+}
+[data-scope="relay-cycle-home"] .rc-parts .datum {
+  font: 600 1.8rem/1.2 monospace;
+}

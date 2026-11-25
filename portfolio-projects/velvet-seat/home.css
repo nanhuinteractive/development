@@ -1,0 +1,149 @@
+[data-scope="velvet-seat-home"] .vh-primary,
+[data-scope="velvet-seat-home"] .vh-feature {
+  width: min(92%, 1440px);
+  margin: 0 auto clamp(44px, 6vw, 90px);
+}
+[data-scope="velvet-seat-home"] .vh-primary {
+  border-top: 2px solid currentColor;
+  padding-top: clamp(20px, 3.5vw, 46px);
+}
+[data-scope="velvet-seat-home"] .vh-head {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: end;
+  gap: 5%;
+  margin-bottom: 30px;
+}
+[data-scope="velvet-seat-home"] .vh-primary h2,
+[data-scope="velvet-seat-home"] .vh-feature h2 {
+  font:
+    400 clamp(2.25rem, 4.6vw, 5.25rem) / 1.02 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+  margin: 0.13em 0;
+}
+[data-scope="velvet-seat-home"] .vh-primary small,
+[data-scope="velvet-seat-home"] .vh-feature small {
+  font: 500 0.86rem/1.4 monospace;
+}
+[data-scope="velvet-seat-home"] .vh-head > p {
+  max-width: 54ch;
+  margin: 0;
+}
+[data-scope="velvet-seat-home"] .vh-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(15px, 2.4vw, 40px);
+}
+[data-scope="velvet-seat-home"] .vh-grid article {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  border-top: 1px solid currentColor;
+  padding: 22px 0 0;
+}
+[data-scope="velvet-seat-home"] .vh-grid h3,
+[data-scope="velvet-seat-home"] .vh-feature h3 {
+  font:
+    500 clamp(1.45rem, 2.3vw, 2.65rem) / 1.1 Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  margin: 8px 0;
+}
+[data-scope="velvet-seat-home"] .vh-grid p {
+  margin: 0 0 18px;
+  max-width: 55ch;
+}
+[data-scope="velvet-seat-home"] .vh-grid .vh-link {
+  margin-top: auto;
+}
+[data-scope="velvet-seat-home"] .vh-feature {
+  display: grid;
+  grid-template-columns: 0.94fr 1.1fr;
+  gap: 5%;
+  padding: clamp(23px, 4vw, 65px);
+  background: var(--vh-tint);
+  color: var(--vh-ink);
+}
+[data-scope="velvet-seat-home"] .vh-feature ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+[data-scope="velvet-seat-home"] .vh-feature li {
+  display: grid;
+  grid-template-columns: minmax(48px, auto) 1fr;
+  align-items: baseline;
+  gap: 20px;
+  border-top: 1px solid currentColor;
+  padding: 14px 0;
+}
+[data-scope="velvet-seat-home"] .vh-feature li > span {
+  font: 500 0.9rem/1.3 monospace;
+}
+[data-scope="velvet-seat-home"] .vh-feature li p {
+  margin: 0.3rem 0;
+}
+[data-scope="velvet-seat-home"] .vh-feature h3 {
+  font-size: 1.38rem;
+}
+[data-scope="velvet-seat-home"] .vh-feature .vh-link,
+[data-scope="velvet-seat-home"] .vh-grid .vh-link {
+  font-weight: 600;
+  text-underline-offset: 0.24em;
+}
+[data-scope="velvet-seat-home"] .vh-feature > div > p {
+  max-width: 40ch;
+}
+[data-scope="velvet-seat-home"] .vh-ridgeline .vh-grid article {
+  border-top: 4px double #44634b;
+}
+[data-scope="velvet-seat-home"] .vh-paper-moon .vh-grid article {
+  background: #332f4c;
+  border: 0;
+  border-radius: 14px;
+  padding: clamp(18px, 2.4vw, 34px);
+  color: #f4efda;
+}
+[data-scope="velvet-seat-home"] .vh-room-to-room .vh-primary h2,
+[data-scope="velvet-seat-home"] .vh-room-to-room .vh-grid h3,
+[data-scope="velvet-seat-home"] .vh-room-to-room .vh-feature h2 {
+  font-family: Arial, sans-serif;
+  font-weight: 750;
+}
+[data-scope="velvet-seat-home"] .vh-velvet-seat .vh-grid small {
+  color: #813644;
+}
+[data-scope="velvet-seat-home"] .vh-velvet-seat .vh-grid article {
+  border-top: 3px double #903b50;
+}
+[data-scope="velvet-seat-home"] .vh-room-to-room .vh-grid article {
+  border-left: 4px solid #ad613e;
+  border-top: 0;
+  padding: 4px 0 0 15px;
+}
+@media (max-width: 760px) {
+  [data-scope="velvet-seat-home"] .vh-head,
+  [data-scope="velvet-seat-home"] .vh-grid,
+  [data-scope="velvet-seat-home"] .vh-feature {
+    grid-template-columns: 1fr;
+  }
+  [data-scope="velvet-seat-home"] .vh-head {
+    gap: 12px;
+  }
+  [data-scope="velvet-seat-home"] .vh-feature {
+    gap: 20px;
+  }
+  [data-scope="velvet-seat-home"] .vh-grid {
+    gap: 22px;
+  }
+  [data-scope="velvet-seat-home"] .vh-grid article {
+    padding-top: 16px;
+  }
+  [data-scope="velvet-seat-home"] .vh-feature li {
+    gap: 12px;
+  }
+  [data-scope="velvet-seat-home"] .vh-head > p {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "/media/daybreak-roasters/collection-art.webp": {
+    "width": 840,
+    "height": 480,
+    "alt": ""
+  },
+  "/media/lexicon-lab/collection-art.webp": {
+    "width": 840,
+    "height": 480,
+    "alt": ""
+  },
+  "/media/parcel-pilot/collection-art.webp": {
+    "width": 840,
+    "height": 480,
+    "alt": ""
+  },
+  "/media/pawprint-house/collection-art.webp": {
+    "width": 840,
+    "height": 480,
+    "alt": ""
+  },
+  "/media/pocket-orbit/collection-art.webp": {
+    "width": 840,
+    "height": 480,
+    "alt": ""
+  },
+  "/media/press-proof/collection-art.webp": {
+    "width": 840,
+    "height": 480,
+    "alt": ""
+  },
+  "/media/velvet-seat/collection-art.webp": {
+    "width": 840,
+    "height": 480,
+    "alt": ""
+  },
+  "/media/kiln-club/studio-still-life.webp": {
+    "width": 1200,
+    "height": 810,
+    "alt": ""
+  },
+  "/media/lumen-form/studio.webp": {
+    "width": 1050,
+    "height": 740,
+    "alt": ""
+  },
+  "/media/counterform/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Cobalt and chartreuse specimen sheets with embossed books and metal letterpress sorts"
+  },
+  "/media/daybreak-roasters/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Coffee bowls, beans and cupping spoons on a sunlit roaster’s table"
+  },
+  "/media/kiln-club/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Hand-thrown ceramic vessels and shaping tools on a pottery workbench"
+  },
+  "/media/lexicon-lab/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Language notebook and illustrated conversation cards on a sunlit desk"
+  },
+  "/media/light-table/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "An amber product on a vermilion studio sweep with lighting flags and a bounce card"
+  },
+  "/media/light-table/still-01.webp": {
+    "width": 720,
+    "height": 490,
+    "alt": "Tall amber bottle beside cream and stone-coloured forms"
+  },
+  "/media/light-table/still-02.webp": {
+    "width": 720,
+    "height": 490,
+    "alt": "Travel-sized amber jar beside cylindrical studio props"
+  },
+  "/media/light-table/still-03.webp": {
+    "width": 720,
+    "height": 490,
+    "alt": "Burnt orange sphere on stacked green forms"
+  },
+  "/media/light-table/still-04.webp": {
+    "width": 720,
+    "height": 490,
+    "alt": "Two citrus forms raised on green platforms"
+  },
+  "/media/light-table/still-05.webp": {
+    "width": 720,
+    "height": 490,
+    "alt": "Dark teal fragrance vessel against a blue rectangular plinth"
+  },
+  "/media/light-table/still-06.webp": {
+    "width": 720,
+    "height": 490,
+    "alt": "Teal jar beside a sand-coloured counterweight"
+  },
+  "/media/lumen-form/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Brushed brass dome pendant lighting a walnut dining table"
+  },
+  "/media/night-frame/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Velvet seats and aisle lights in an intimate independent cinema"
+  },
+  "/media/paper-moon/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "A brass planetary orrery in a midnight-blue astronomy gallery"
+  },
+  "/media/parcel-pilot/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Kraft parcels moving through an orderly courier depot"
+  },
+  "/media/pawprint-house/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "A tawny shelter dog sitting in soft window light"
+  },
+  "/media/pocket-orbit/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "A courier spacecraft banking along glowing orbital lanes"
+  },
+  "/media/press-proof/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Tactile stationery stocks with a blind impression and gold foil detailing"
+  },
+  "/media/relay-cycle/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Forest-green steel city bicycle in a sunlit workshop"
+  },
+  "/media/ridgeline/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "A narrow path crossing a sunlit alpine ridge above layers of mist"
+  },
+  "/media/room-to-room/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Kraft moving cartons, packed books and a wooden chair in a sunlit apartment"
+  },
+  "/media/side-b/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "An amber-label vinyl record turning in a warmly lit listening room"
+  },
+  "/media/small-plot/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Terracotta herb planters and layered foliage on a compact balcony"
+  },
+  "/media/supper-script/dish-0.webp": {
+    "width": 900,
+    "height": 580,
+    "alt": "Tomato orzo with soft white beans"
+  },
+  "/media/supper-script/dish-1.webp": {
+    "width": 900,
+    "height": 580,
+    "alt": "Ginger chickpeas on couscous"
+  },
+  "/media/supper-script/dish-2.webp": {
+    "width": 900,
+    "height": 580,
+    "alt": "Green lentil and spinach skillet"
+  },
+  "/media/supper-script/dish-3.webp": {
+    "width": 900,
+    "height": 580,
+    "alt": "Pepper and egg breakfast rice"
+  },
+  "/media/supper-script/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Tomato orzo and white beans served in a stoneware bowl"
+  },
+  "/media/velvet-seat/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "A single lantern on a wooden stage framed by oxblood velvet curtains"
+  },
+  "/media/warp-weft/editorial.webp": {
+    "width": 1536,
+    "height": 1024,
+    "alt": "Wooden handloom with rust, cream and plum threads in a geometric textile"
+  }
+}

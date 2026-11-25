@@ -1,0 +1,3049 @@
+[
+  {
+    "slug": "lumen-form",
+    "name": "Lumen Form",
+    "sector": "Product design",
+    "locations": "Chicago & Copenhagen",
+    "summary": "Compare lamp silhouettes, finishes and light temperatures in a room preview, then save the specification.",
+    "business": "For lighting showrooms helping architects specify a fixture, finish and dimmer setting.",
+    "design": "atelier",
+    "brand": "#483e30",
+    "accent": "#eed1a7",
+    "hero": "Shape the evening.",
+    "lead": "A pendant changes the room twice: first as an object seen from the doorway, then as a pool of light on the table. Compare three shade geometries in one interior, and keep the studies you would like to specify.",
+    "photo": {
+      "src": "/media/lumen-form/editorial.webp",
+      "alt": "Brushed brass dome pendant lighting a walnut dining table"
+    },
+    "jump": "Compare two room studies",
+    "tool": "Room configurator",
+    "toolPath": "/lumen-form/experience/#room",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Room configurator"
+      },
+      {
+        "slug": "material-library",
+        "label": "Material library",
+        "title": "Metal in changing light.",
+        "intro": "Compare the surface treatment and the way it reads at a distance. Use these notes alongside a saved fixture study.",
+        "photo": {
+          "src": "/media/lumen-form/editorial.webp",
+          "alt": "Brass pendant suspended above a walnut dining table"
+        },
+        "actions": [
+          {
+            "label": "Compare the finishes",
+            "href": "/lumen-form/experience/#room"
+          }
+        ]
+      },
+      {
+        "slug": "room-briefs",
+        "label": "Room briefs",
+        "title": "Two tables, two pools of light.",
+        "intro": "Two imagined dining interiors make the fixture choices concrete. Follow the table dimensions, finish and evening use before opening the room preview.",
+        "photo": {
+          "src": "/media/lumen-form/editorial.webp",
+          "alt": "Brass pendant suspended above a walnut dining table"
+        },
+        "actions": [
+          {
+            "label": "Open the room study",
+            "href": "/lumen-form/experience/#room"
+          }
+        ]
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Lighting schedule"
+      }
+    ],
+    "note": "Architectural lighting atelier",
+    "strap": "Study the pendant above the table. Compare the spread of light, surface finish and evening setting.",
+    "footnote": "Arc 46 · Spire 32 · Reed 38",
+    "footGroups": [
+      {
+        "title": "Specify a fixture",
+        "links": [
+          {
+            "label": "Room configurator",
+            "href": "/lumen-form/experience/"
+          },
+          {
+            "label": "Lighting schedule",
+            "href": "/lumen-form/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Room and material studies",
+        "links": [
+          {
+            "label": "Material library",
+            "href": "/lumen-form/material-library/"
+          },
+          {
+            "label": "Room briefs",
+            "href": "/lumen-form/room-briefs/"
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "model": "0",
+        "finish": "Brushed brass",
+        "warm": "2400",
+        "dim": "60"
+      },
+      {
+        "model": "1",
+        "finish": "Chalk",
+        "warm": "3000",
+        "dim": "90"
+      },
+      {
+        "model": "2",
+        "finish": "Graphite",
+        "warm": "2700",
+        "dim": "70"
+      }
+    ],
+    "namedGuides": {
+      "dinner": 0,
+      "breakfast": 1
+    },
+    "related": [
+      {
+        "name": "Material library",
+        "summary": "Compare the surface treatment and the way it reads at a distance. Use these notes alongside a saved fixture study.",
+        "href": "/lumen-form/material-library/"
+      },
+      {
+        "name": "Room briefs",
+        "summary": "Two imagined dining interiors make the fixture choices concrete. Follow the table dimensions, finish and evening use before opening the room preview.",
+        "href": "/lumen-form/room-briefs/"
+      },
+      {
+        "name": "Lighting schedule",
+        "summary": "Build a fixture brief that another designer can reproduce. Compare two room studies at the same time of day before signing off the preferred finish.",
+        "href": "/lumen-form/fieldbook/"
+      }
+    ],
+    "group": "Configure & shop",
+    "latest": true,
+    "cover": "/media/lumen-form/editorial.webp",
+    "worksheet": {
+      "label": "Lighting schedule",
+      "intro": "Build a fixture brief that another designer can reproduce. Compare two room studies at the same time of day before signing off the preferred finish.",
+      "prompts": [
+        {
+          "name": "Room and surface",
+          "hint": "Note the table shape, surface material and the activity beneath the fixture."
+        },
+        {
+          "name": "Fixture specification",
+          "hint": "Record the model, finish, colour temperature and dimmer level."
+        },
+        {
+          "name": "Alternate study",
+          "hint": "Change one setting. What happens to the brightest area and the shade silhouette?"
+        },
+        {
+          "name": "Chosen configuration",
+          "hint": "Record the final study and the detail you would check in a physical sample."
+        }
+      ]
+    },
+    "toolIntro": "Compare lamp silhouettes, finishes and light temperatures in a room preview, then save the specification.",
+    "toolAnchors": [
+      "announce",
+      "catalog",
+      "collection",
+      "count",
+      "dim",
+      "dimval",
+      "finish",
+      "guide-heading",
+      "lamp",
+      "model",
+      "print",
+      "room",
+      "save",
+      "saved",
+      "scene",
+      "scenecap",
+      "warm"
+    ]
+  },
+  {
+    "slug": "pocket-orbit",
+    "name": "Pocket Orbit",
+    "sector": "Game development",
+    "locations": "Seattle & Barcelona",
+    "summary": "Explore three mobile game pitches, then try a playable arcade prototype and chase a higher score.",
+    "business": "For game studios giving publishers a playable prototype and a practical review brief.",
+    "design": "culture",
+    "brand": "#302345",
+    "accent": "#dbea8d",
+    "hero": "Play in small orbits.",
+    "lead": "A three-lane courier run, a paper city and a garden of mirrors. Explore the studio’s mobile game slate, then put the arcade prototype through two thirty-second playtests.",
+    "photo": {
+      "src": "/media/pocket-orbit/editorial.webp",
+      "alt": "A courier spacecraft banking along glowing orbital lanes"
+    },
+    "jump": "Compare two publisher reviews",
+    "tool": "Playable arcade",
+    "toolPath": "/pocket-orbit/experience/#play",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Playable arcade"
+      },
+      {
+        "slug": "playtest-lab",
+        "label": "Playtest lab",
+        "title": "One run, one observation.",
+        "intro": "Use this short test protocol with Comet Courier. Keep your observation about the player’s decision separate from the final score.",
+        "photo": {
+          "src": "/media/pocket-orbit/editorial.webp",
+          "alt": "Comet Courier spacecraft following luminous orbital trails"
+        },
+        "actions": [
+          {
+            "label": "Start a playtest",
+            "href": "/pocket-orbit/experience/#play"
+          }
+        ]
+      },
+      {
+        "slug": "publisher-room",
+        "label": "Publisher room",
+        "title": "Three pitches on the table.",
+        "intro": "A playable arcade loop and two concept pitches for an acquisition conversation. Each brief identifies the question a publisher can evaluate next.",
+        "photo": {
+          "src": "/media/pocket-orbit/editorial.webp",
+          "alt": "Comet Courier spacecraft following luminous orbital trails"
+        },
+        "actions": [
+          {
+            "label": "Try the playable prototype",
+            "href": "/pocket-orbit/experience/#play"
+          }
+        ]
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Prototype scorecard"
+      }
+    ],
+    "note": "Independent mobile game studio",
+    "strap": "One playable arcade prototype and two puzzle pitches for a publisher’s first look.",
+    "footnote": "Comet Courier · Fold District · Moss Signal",
+    "footGroups": [
+      {
+        "title": "Play and evaluate",
+        "links": [
+          {
+            "label": "Playable arcade",
+            "href": "/pocket-orbit/experience/"
+          },
+          {
+            "label": "Prototype scorecard",
+            "href": "/pocket-orbit/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "For publishers",
+        "links": [
+          {
+            "label": "Playtest lab",
+            "href": "/pocket-orbit/playtest-lab/"
+          },
+          {
+            "label": "Publisher room",
+            "href": "/pocket-orbit/publisher-room/"
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "@": "play"
+      },
+      {
+        "@": "pitch-fold"
+      },
+      {
+        "@": "pitch-moss"
+      }
+    ],
+    "namedGuides": {
+      "fold": 1
+    },
+    "related": [
+      {
+        "name": "Playtest lab",
+        "summary": "Use this short test protocol with Comet Courier. Keep your observation about the player’s decision separate from the final score.",
+        "href": "/pocket-orbit/playtest-lab/"
+      },
+      {
+        "name": "Publisher room",
+        "summary": "A playable arcade loop and two concept pitches for an acquisition conversation. Each brief identifies the question a publisher can evaluate next.",
+        "href": "/pocket-orbit/publisher-room/"
+      },
+      {
+        "name": "Prototype scorecard",
+        "summary": "Run the same thirty-second prototype twice. Separate what the player does without prompting from what becomes clear only after a retry.",
+        "href": "/pocket-orbit/fieldbook/"
+      }
+    ],
+    "group": "Play & learn",
+    "latest": true,
+    "cover": "/media/pocket-orbit/editorial.webp",
+    "worksheet": {
+      "label": "Prototype scorecard",
+      "intro": "Run the same thirty-second prototype twice. Separate what the player does without prompting from what becomes clear only after a retry.",
+      "prompts": [
+        {
+          "name": "Session brief",
+          "hint": "Define the control scheme and one question about the first run."
+        },
+        {
+          "name": "First attempt",
+          "hint": "Record first input, first lane change and the moment the player understands a pickup."
+        },
+        {
+          "name": "Replay",
+          "hint": "What changes on the second run: route choice, reaction time or willingness to take risks?"
+        },
+        {
+          "name": "Next build",
+          "hint": "Write one change you would test and the observable result that would justify keeping it."
+        }
+      ]
+    },
+    "toolIntro": "Explore three mobile game pitches, then try a playable arcade prototype and chase a higher score.",
+    "toolAnchors": [
+      "best",
+      "guide-heading",
+      "left",
+      "lineup",
+      "pause",
+      "pitch-fold",
+      "pitch-moss",
+      "play",
+      "right",
+      "score",
+      "start",
+      "state",
+      "surface",
+      "time"
+    ]
+  },
+  {
+    "slug": "press-proof",
+    "name": "Press Proof",
+    "sector": "Print production",
+    "locations": "Portland & Antwerp",
+    "summary": "Pair paper stock with ink and foil, preview the stationery and price a print run.",
+    "business": "For print studios preparing stationery proofs and explaining production estimates.",
+    "design": "atelier",
+    "brand": "#3e4333",
+    "accent": "#eddaaf",
+    "hero": "Ink meets impression.",
+    "lead": "Build an 85 × 55 mm calling card from the paper up. At the proofing desk you can set the copy, compare the ink against three stocks, and see what a separate foil pass adds to the print run.",
+    "photo": {
+      "src": "/media/press-proof/editorial.webp",
+      "alt": "Tactile stationery stocks with a blind impression and gold foil detailing"
+    },
+    "jump": "Inspect two print proofs",
+    "tool": "Proofing desk",
+    "toolPath": "/press-proof/experience/#workbench",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Proofing desk"
+      },
+      {
+        "slug": "edition-room",
+        "label": "Edition room",
+        "title": "Two identities on paper",
+        "intro": "Two imagined commissions explore how the same press can serve a West Coast design practice and a European independent gallery. Choose either brief to open an editable production proof.",
+        "photo": {
+          "src": "/media/press-proof/editorial.webp",
+          "alt": "Stationery atelier editorial study"
+        },
+        "actions": []
+      },
+      {
+        "slug": "press-notes",
+        "label": "Press notes",
+        "title": "From proof to impression",
+        "intro": "Three decisions shape a calling card long before the sheets reach the press. Use this production guide when reviewing your digital specification.",
+        "photo": {
+          "src": "/media/press-proof/editorial.webp",
+          "alt": "Stationery atelier editorial study"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Print handoff"
+      }
+    ],
+    "note": "Independent stationery press",
+    "strap": "Take a name, an ink and a sheet of paper through the proofing desk to a costed print specification.",
+    "footnote": "Illustrative estimates in euros",
+    "footGroups": [
+      {
+        "title": "Proof a print run",
+        "links": [
+          {
+            "label": "Proofing desk",
+            "href": "/press-proof/experience/"
+          },
+          {
+            "label": "Print handoff",
+            "href": "/press-proof/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Paper and production",
+        "links": [
+          {
+            "label": "Edition room",
+            "href": "/press-proof/edition-room/"
+          },
+          {
+            "label": "Press notes",
+            "href": "/press-proof/press-notes/"
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "stock": "ivory",
+        "ink": "pine",
+        "foil": "none",
+        "qty": "100"
+      },
+      {
+        "stock": "clay",
+        "ink": "umber",
+        "foil": "copper",
+        "qty": "50"
+      },
+      {
+        "stock": "sage",
+        "ink": "carbon",
+        "foil": "none",
+        "qty": "250"
+      }
+    ],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Edition room",
+        "summary": "Two imagined commissions explore how the same press can serve a West Coast design practice and a European independent gallery. Choose either brief to open an editable production proof.",
+        "href": "/press-proof/edition-room/"
+      },
+      {
+        "name": "Press notes",
+        "summary": "Three decisions shape a calling card long before the sheets reach the press. Use this production guide when reviewing your digital specification.",
+        "href": "/press-proof/press-notes/"
+      },
+      {
+        "name": "Print handoff",
+        "summary": "Prepare a press-ready conversation around one calling card. Copy the specification from the proofing desk, then record the details that a screen preview cannot settle.",
+        "href": "/press-proof/fieldbook/"
+      }
+    ],
+    "group": "Configure & shop",
+    "latest": true,
+    "cover": "/media/press-proof/editorial.webp",
+    "worksheet": {
+      "label": "Print handoff",
+      "intro": "Prepare a press-ready conversation around one calling card. Copy the specification from the proofing desk, then record the details that a screen preview cannot settle.",
+      "prompts": [
+        {
+          "name": "Final copy",
+          "hint": "Enter the exact display name, descriptor and any accented characters."
+        },
+        {
+          "name": "Materials",
+          "hint": "Record paper stock, ink, foil choice and quantity from the proof."
+        },
+        {
+          "name": "Cost comparison",
+          "hint": "Compare two print runs and note which setup charges stay fixed."
+        },
+        {
+          "name": "Physical proof request",
+          "hint": "Specify the edge, impression or foil detail to inspect before the run."
+        }
+      ]
+    },
+    "toolIntro": "Pair paper stock with ink and foil, preview the stationery and price a print run.",
+    "toolAnchors": [
+      "foil",
+      "guide-heading",
+      "ink",
+      "line",
+      "name",
+      "previewLine",
+      "previewName",
+      "proof",
+      "qty",
+      "quote",
+      "stock",
+      "stocks",
+      "summary",
+      "symbol",
+      "workbench"
+    ]
+  },
+  {
+    "slug": "velvet-seat",
+    "name": "Velvet Seat",
+    "sector": "Performing arts",
+    "locations": "Dublin",
+    "summary": "Read the playbill, choose a performance and select seats together on the theatre map.",
+    "business": "For venues helping parties choose a view, a performance and a ticket total.",
+    "design": "culture",
+    "brand": "#502334",
+    "accent": "#efd097",
+    "hero": "Velvet Seat.",
+    "lead": "In our twenty-four-seat Dublin playhouse, the front row can see the brush touch the canvas. Spend a December evening with a harbour keeper, an argumentative family or a sign painter with a secret.",
+    "photo": {
+      "src": "/media/velvet-seat/editorial.webp",
+      "alt": "A single lantern on a wooden stage framed by oxblood velvet curtains"
+    },
+    "jump": "Compare two theatre outings",
+    "tool": "Box office",
+    "toolPath": "/velvet-seat/experience/#tickets",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Box office"
+      },
+      {
+        "slug": "season-journal",
+        "label": "Season journal",
+        "title": "Inside the winter season.",
+        "intro": "Three productions share a twenty-four-seat Dublin playhouse in December 2026. Each programme note offers a way into the staging before you choose a performance.",
+        "photo": {
+          "src": "/media/velvet-seat/editorial.webp",
+          "alt": "A theatre stage framed by velvet curtains"
+        },
+        "actions": []
+      },
+      {
+        "slug": "visit",
+        "label": "Plan your visit",
+        "title": "An evening at the house.",
+        "intro": "The sample box office keeps times in Dublin local time and prices in euros. All three productions share the same four-row seating plan.",
+        "photo": {
+          "src": "/media/velvet-seat/editorial.webp",
+          "alt": "A theatre stage framed by velvet curtains"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Evening planner"
+      }
+    ],
+    "note": "Dublin repertory theatre",
+    "strap": "Read the playbill, choose a performance and find seats together in the twenty-four-seat house.",
+    "footnote": "Dublin local time · Sample ticket prices in euros",
+    "footGroups": [
+      {
+        "title": "At the box office",
+        "links": [
+          {
+            "label": "Box office",
+            "href": "/velvet-seat/experience/"
+          },
+          {
+            "label": "Evening planner",
+            "href": "/velvet-seat/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Before the curtain",
+        "links": [
+          {
+            "label": "Season journal",
+            "href": "/velvet-seat/season-journal/"
+          },
+          {
+            "label": "Plan your visit",
+            "href": "/velvet-seat/visit/"
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "production": "0"
+      },
+      {
+        "production": "1"
+      },
+      {
+        "production": "2"
+      }
+    ],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Season journal",
+        "summary": "Three productions share a twenty-four-seat Dublin playhouse in December 2026. Each programme note offers a way into the staging before you choose a performance.",
+        "href": "/velvet-seat/season-journal/"
+      },
+      {
+        "name": "Plan your visit",
+        "summary": "The sample box office keeps times in Dublin local time and prices in euros. All three productions share the same four-row seating plan.",
+        "href": "/velvet-seat/visit/"
+      },
+      {
+        "name": "Evening planner",
+        "summary": "Organise a visit to the Dublin repertory season. Compare the running time, interval and seat grouping before reviewing the sample booking.",
+        "href": "/velvet-seat/fieldbook/"
+      }
+    ],
+    "group": "Book & plan",
+    "latest": true,
+    "cover": "/media/velvet-seat/editorial.webp",
+    "worksheet": {
+      "label": "Evening planner",
+      "intro": "Organise a visit to the Dublin repertory season. Compare the running time, interval and seat grouping before reviewing the sample booking.",
+      "prompts": [
+        {
+          "name": "Production and date",
+          "hint": "Choose a play and copy its performance date and Dublin local time."
+        },
+        {
+          "name": "Party and seats",
+          "hint": "Record the preferred seats and an alternative grouping from the map."
+        },
+        {
+          "name": "Timing",
+          "hint": "Note the running time and whether the production includes an interval."
+        },
+        {
+          "name": "Ticket review",
+          "hint": "Copy the euro total and the ticket bands shown before confirmation."
+        }
+      ]
+    },
+    "toolIntro": "Read the playbill, choose a performance and select seats together on the theatre map.",
+    "toolAnchors": [
+      "confirm",
+      "dialog",
+      "edit",
+      "guide-heading",
+      "performance",
+      "production",
+      "receipt",
+      "review",
+      "season",
+      "seats",
+      "shows",
+      "summary",
+      "tickets",
+      "total"
+    ]
+  },
+  {
+    "slug": "daybreak-roasters",
+    "name": "Daybreak Roasters",
+    "sector": "Coffee subscriptions",
+    "locations": "Brooklyn & Copenhagen",
+    "summary": "Compare tasting notes and assemble a recurring coffee delivery around your preferences.",
+    "business": "For subscription retailers explaining box contents, shipping and delivery cadence.",
+    "design": "journal",
+    "brand": "#573120",
+    "accent": "#ffcf80",
+    "hero": "Good mornings.",
+    "lead": "A Brooklyn coffee shelf for the way you actually brew. Choose from six lots in 250 g bags, compare two cups side by side, then decide how often you would like a fresh box.",
+    "photo": {
+      "src": "/media/daybreak-roasters/editorial.webp",
+      "alt": "Coffee bowls, beans and cupping spoons on a sunlit roaster’s table"
+    },
+    "jump": "Compare two sample boxes",
+    "tool": "Coffee club",
+    "toolPath": "/daybreak-roasters/experience/#club",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Coffee club"
+      },
+      {
+        "slug": "brew-journal",
+        "label": "Brew journal",
+        "title": "A morning, two ways",
+        "intro": "Two sample brew cards for the 250 g / 8.8 oz bag. Start with the quantities below and change one variable on the next cup.",
+        "photo": {
+          "src": "/media/daybreak-roasters/editorial.webp",
+          "alt": "Brooklyn coffee club editorial study"
+        },
+        "actions": []
+      },
+      {
+        "slug": "origin-shelf",
+        "label": "Origin shelf",
+        "title": "The coffees, by origin",
+        "intro": "A Brooklyn subscription shelf built around six sample lots. Read across the flight by roast, then take the comparison to the bean shelf.",
+        "photo": {
+          "src": "/media/daybreak-roasters/editorial.webp",
+          "alt": "Brooklyn coffee club editorial study"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Tasting notebook"
+      }
+    ],
+    "note": "Brooklyn coffee club",
+    "strap": "Choose by roast and tasting notes, then build a box around your own brewing rhythm.",
+    "footnote": "Sample subscription prices in USD",
+    "footGroups": [
+      {
+        "title": "The coffee club",
+        "links": [
+          {
+            "label": "Coffee club",
+            "href": "/daybreak-roasters/experience/"
+          },
+          {
+            "label": "Tasting notebook",
+            "href": "/daybreak-roasters/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "From bean to cup",
+        "links": [
+          {
+            "label": "Brew journal",
+            "href": "/daybreak-roasters/brew-journal/"
+          },
+          {
+            "label": "Origin shelf",
+            "href": "/daybreak-roasters/origin-shelf/"
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "filter": "Light"
+      },
+      {
+        "filter": "Medium"
+      },
+      {
+        "filter": "Dark"
+      }
+    ],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Brew journal",
+        "summary": "Two sample brew cards for the 250 g / 8.8 oz bag. Start with the quantities below and change one variable on the next cup.",
+        "href": "/daybreak-roasters/brew-journal/"
+      },
+      {
+        "name": "Origin shelf",
+        "summary": "A Brooklyn subscription shelf built around six sample lots. Read across the flight by roast, then take the comparison to the bean shelf.",
+        "href": "/daybreak-roasters/origin-shelf/"
+      },
+      {
+        "name": "Tasting notebook",
+        "summary": "Compare two coffees with the same brew method. Keeping the preparation steady helps you decide whether the roast, texture or finish should shape your next box.",
+        "href": "/daybreak-roasters/fieldbook/"
+      }
+    ],
+    "group": "Configure & shop",
+    "latest": true,
+    "cover": "/media/daybreak-roasters/editorial.webp",
+    "worksheet": {
+      "label": "Tasting notebook",
+      "intro": "Compare two coffees with the same brew method. Keeping the preparation steady helps you decide whether the roast, texture or finish should shape your next box.",
+      "prompts": [
+        {
+          "name": "Coffee pair",
+          "hint": "Choose two sample lots and record their roast profiles."
+        },
+        {
+          "name": "Preparation",
+          "hint": "Record grind, dose, water quantity and the method used for both cups."
+        },
+        {
+          "name": "Cooling comparison",
+          "hint": "Describe each cup when hot and again as it cools. Which note stays with you?"
+        },
+        {
+          "name": "Next delivery",
+          "hint": "Record bag count, grind and delivery frequency for the box you would try."
+        }
+      ]
+    },
+    "toolIntro": "Compare tasting notes and assemble a recurring coffee delivery around your preferences.",
+    "toolAnchors": [
+      "beans",
+      "bill",
+      "catalog",
+      "club",
+      "confirm",
+      "confirmation",
+      "feedback",
+      "filter",
+      "grind",
+      "guide-heading",
+      "interval",
+      "items"
+    ]
+  },
+  {
+    "slug": "light-table",
+    "name": "Light Table",
+    "sector": "Commercial photography",
+    "locations": "New York & Milan",
+    "summary": "Explore studio case studies and shortlist frames in a client proofing gallery.",
+    "business": "For photographers collecting a precise client edit and a printable shot shortlist.",
+    "design": "atelier",
+    "brand": "#292928",
+    "accent": "#f5c297",
+    "hero": "Objects in good light.",
+    "lead": "A still-life shoot begins with where the image will live. Compare six frames across packaging, editorial and fragrance commissions, then assemble a contact sheet for your own edit.",
+    "photo": {
+      "src": "/media/light-table/editorial.webp",
+      "alt": "An amber product on a vermilion studio sweep with lighting flags and a bounce card"
+    },
+    "jump": "Compare two client edits",
+    "tool": "Client proof room",
+    "toolPath": "/light-table/experience/#proof",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Client proof room"
+      },
+      {
+        "slug": "commission-book",
+        "label": "Commission book",
+        "title": "A brief behind each frame.",
+        "intro": "Three fictional briefs show how shot requirements change between a product page, an editorial spread and a fragrance launch.",
+        "photo": {
+          "src": "/media/light-table/still-01.webp",
+          "alt": "Amber glass vessel in a warm studio still life"
+        },
+        "actions": [
+          {
+            "label": "Open the client proof room",
+            "href": "/light-table/experience/#proof"
+          }
+        ]
+      },
+      {
+        "slug": "production-guide",
+        "label": "Production guide",
+        "title": "From brief to image edit.",
+        "intro": "Use the production stages to define a small still-life commission and review it consistently. The two example briefs are illustrative.",
+        "photo": {
+          "src": "/media/light-table/editorial.webp",
+          "alt": "Amber product and lighting flags on a vermilion studio set"
+        },
+        "actions": [
+          {
+            "label": "Build a contact sheet",
+            "href": "/light-table/experience/#proof"
+          }
+        ]
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Shot-list builder"
+      }
+    ],
+    "note": "Commercial still-life studio",
+    "strap": "Follow a commission from its lighting brief to the frames selected for delivery.",
+    "footnote": "Original concept imagery",
+    "footGroups": [
+      {
+        "title": "Client proofing",
+        "links": [
+          {
+            "label": "Client proof room",
+            "href": "/light-table/experience/"
+          },
+          {
+            "label": "Shot-list builder",
+            "href": "/light-table/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Studio production",
+        "links": [
+          {
+            "label": "Commission book",
+            "href": "/light-table/commission-book/"
+          },
+          {
+            "label": "Production guide",
+            "href": "/light-table/production-guide/"
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "filter": "0"
+      },
+      {
+        "filter": "1"
+      },
+      {
+        "filter": "2"
+      }
+    ],
+    "namedGuides": {
+      "amber": 0,
+      "rind": 1
+    },
+    "related": [
+      {
+        "name": "Commission book",
+        "summary": "Three fictional briefs show how shot requirements change between a product page, an editorial spread and a fragrance launch.",
+        "href": "/light-table/commission-book/"
+      },
+      {
+        "name": "Production guide",
+        "summary": "Use the production stages to define a small still-life commission and review it consistently. The two example briefs are illustrative.",
+        "href": "/light-table/production-guide/"
+      },
+      {
+        "name": "Shot-list builder",
+        "summary": "Translate an editorial or packaging brief into a small set of images. Each selected frame should earn its place through a distinct crop, surface detail or use.",
+        "href": "/light-table/fieldbook/"
+      }
+    ],
+    "group": "Workspaces",
+    "latest": true,
+    "cover": "/media/light-table/editorial.webp",
+    "worksheet": {
+      "label": "Shot-list builder",
+      "intro": "Translate an editorial or packaging brief into a small set of images. Each selected frame should earn its place through a distinct crop, surface detail or use.",
+      "prompts": [
+        {
+          "name": "Lead image",
+          "hint": "State where the hero will appear and how much space is needed for copy."
+        },
+        {
+          "name": "Detail frame",
+          "hint": "Which material, edge or product feature deserves a close view?"
+        },
+        {
+          "name": "Lighting continuity",
+          "hint": "Record the highlight, shadow direction or background colour to carry across the set."
+        },
+        {
+          "name": "Client edit",
+          "hint": "List the frame titles from the proof room and the intended use for each."
+        }
+      ]
+    },
+    "toolIntro": "Explore studio case studies and shortlist frames in a client proofing gallery.",
+    "toolAnchors": [
+      "cases",
+      "clear",
+      "filter",
+      "guide-heading",
+      "items",
+      "print",
+      "proof",
+      "proofs",
+      "status",
+      "work"
+    ]
+  },
+  {
+    "slug": "lexicon-lab",
+    "name": "Lexicon Lab",
+    "sector": "Language education",
+    "locations": "Seattle, Lyon & Madrid",
+    "summary": "Work through a sample lesson with immediate feedback and save a study plan.",
+    "business": "For language schools giving prospective learners a sample lesson and a repeatable study plan.",
+    "design": "journal",
+    "brand": "#323d55",
+    "accent": "#d3eac6",
+    "hero": "Start with a conversation.",
+    "lead": "Practise a small conversation you can picture: a coffee order in Spanish, a train ticket in French, or a market stop in Italian. Each A1 mini-lesson has three choices to make and an explanation after every answer.",
+    "photo": {
+      "src": "/media/lexicon-lab/editorial.webp",
+      "alt": "Language notebook and illustrated conversation cards on a sunlit desk"
+    },
+    "jump": "Try two learning scenarios",
+    "tool": "Lesson studio",
+    "toolPath": "/lexicon-lab/experience/#practice",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Lesson studio"
+      },
+      {
+        "slug": "phrasebook",
+        "label": "Phrasebook",
+        "title": "Small exchanges, in context.",
+        "intro": "Read one exchange aloud, then cover the translation and try it again. These scenes accompany the introductory Spanish, French and Italian lessons.",
+        "photo": {
+          "src": "/media/lexicon-lab/editorial.webp",
+          "alt": "Conversation cards and a notebook in a sunlit language study"
+        },
+        "actions": [
+          {
+            "label": "Try the sample lessons",
+            "href": "/lexicon-lab/experience/#practice"
+          }
+        ]
+      },
+      {
+        "slug": "study-routines",
+        "label": "Study routines",
+        "title": "Make room for practice.",
+        "intro": "Choose a small repeatable routine, then set the language, minutes and practice days in your planner. Each example is a starting point you can adapt.",
+        "photo": {
+          "src": "/media/lexicon-lab/editorial.webp",
+          "alt": "Conversation cards and a notebook in a sunlit language study"
+        },
+        "actions": [
+          {
+            "label": "Set your study schedule",
+            "href": "/lexicon-lab/experience/#study"
+          }
+        ]
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Conversation rehearsal"
+      }
+    ],
+    "note": "Everyday language school",
+    "strap": "A few minutes at a café, a station or a market. Practise the exchange and plan the next one.",
+    "footnote": "Spanish · French · Italian",
+    "footGroups": [
+      {
+        "title": "Practise a language",
+        "links": [
+          {
+            "label": "Lesson studio",
+            "href": "/lexicon-lab/experience/"
+          },
+          {
+            "label": "Conversation rehearsal",
+            "href": "/lexicon-lab/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Study resources",
+        "links": [
+          {
+            "label": "Phrasebook",
+            "href": "/lexicon-lab/phrasebook/"
+          },
+          {
+            "label": "Study routines",
+            "href": "/lexicon-lab/study-routines/"
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "course": "0"
+      },
+      {
+        "course": "1"
+      },
+      {
+        "course": "2"
+      }
+    ],
+    "namedGuides": {
+      "station": 1,
+      "market": 2
+    },
+    "related": [
+      {
+        "name": "Phrasebook",
+        "summary": "Read one exchange aloud, then cover the translation and try it again. These scenes accompany the introductory Spanish, French and Italian lessons.",
+        "href": "/lexicon-lab/phrasebook/"
+      },
+      {
+        "name": "Study routines",
+        "summary": "Choose a small repeatable routine, then set the language, minutes and practice days in your planner. Each example is a starting point you can adapt.",
+        "href": "/lexicon-lab/study-routines/"
+      },
+      {
+        "name": "Conversation rehearsal",
+        "summary": "Rehearse a café, station or market exchange before opening a lesson. Keep a first attempt, then rewrite the exchange after the feedback.",
+        "href": "/lexicon-lab/fieldbook/"
+      }
+    ],
+    "group": "Play & learn",
+    "latest": true,
+    "cover": "/media/lexicon-lab/editorial.webp",
+    "worksheet": {
+      "label": "Conversation rehearsal",
+      "intro": "Rehearse a café, station or market exchange before opening a lesson. Keep a first attempt, then rewrite the exchange after the feedback.",
+      "prompts": [
+        {
+          "name": "Setting and goal",
+          "hint": "Choose the language, location and result you want from the conversation."
+        },
+        {
+          "name": "Opening line",
+          "hint": "Write the question or request without looking at the phrasebook."
+        },
+        {
+          "name": "Follow-up",
+          "hint": "Imagine the other speaker’s response. What would you need to ask next?"
+        },
+        {
+          "name": "Second attempt",
+          "hint": "After the mini-lesson, revise one phrase and choose a day to practise it again."
+        }
+      ]
+    },
+    "toolIntro": "Work through a sample lesson with immediate feedback and save a study plan.",
+    "toolAnchors": [
+      "answers",
+      "cards",
+      "clear",
+      "context",
+      "course",
+      "courses",
+      "days",
+      "feedback",
+      "guide-heading",
+      "lessonTitle",
+      "minutes",
+      "next",
+      "plan",
+      "planned",
+      "practice",
+      "progress",
+      "prompt",
+      "repeat",
+      "saved",
+      "study"
+    ]
+  },
+  {
+    "slug": "pawprint-house",
+    "name": "Pawprint House",
+    "sector": "Animal adoption",
+    "locations": "Chicago & Rotterdam",
+    "summary": "Compare pet profiles, shortlist a match and plan a sample meet-and-greet.",
+    "business": "For animal shelters preparing informed introductions through care notes and resident shortlists.",
+    "design": "field",
+    "brand": "#34493c",
+    "accent": "#f7d8b4",
+    "hero": "A face to come home to.",
+    "lead": "Meet the residents through the small details of their days: a rope carried from room to room, a favourite window, an evening walk. Save the profiles that sound like your household and use them to plan a first hello.",
+    "photo": {
+      "src": "/media/pawprint-house/editorial.webp",
+      "alt": "A tawny shelter dog sitting in soft window light"
+    },
+    "jump": "See two meeting briefs",
+    "tool": "Resident finder",
+    "toolPath": "/pawprint-house/experience/#adopt",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Resident finder"
+      },
+      {
+        "slug": "home-stories",
+        "label": "Home stories",
+        "title": "A routine to come home to.",
+        "intro": "These fictional households use the same six resident profiles in different ways. Read the home routine, then open a matching set of profiles to build your own shortlist.",
+        "photo": {
+          "src": "/media/pawprint-house/editorial.webp",
+          "alt": "A tawny shelter dog in soft window light"
+        },
+        "actions": []
+      },
+      {
+        "slug": "visit-companion",
+        "label": "Visit companion",
+        "title": "A companion for your first visit.",
+        "intro": "A useful first meeting starts before you arrive. Use the questions below to turn a profile you liked into a conversation with the people who know the resident.",
+        "photo": {
+          "src": "/media/pawprint-house/editorial.webp",
+          "alt": "A tawny shelter dog in soft window light"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Meeting notes"
+      }
+    ],
+    "note": "Companion animal adoption",
+    "strap": "Start with a resident’s everyday habits. Bring that profile and your questions to a first meeting.",
+    "footnote": "Sample resident profiles and visit plans",
+    "footGroups": [
+      {
+        "title": "Meet the residents",
+        "links": [
+          {
+            "label": "Resident finder",
+            "href": "/pawprint-house/experience/"
+          },
+          {
+            "label": "Meeting notes",
+            "href": "/pawprint-house/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Before the visit",
+        "links": [
+          {
+            "label": "Home stories",
+            "href": "/pawprint-house/home-stories/"
+          },
+          {
+            "label": "Visit companion",
+            "href": "/pawprint-house/visit-companion/"
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "species": "",
+        "rhythm": "Quiet",
+        "only": false
+      },
+      {
+        "species": "",
+        "rhythm": "Balanced",
+        "only": false
+      },
+      {
+        "species": "",
+        "rhythm": "Active",
+        "only": false
+      }
+    ],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Home stories",
+        "summary": "These fictional households use the same six resident profiles in different ways. Read the home routine, then open a matching set of profiles to build your own shortlist.",
+        "href": "/pawprint-house/home-stories/"
+      },
+      {
+        "name": "Visit companion",
+        "summary": "A useful first meeting starts before you arrive. Use the questions below to turn a profile you liked into a conversation with the people who know the resident.",
+        "href": "/pawprint-house/visit-companion/"
+      },
+      {
+        "name": "Meeting notes",
+        "summary": "Use one resident’s profile to prepare for a first meeting. Record observations and questions separately so the conversation stays grounded in the animal’s routine.",
+        "href": "/pawprint-house/fieldbook/"
+      }
+    ],
+    "group": "Book & plan",
+    "latest": true,
+    "cover": "/media/pawprint-house/editorial.webp",
+    "worksheet": {
+      "label": "Meeting notes",
+      "intro": "Use one resident’s profile to prepare for a first meeting. Record observations and questions separately so the conversation stays grounded in the animal’s routine.",
+      "prompts": [
+        {
+          "name": "Resident profile",
+          "hint": "Note the name, usual rhythm and one detail you want to understand better."
+        },
+        {
+          "name": "Home routine",
+          "hint": "Describe a typical weekday, including quiet periods and time for company."
+        },
+        {
+          "name": "Question for the team",
+          "hint": "Ask about a specific transition, favourite activity or way the resident settles."
+        },
+        {
+          "name": "After the meeting",
+          "hint": "Record an observed behaviour and one question to follow up with the team."
+        }
+      ]
+    },
+    "toolIntro": "Compare pet profiles, shortlist a match and plan a sample meet-and-greet.",
+    "toolAnchors": [
+      "adopt",
+      "clear",
+      "confirmation",
+      "count",
+      "grid",
+      "guide-heading",
+      "only",
+      "pet",
+      "plan",
+      "rhythm",
+      "saved",
+      "slot",
+      "species",
+      "visit"
+    ]
+  },
+  {
+    "slug": "supper-script",
+    "name": "Supper Script",
+    "sector": "Food publishing",
+    "locations": "Boston",
+    "summary": "Scale a recipe, arrange the week’s meals and combine the ingredients into one shopping list.",
+    "business": "For food publishers helping readers scale a dish and build a weekly shopping list.",
+    "design": "field",
+    "brand": "#344737",
+    "accent": "#eae3a6",
+    "hero": "Something for supper.",
+    "lead": "Four vegetarian dinners written for a working week. Pick the dish that suits tonight, scale it for the table, and carry its ingredients into a single shopping list for the week.",
+    "photo": {
+      "src": "/media/supper-script/editorial.webp",
+      "alt": "Tomato orzo and white beans served in a stoneware bowl"
+    },
+    "jump": "Compare two shopping lists",
+    "tool": "Recipe kitchen",
+    "toolPath": "/supper-script/experience/#recipes",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Recipe kitchen"
+      },
+      {
+        "slug": "kitchen-notes",
+        "label": "Kitchen notes",
+        "title": "A better weeknight rhythm.",
+        "intro": "Cooking times make more sense when you can see which parts of a meal share the same pan, the same preparation window, or the same shopping list.",
+        "photo": {
+          "src": "/media/supper-script/editorial.webp",
+          "alt": "Tomato orzo and white beans in a stoneware bowl"
+        },
+        "actions": []
+      },
+      {
+        "slug": "menu-editions",
+        "label": "Menu editions",
+        "title": "Two tables, one kitchen.",
+        "intro": "Two fictional reader briefs turn the four-recipe collection into different weekday menus. Start from an edition’s portion size, then decide which evenings to fill.",
+        "photo": {
+          "src": "/media/supper-script/editorial.webp",
+          "alt": "Tomato orzo and white beans in a stoneware bowl"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Kitchen prep sheet"
+      }
+    ],
+    "note": "Weeknight food publication",
+    "strap": "Pick a recipe, set the portions and carry the same ingredients into the next evening’s menu.",
+    "footnote": "Four vegetarian recipes for the week",
+    "footGroups": [
+      {
+        "title": "In the kitchen",
+        "links": [
+          {
+            "label": "Recipe kitchen",
+            "href": "/supper-script/experience/"
+          },
+          {
+            "label": "Kitchen prep sheet",
+            "href": "/supper-script/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "From the editors",
+        "links": [
+          {
+            "label": "Kitchen notes",
+            "href": "/supper-script/kitchen-notes/"
+          },
+          {
+            "label": "Menu editions",
+            "href": "/supper-script/menu-editions/"
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "!recipe": 0,
+        "serves": "2"
+      },
+      {
+        "!recipe": 1,
+        "serves": "4"
+      },
+      {
+        "!recipe": 2,
+        "serves": "1"
+      }
+    ],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Kitchen notes",
+        "summary": "Cooking times make more sense when you can see which parts of a meal share the same pan, the same preparation window, or the same shopping list.",
+        "href": "/supper-script/kitchen-notes/"
+      },
+      {
+        "name": "Menu editions",
+        "summary": "Two fictional reader briefs turn the four-recipe collection into different weekday menus. Start from an edition’s portion size, then decide which evenings to fill.",
+        "href": "/supper-script/menu-editions/"
+      },
+      {
+        "name": "Kitchen prep sheet",
+        "summary": "Take a recipe from the weekly menu into the kitchen. Plan the first five minutes, the shared ingredients and the point when the dish changes texture.",
+        "href": "/supper-script/fieldbook/"
+      }
+    ],
+    "group": "Book & plan",
+    "latest": true,
+    "cover": "/media/supper-script/editorial.webp",
+    "worksheet": {
+      "label": "Kitchen prep sheet",
+      "intro": "Take a recipe from the weekly menu into the kitchen. Plan the first five minutes, the shared ingredients and the point when the dish changes texture.",
+      "prompts": [
+        {
+          "name": "Dish and portions",
+          "hint": "Choose a recipe, set the servings and record the amount you intend to cook."
+        },
+        {
+          "name": "Before the pan",
+          "hint": "List what must be drained, chopped, rinsed or measured before heating anything."
+        },
+        {
+          "name": "Cooking cue",
+          "hint": "Copy the visual or texture cue you will use for the next step."
+        },
+        {
+          "name": "Next meal",
+          "hint": "Note which ingredients overlap with another recipe in the weekly menu."
+        }
+      ]
+    },
+    "toolIntro": "Scale a recipe, arrange the week’s meals and combine the ingredients into one shopping list.",
+    "toolAnchors": [
+      "add",
+      "cards",
+      "day",
+      "guide-heading",
+      "ingredient",
+      "ingredients",
+      "intro",
+      "menu",
+      "notice",
+      "recipe",
+      "recipeTitle",
+      "recipes",
+      "serves",
+      "shopping",
+      "steps",
+      "time",
+      "tip",
+      "week"
+    ]
+  },
+  {
+    "slug": "parcel-pilot",
+    "name": "Parcel Pilot",
+    "sector": "Logistics software",
+    "locations": "Amsterdam, Brussels & Paris",
+    "summary": "Track sample courier shipments through their timelines, estimate a delivery and add a parcel to the board.",
+    "business": "For courier teams explaining shipping quotes and answering tracking enquiries.",
+    "design": "desk",
+    "brand": "#1a3444",
+    "accent": "#a5e5d5",
+    "hero": "Dispatch office.",
+    "lead": "Work a European dispatch desk from first estimate to final scan. Trace six sample consignments, compare road and priority services, and create a local tracking record for an editable shipment.",
+    "photo": {
+      "src": "/media/parcel-pilot/editorial.webp",
+      "alt": "Kraft parcels moving through an orderly courier depot"
+    },
+    "jump": "Compare two dispatch quotes",
+    "tool": "Dispatch console",
+    "toolPath": "/parcel-pilot/experience/#desk",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Dispatch console"
+      },
+      {
+        "slug": "network",
+        "label": "Network",
+        "title": "Five depots, one network.",
+        "intro": "Follow a parcel from the Dutch coast through the Benelux corridor and into western Germany or northern France. These three model routes show how distance and weight appear on the dispatch sheet.",
+        "photo": {
+          "src": "/media/parcel-pilot/editorial.webp",
+          "alt": "Parcels at the depot loading bay"
+        },
+        "actions": []
+      },
+      {
+        "slug": "service-desk",
+        "label": "Service desk",
+        "title": "Read the dispatch record.",
+        "intro": "A tracking history answers three different questions: where the parcel is heading, which movement has been recorded and how the illustrative fare was built.",
+        "photo": {
+          "src": "/media/parcel-pilot/editorial.webp",
+          "alt": "Parcels at the depot loading bay"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Shipment handoff"
+      }
+    ],
+    "note": "European courier desk",
+    "strap": "Compare depot routes, estimate a consignment and trace the next scan in its movement log.",
+    "footnote": "Illustrative European routes and euro fares",
+    "footGroups": [
+      {
+        "title": "Dispatch operations",
+        "links": [
+          {
+            "label": "Dispatch console",
+            "href": "/parcel-pilot/experience/"
+          },
+          {
+            "label": "Shipment handoff",
+            "href": "/parcel-pilot/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Network reference",
+        "links": [
+          {
+            "label": "Network",
+            "href": "/parcel-pilot/network/"
+          },
+          {
+            "label": "Service desk",
+            "href": "/parcel-pilot/service-desk/"
+          }
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "origin": "0",
+        "destination": "1",
+        "weight": "2",
+        "service": "standard"
+      },
+      {
+        "origin": "2",
+        "destination": "3",
+        "weight": "3.5",
+        "service": "priority"
+      },
+      {
+        "origin": "4",
+        "destination": "0",
+        "weight": "12",
+        "service": "standard"
+      }
+    ],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Network",
+        "summary": "Follow a parcel from the Dutch coast through the Benelux corridor and into western Germany or northern France. These three model routes show how distance and weight appear on the dispatch sheet.",
+        "href": "/parcel-pilot/network/"
+      },
+      {
+        "name": "Service desk",
+        "summary": "A tracking history answers three different questions: where the parcel is heading, which movement has been recorded and how the illustrative fare was built.",
+        "href": "/parcel-pilot/service-desk/"
+      },
+      {
+        "name": "Shipment handoff",
+        "summary": "Prepare a consignment for the European demo network. Keep the route, weight and service decision together so another dispatcher can reproduce the quote.",
+        "href": "/parcel-pilot/fieldbook/"
+      }
+    ],
+    "group": "Workspaces",
+    "latest": true,
+    "cover": "/media/parcel-pilot/editorial.webp",
+    "worksheet": {
+      "label": "Shipment handoff",
+      "intro": "Prepare a consignment for the European demo network. Keep the route, weight and service decision together so another dispatcher can reproduce the quote.",
+      "prompts": [
+        {
+          "name": "Route and weight",
+          "hint": "Enter origin, destination and the measured parcel weight in kilograms."
+        },
+        {
+          "name": "Service comparison",
+          "hint": "Record road and priority quotes for the same shipment and note the difference."
+        },
+        {
+          "name": "Booking reference",
+          "hint": "After creating a local demo shipment, copy its tracking ID and first recorded event."
+        },
+        {
+          "name": "Desk handoff",
+          "hint": "Write the next question a colleague should check against the tracking history."
+        }
+      ]
+    },
+    "toolIntro": "Track sample courier shipments through their timelines, estimate a delivery and add a parcel to the board.",
+    "toolAnchors": [
+      "confirm",
+      "desk",
+      "destination",
+      "estimate",
+      "form",
+      "guide-heading",
+      "manifest",
+      "network",
+      "origin",
+      "query",
+      "quote",
+      "rows",
+      "service",
+      "stats",
+      "status",
+      "weight"
+    ]
+  },
+  {
+    "slug": "kiln-club",
+    "name": "Kiln Club",
+    "sector": "Workshop booking",
+    "locations": "Lisbon & Portland",
+    "summary": "Choose a ceramics class and session, select seats, and see the booking total.",
+    "business": "For workshop studios matching groups to classes, session times and seat prices.",
+    "design": "atelier",
+    "brand": "#713d31",
+    "accent": "#fbd8ba",
+    "hero": "Get your hands dirty.",
+    "lead": "Join a small ceramics session in our Lisbon concept studio. Choose the wheel for a round form, coils for a vessel shaped by hand, or the glaze bench for a study in colour and surface.",
+    "photo": {
+      "src": "/media/kiln-club/editorial.webp",
+      "alt": "Hand-thrown ceramic vessels and shaping tools on a pottery workbench"
+    },
+    "jump": "Compare two group bookings",
+    "tool": "Workshop booking",
+    "toolPath": "/kiln-club/experience/#book",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Workshop booking"
+      },
+      {
+        "slug": "studio-journal",
+        "label": "Studio journal",
+        "title": "The travelling breakfast bowl",
+        "intro": "A material study inspired by two everyday tables: a small Copenhagen kitchen and a Portland breakfast counter. Follow the bowl from sketch to fired sample.",
+        "photo": {
+          "src": "/media/kiln-club/editorial.webp",
+          "alt": "Lisbon ceramics studio editorial study"
+        },
+        "actions": []
+      },
+      {
+        "slug": "workshop-programme",
+        "label": "Class programme",
+        "title": "Find your first session",
+        "intro": "Our Lisbon concept studio offers three ways into clay. Pick a programme to carry the class into the live session planner.",
+        "photo": {
+          "src": "/media/kiln-club/editorial.webp",
+          "alt": "Lisbon ceramics studio editorial study"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Maker’s worksheet"
+      }
+    ],
+    "note": "Lisbon ceramics studio",
+    "strap": "From the first pinch to the fired surface. Find a session and bring a question to the workbench.",
+    "footnote": "Sample sessions in Lisbon local time",
+    "footGroups": [
+      {
+        "title": "At the bench",
+        "links": [
+          {
+            "label": "Workshop booking",
+            "href": "/kiln-club/experience/"
+          },
+          {
+            "label": "Maker’s worksheet",
+            "href": "/kiln-club/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Inside the studio",
+        "links": [
+          {
+            "label": "Studio journal",
+            "href": "/kiln-club/studio-journal/"
+          },
+          {
+            "label": "Class programme",
+            "href": "/kiln-club/workshop-programme/"
+          }
+        ]
+      }
+    ],
+    "guides": [],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Studio journal",
+        "summary": "A material study inspired by two everyday tables: a small Copenhagen kitchen and a Portland breakfast counter. Follow the bowl from sketch to fired sample.",
+        "href": "/kiln-club/studio-journal/"
+      },
+      {
+        "name": "Class programme",
+        "summary": "Our Lisbon concept studio offers three ways into clay. Pick a programme to carry the class into the live session planner.",
+        "href": "/kiln-club/workshop-programme/"
+      },
+      {
+        "name": "Maker’s worksheet",
+        "summary": "Prepare a pottery session around one achievable object. Bring a simple form, one surface idea and a question you want to answer at the workbench.",
+        "href": "/kiln-club/fieldbook/"
+      }
+    ],
+    "group": "Book & plan",
+    "latest": false,
+    "cover": "/media/kiln-club/editorial.webp",
+    "worksheet": {
+      "label": "Maker’s worksheet",
+      "intro": "Prepare a pottery session around one achievable object. Bring a simple form, one surface idea and a question you want to answer at the workbench.",
+      "prompts": [
+        {
+          "name": "Object brief",
+          "hint": "Describe the bowl, cup or tile and the way someone will use it."
+        },
+        {
+          "name": "Form study",
+          "hint": "What matters most: rim, foot, wall thickness or silhouette?"
+        },
+        {
+          "name": "Surface test",
+          "hint": "Which area will show a tool mark, a smooth surface or a glaze break?"
+        },
+        {
+          "name": "Workshop choice",
+          "hint": "Choose Wheel Basics, Pinch & Coil or Glaze Lab and explain what you want to practise."
+        }
+      ]
+    },
+    "toolIntro": "Choose a ceramics class and session, select seats, and see the booking total.",
+    "toolAnchors": [
+      "book",
+      "classes",
+      "ed-title",
+      "planner",
+      "seats",
+      "session",
+      "status",
+      "total",
+      "workshop"
+    ]
+  },
+  {
+    "slug": "relay-cycle",
+    "name": "Relay Cycle Works",
+    "sector": "Product configuration",
+    "locations": "Portland & Utrecht",
+    "summary": "Change the frame finish and accessories to build a bicycle with an itemised quote.",
+    "business": "For bicycle shops preparing itemised build sheets for custom orders.",
+    "design": "desk",
+    "brand": "#214936",
+    "accent": "#d8eaa3",
+    "hero": "City One.",
+    "lead": "City One is a chromoly-steel, single-speed city bicycle on 700c wheels. Start with the bare frame, then build around the part of the day that asks the most of your ride.",
+    "photo": {
+      "src": "/media/relay-cycle/editorial.webp",
+      "alt": "Forest-green steel city bicycle in a sunlit workshop"
+    },
+    "jump": "Compare two build sheets",
+    "tool": "Bike builder",
+    "toolPath": "/relay-cycle/experience/#builder",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Bike builder"
+      },
+      {
+        "slug": "ride-files",
+        "label": "Ride files",
+        "title": "Two cities, one platform",
+        "intro": "The City One is an everyday steel bicycle. These imaginary commissions start with different streets and arrive at different builds. Each specification opens directly in the workshop.",
+        "photo": {
+          "src": "/media/relay-cycle/editorial.webp",
+          "alt": "City bicycle workshop editorial study"
+        },
+        "actions": []
+      },
+      {
+        "slug": "workshop-manual",
+        "label": "Workshop manual",
+        "title": "Inside the City One",
+        "intro": "A closer reading of the frame and its optional hardware. Use these notes alongside the live illustration and the printable build sheet.",
+        "photo": {
+          "src": "/media/relay-cycle/editorial.webp",
+          "alt": "City bicycle workshop editorial study"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Build comparison"
+      }
+    ],
+    "note": "City bicycle workshop",
+    "strap": "Specify a City One around the streets you ride, the load you carry and the equipment you use.",
+    "footnote": "Portland and Utrecht ride studies",
+    "footGroups": [
+      {
+        "title": "Configure a bicycle",
+        "links": [
+          {
+            "label": "Bike builder",
+            "href": "/relay-cycle/experience/"
+          },
+          {
+            "label": "Build comparison",
+            "href": "/relay-cycle/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Workshop reading",
+        "links": [
+          {
+            "label": "Ride files",
+            "href": "/relay-cycle/ride-files/"
+          },
+          {
+            "label": "Workshop manual",
+            "href": "/relay-cycle/workshop-manual/"
+          }
+        ]
+      }
+    ],
+    "guides": [],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Ride files",
+        "summary": "The City One is an everyday steel bicycle. These imaginary commissions start with different streets and arrive at different builds. Each specification opens directly in the workshop.",
+        "href": "/relay-cycle/ride-files/"
+      },
+      {
+        "name": "Workshop manual",
+        "summary": "A closer reading of the frame and its optional hardware. Use these notes alongside the live illustration and the printable build sheet.",
+        "href": "/relay-cycle/workshop-manual/"
+      },
+      {
+        "name": "Build comparison",
+        "summary": "Compare two City One configurations against a real week of riding. The builder supplies the line-item prices; this sheet records why each item earns its place.",
+        "href": "/relay-cycle/fieldbook/"
+      }
+    ],
+    "group": "Configure & shop",
+    "latest": false,
+    "cover": "/media/relay-cycle/editorial.webp",
+    "worksheet": {
+      "label": "Build comparison",
+      "intro": "Compare two City One configurations against a real week of riding. The builder supplies the line-item prices; this sheet records why each item earns its place.",
+      "prompts": [
+        {
+          "name": "Typical trip",
+          "hint": "Note your route length, where the bike is stored and what you carry."
+        },
+        {
+          "name": "Everyday build",
+          "hint": "Record the finish, equipment and total for the simplest useful setup."
+        },
+        {
+          "name": "Second build",
+          "hint": "Change one accessory and record the price difference from the build sheet."
+        },
+        {
+          "name": "Decision",
+          "hint": "Which feature would you keep first for a wet morning or an evening return?"
+        }
+      ]
+    },
+    "toolIntro": "Change the frame finish and accessories to build a bicycle with an itemised quote.",
+    "toolAnchors": [
+      "bike",
+      "builder",
+      "ed-title",
+      "finish",
+      "items",
+      "print",
+      "reset",
+      "total"
+    ]
+  },
+  {
+    "slug": "paper-moon",
+    "name": "Paper Moon Museum",
+    "sector": "Visitor experience",
+    "locations": "Copenhagen & Rotterdam",
+    "summary": "Discover exhibits and build a museum visit around the time you have.",
+    "business": "For museums turning exhibit listings into timed family visits and school activities.",
+    "design": "journal",
+    "brand": "#272950",
+    "accent": "#ece998",
+    "hero": "Paper Moon Museum.",
+    "lead": "Send a marble into orbit, paint a wall with light, or make a paper flower rise on a train of gears. This Copenhagen science museum is built for visitors who want to try an experiment twice.",
+    "photo": {
+      "src": "/media/paper-moon/editorial.webp",
+      "alt": "A brass planetary orrery in a midnight-blue astronomy gallery"
+    },
+    "jump": "Compare two museum visits",
+    "tool": "Museum planner",
+    "toolPath": "/paper-moon/experience/#exhibits",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Museum planner"
+      },
+      {
+        "slug": "family-trails",
+        "label": "Family trails",
+        "title": "Choose a curiosity trail.",
+        "intro": "Three short museum trails for a family day in Copenhagen. Each pairs two exhibits around one question, leaves room for conversation and can be rebuilt in the visit planner.",
+        "photo": {
+          "src": "/media/paper-moon/editorial.webp",
+          "alt": "A brass orrery in a dark astronomy gallery"
+        },
+        "actions": []
+      },
+      {
+        "slug": "school-studio",
+        "label": "School studio",
+        "title": "A field trip with a question.",
+        "intro": "A sample learning studio for teachers and visiting exchange groups. Use the museum floor as a place to test one idea twice, then compare what different groups observed.",
+        "photo": {
+          "src": "/media/paper-moon/editorial.webp",
+          "alt": "A brass orrery in a dark astronomy gallery"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Discovery notebook"
+      }
+    ],
+    "note": "Family science museum",
+    "strap": "Choose a question, try an exhibit and come back for a second experiment.",
+    "footnote": "Copenhagen museum concept",
+    "footGroups": [
+      {
+        "title": "Plan a visit",
+        "links": [
+          {
+            "label": "Museum planner",
+            "href": "/paper-moon/experience/"
+          },
+          {
+            "label": "Discovery notebook",
+            "href": "/paper-moon/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Learning at the museum",
+        "links": [
+          {
+            "label": "Family trails",
+            "href": "/paper-moon/family-trails/"
+          },
+          {
+            "label": "School studio",
+            "href": "/paper-moon/school-studio/"
+          }
+        ]
+      }
+    ],
+    "guides": [],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Family trails",
+        "summary": "Three short museum trails for a family day in Copenhagen. Each pairs two exhibits around one question, leaves room for conversation and can be rebuilt in the visit planner.",
+        "href": "/paper-moon/family-trails/"
+      },
+      {
+        "name": "School studio",
+        "summary": "A sample learning studio for teachers and visiting exchange groups. Use the museum floor as a place to test one idea twice, then compare what different groups observed.",
+        "href": "/paper-moon/school-studio/"
+      },
+      {
+        "name": "Discovery notebook",
+        "summary": "Build a two-stop investigation for a family or school visit. Let the second attempt change just one part of the experiment.",
+        "href": "/paper-moon/fieldbook/"
+      }
+    ],
+    "group": "Book & plan",
+    "latest": false,
+    "cover": "/media/paper-moon/editorial.webp",
+    "worksheet": {
+      "label": "Discovery notebook",
+      "intro": "Build a two-stop investigation for a family or school visit. Let the second attempt change just one part of the experiment.",
+      "prompts": [
+        {
+          "name": "Question to explore",
+          "hint": "What do you want to observe about light, motion or space?"
+        },
+        {
+          "name": "First stop",
+          "hint": "Choose an exhibit and write what you predict before trying it."
+        },
+        {
+          "name": "Change one thing",
+          "hint": "Record what you would move, turn or repeat, and what you expect to change."
+        },
+        {
+          "name": "Visitor’s observation",
+          "hint": "Write down what a visitor actually noticed, in their own words."
+        }
+      ]
+    },
+    "toolIntro": "Discover exhibits and build a museum visit around the time you have.",
+    "toolAnchors": [
+      "bar",
+      "budget",
+      "cards",
+      "ed-title",
+      "exhibits",
+      "filter",
+      "plan",
+      "status",
+      "stops",
+      "tip"
+    ]
+  },
+  {
+    "slug": "room-to-room",
+    "name": "Room to Room",
+    "sector": "Service pricing",
+    "locations": "Portland, Oregon",
+    "summary": "Choose the furniture and services for a move to see how each affects the estimate.",
+    "business": "For movers qualifying quote enquiries with an inventory and separate service fees.",
+    "design": "desk",
+    "brand": "#6b392e",
+    "accent": "#f8d399",
+    "hero": "A fresh start, box by box.",
+    "lead": "Build a local Portland moving estimate from the pieces you actually have. Count cartons and furniture by room, compare packing and stair carry, then take the inventory into your handover manifest.",
+    "photo": {
+      "src": "/media/room-to-room/editorial.webp",
+      "alt": "Kraft moving cartons, packed books and a wooden chair in a sunlit apartment"
+    },
+    "jump": "Compare two move estimates",
+    "tool": "Moving estimate",
+    "toolPath": "/room-to-room/experience/#estimate",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Moving estimate"
+      },
+      {
+        "slug": "move-plans",
+        "label": "Move plans",
+        "title": "Two Portland moves.",
+        "intro": "A useful estimate begins with a real inventory. Start with either fictional Portland household, then adjust the counts and services to match your own move.",
+        "photo": {
+          "src": "/media/room-to-room/editorial.webp",
+          "alt": "Packed cartons in a sunlit apartment"
+        },
+        "actions": []
+      },
+      {
+        "slug": "packing-guide",
+        "label": "Packing guide",
+        "title": "Pack by destination.",
+        "intro": "An organised unload starts before the van arrives. Give every carton a destination room, keep one list with the household, and separate the items needed on the first evening.",
+        "photo": {
+          "src": "/media/room-to-room/editorial.webp",
+          "alt": "Packed cartons in a sunlit apartment"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Handover manifest"
+      }
+    ],
+    "note": "Portland moving studio",
+    "strap": "Count the pieces, check the carry and build a handover that follows the boxes to their rooms.",
+    "footnote": "Portland, Oregon · Sample estimates in USD",
+    "footGroups": [
+      {
+        "title": "Plan a move",
+        "links": [
+          {
+            "label": "Moving estimate",
+            "href": "/room-to-room/experience/"
+          },
+          {
+            "label": "Handover manifest",
+            "href": "/room-to-room/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Packing and access",
+        "links": [
+          {
+            "label": "Move plans",
+            "href": "/room-to-room/move-plans/"
+          },
+          {
+            "label": "Packing guide",
+            "href": "/room-to-room/packing-guide/"
+          }
+        ]
+      }
+    ],
+    "guides": [],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Move plans",
+        "summary": "A useful estimate begins with a real inventory. Start with either fictional Portland household, then adjust the counts and services to match your own move.",
+        "href": "/room-to-room/move-plans/"
+      },
+      {
+        "name": "Packing guide",
+        "summary": "An organised unload starts before the van arrives. Give every carton a destination room, keep one list with the household, and separate the items needed on the first evening.",
+        "href": "/room-to-room/packing-guide/"
+      },
+      {
+        "name": "Handover manifest",
+        "summary": "Use a room-by-room manifest alongside the Portland estimate. The quote covers the modeled services; the manifest tells the crew where items belong.",
+        "href": "/room-to-room/fieldbook/"
+      }
+    ],
+    "group": "Workspaces",
+    "latest": false,
+    "cover": "/media/room-to-room/editorial.webp",
+    "worksheet": {
+      "label": "Handover manifest",
+      "intro": "Use a room-by-room manifest alongside the Portland estimate. The quote covers the modeled services; the manifest tells the crew where items belong.",
+      "prompts": [
+        {
+          "name": "Collection inventory",
+          "hint": "List the furniture and carton count for the first room."
+        },
+        {
+          "name": "Access notes",
+          "hint": "Describe the carry from the room to the door, including any stairs."
+        },
+        {
+          "name": "Unload sequence",
+          "hint": "Which room should receive its cartons first? Which items stay accessible?"
+        },
+        {
+          "name": "Delivery check",
+          "hint": "Write the count to reconcile at the destination and any items needing a second check."
+        }
+      ]
+    },
+    "toolIntro": "Choose the furniture and services for a move to see how each affects the estimate.",
+    "toolAnchors": [
+      "clear",
+      "ed-title",
+      "estimate",
+      "inventory",
+      "lines",
+      "packing",
+      "stairs",
+      "summary",
+      "total"
+    ]
+  },
+  {
+    "slug": "small-plot",
+    "name": "Small Plot",
+    "sector": "Personalised planning",
+    "locations": "Brooklyn & Lyon",
+    "summary": "Set the dimensions and light conditions of a balcony to see a planting plan.",
+    "business": "For garden studios turning early enquiries into measured spaces and planting briefs.",
+    "design": "field",
+    "brand": "#2f4932",
+    "accent": "#d6e6ac",
+    "hero": "A little room for leaves.",
+    "lead": "An urban garden starts with the part of the balcony you can use. Sketch its clear dimensions, observe the light at pot level, and try a container arrangement before moving a single planter.",
+    "photo": {
+      "src": "/media/small-plot/editorial.webp",
+      "alt": "Terracotta herb planters and layered foliage on a compact balcony"
+    },
+    "jump": "Compare two balcony plans",
+    "tool": "Garden planner",
+    "toolPath": "/small-plot/experience/#planner",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Garden planner"
+      },
+      {
+        "slug": "balcony-studies",
+        "label": "Balcony studies",
+        "title": "Room for a garden.",
+        "intro": "Two fictional apartment briefs show how usable floor area and observed light shape a container plan. Open either study at its starting dimensions, then adapt it to your own sketch.",
+        "photo": {
+          "src": "/media/small-plot/editorial.webp",
+          "alt": "Herbs in terracotta pots on a narrow balcony"
+        },
+        "actions": []
+      },
+      {
+        "slug": "plant-notebook",
+        "label": "Plant notebook",
+        "title": "The plant notebook.",
+        "intro": "The studio groups plants by the light you observe at the container. Start with the position, then consider foliage shape and how easily you can reach the pot.",
+        "photo": {
+          "src": "/media/small-plot/editorial.webp",
+          "alt": "Herbs in terracotta pots on a narrow balcony"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Balcony survey"
+      }
+    ],
+    "note": "Urban garden design studio",
+    "strap": "Plan the room outside your door, from the sunniest shelf to the container you reach for every day.",
+    "footnote": "Brooklyn and Lyon balcony studies",
+    "footGroups": [
+      {
+        "title": "Plan a balcony",
+        "links": [
+          {
+            "label": "Garden planner",
+            "href": "/small-plot/experience/"
+          },
+          {
+            "label": "Balcony survey",
+            "href": "/small-plot/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Planting reference",
+        "links": [
+          {
+            "label": "Balcony studies",
+            "href": "/small-plot/balcony-studies/"
+          },
+          {
+            "label": "Plant notebook",
+            "href": "/small-plot/plant-notebook/"
+          }
+        ]
+      }
+    ],
+    "guides": [],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Balcony studies",
+        "summary": "Two fictional apartment briefs show how usable floor area and observed light shape a container plan. Open either study at its starting dimensions, then adapt it to your own sketch.",
+        "href": "/small-plot/balcony-studies/"
+      },
+      {
+        "name": "Plant notebook",
+        "summary": "The studio groups plants by the light you observe at the container. Start with the position, then consider foliage shape and how easily you can reach the pot.",
+        "href": "/small-plot/plant-notebook/"
+      },
+      {
+        "name": "Balcony survey",
+        "summary": "Measure the usable footprint before placing containers. A door swing, a deep sill and a shaded corner can all change the layout of a small balcony.",
+        "href": "/small-plot/fieldbook/"
+      }
+    ],
+    "group": "Book & plan",
+    "latest": false,
+    "cover": "/media/small-plot/editorial.webp",
+    "worksheet": {
+      "label": "Balcony survey",
+      "intro": "Measure the usable footprint before placing containers. A door swing, a deep sill and a shaded corner can all change the layout of a small balcony.",
+      "prompts": [
+        {
+          "name": "Usable dimensions",
+          "hint": "Record length and depth after allowing for the door and a walking line."
+        },
+        {
+          "name": "Light observations",
+          "hint": "Compare morning, midday and afternoon at the actual pot positions."
+        },
+        {
+          "name": "Container priorities",
+          "hint": "Which herbs or foliage should be easiest to reach from the door?"
+        },
+        {
+          "name": "Plan revision",
+          "hint": "After trying the planner, describe one container you would move or resize."
+        }
+      ]
+    },
+    "toolIntro": "Set the dimensions and light conditions of a balcony to see a planting plan.",
+    "toolAnchors": [
+      "art",
+      "d",
+      "do",
+      "ed-title",
+      "layout",
+      "light",
+      "planner",
+      "plants",
+      "summary",
+      "w",
+      "wo"
+    ]
+  },
+  {
+    "slug": "counterform",
+    "name": "Counterform",
+    "sector": "Type design",
+    "locations": "Chicago & Antwerp",
+    "summary": "Set your own words in a live type specimen and tune the scale and style.",
+    "business": "For type foundries helping designers evaluate a face on editorial and wayfinding copy.",
+    "design": "desk",
+    "brand": "#202a79",
+    "accent": "#e8ea91",
+    "hero": "Inside the letter.",
+    "lead": "A type specimen is most useful when it has a job to do. Try the opening line of an essay, a destination on a sign or the reference number on a print proof in three contrasting type styles.",
+    "photo": {
+      "src": "/media/counterform/editorial.webp",
+      "alt": "Cobalt and chartreuse specimen sheets with embossed books and metal letterpress sorts"
+    },
+    "jump": "Compare two type proofs",
+    "tool": "Type tester",
+    "toolPath": "/counterform/experience/#tester",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Type tester"
+      },
+      {
+        "slug": "editorial-editions",
+        "label": "Editorial editions",
+        "title": "Pages with a voice",
+        "intro": "Two imagined publications show how the same sheet can carry a long essay, a caption and a sequence of short notes.",
+        "photo": {
+          "src": "/media/counterform/editorial.webp",
+          "alt": "Cobalt and yellow letterpress specimen sheets with printed letterforms"
+        },
+        "actions": [
+          {
+            "label": "Book typography",
+            "href": "#studies"
+          }
+        ]
+      },
+      {
+        "slug": "wayfinding",
+        "label": "Wayfinding studies",
+        "title": "Letters on the move",
+        "intro": "Direction signs must work between decisions. These two fictional commissions distinguish destinations, instructions and platform codes.",
+        "actions": [
+          {
+            "label": "Sign system",
+            "href": "#studies"
+          }
+        ]
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Specimen proof"
+      }
+    ],
+    "note": "Independent type foundry",
+    "strap": "Proof a book title, a direction sign and a numbered edition in the same three type families.",
+    "footnote": "System-type specimens",
+    "footGroups": [
+      {
+        "title": "Specimen room",
+        "links": [
+          {
+            "label": "Type tester",
+            "href": "/counterform/experience/"
+          },
+          {
+            "label": "Specimen proof",
+            "href": "/counterform/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Applied typography",
+        "links": [
+          {
+            "label": "Editorial editions",
+            "href": "/counterform/editorial-editions/"
+          },
+          {
+            "label": "Wayfinding studies",
+            "href": "/counterform/wayfinding/"
+          }
+        ]
+      }
+    ],
+    "guides": [],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Editorial editions",
+        "summary": "Two imagined publications show how the same sheet can carry a long essay, a caption and a sequence of short notes.",
+        "href": "/counterform/editorial-editions/"
+      },
+      {
+        "name": "Wayfinding studies",
+        "summary": "Direction signs must work between decisions. These two fictional commissions distinguish destinations, instructions and platform codes.",
+        "href": "/counterform/wayfinding/"
+      },
+      {
+        "name": "Specimen proof",
+        "summary": "Give one type system three jobs before choosing a face. Record what the letters must do on paper, on a screen and at a distance.",
+        "href": "/counterform/fieldbook/"
+      }
+    ],
+    "group": "Configure & shop",
+    "latest": false,
+    "cover": "/media/counterform/editorial.webp",
+    "worksheet": {
+      "label": "Specimen proof",
+      "intro": "Give one type system three jobs before choosing a face. Record what the letters must do on paper, on a screen and at a distance.",
+      "prompts": [
+        {
+          "name": "Publication and reader",
+          "hint": "e.g. A bilingual Antwerp gallery catalogue for visitors reading on the move."
+        },
+        {
+          "name": "Display line",
+          "hint": "Write the longest title, with its accents and punctuation."
+        },
+        {
+          "name": "Smallest text",
+          "hint": "Enter a real caption, credit or catalogue number to test at reading size."
+        },
+        {
+          "name": "Acceptance check",
+          "hint": "Which letters or numerals must remain distinguishable on the final proof?"
+        }
+      ]
+    },
+    "toolIntro": "Set your own words in a live type specimen and tune the scale and style.",
+    "toolAnchors": [
+      "amount",
+      "ed-title",
+      "family",
+      "sample",
+      "size",
+      "specimens",
+      "style",
+      "tester",
+      "tester-title",
+      "words"
+    ]
+  },
+  {
+    "slug": "side-b",
+    "name": "Side B",
+    "sector": "Independent music",
+    "locations": "Detroit & Berlin",
+    "summary": "Browse the release sleeves and listen to original synthesized previews.",
+    "business": "For independent labels giving curators audible references for programming a set.",
+    "design": "culture",
+    "brand": "#4d302c",
+    "accent": "#ffbb89",
+    "hero": "Listening room.",
+    "lead": "A record shelf for three electronic releases. Hear a rounded broken beat, a sharp midnight sequence and a slow ambient pulse, then arrange them into a listening session of your own.",
+    "photo": {
+      "src": "/media/side-b/editorial.webp",
+      "alt": "An amber-label vinyl record turning in a warmly lit listening room"
+    },
+    "jump": "Compare two listening cues",
+    "tool": "Listening room",
+    "toolPath": "/side-b/experience/#releases",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Listening room"
+      },
+      {
+        "slug": "listening-sessions",
+        "label": "Listening sessions",
+        "title": "A room for a record",
+        "intro": "Two concept listening programmes use the same three previews to tell different stories. Try the sequences at home through the player.",
+        "actions": [
+          {
+            "label": "Listening programmes",
+            "href": "#studies"
+          }
+        ]
+      },
+      {
+        "slug": "release-catalogue",
+        "label": "Release catalogue",
+        "title": "Three cuts in rotation",
+        "intro": "A listening index for the label’s original synthesized previews. Choose a release by tempo, movement or the texture of its lead voice.",
+        "photo": {
+          "src": "/media/side-b/editorial.webp",
+          "alt": "A vinyl record playing in the Side B listening room"
+        },
+        "actions": [
+          {
+            "label": "Release notes",
+            "href": "#studies"
+          }
+        ]
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Listening log"
+      }
+    ],
+    "note": "Independent electronic label",
+    "strap": "Three releases, three tempos. Cue a preview, find the next transition and keep a listening log.",
+    "footnote": "Original synthesised previews",
+    "footGroups": [
+      {
+        "title": "Listen to the label",
+        "links": [
+          {
+            "label": "Listening room",
+            "href": "/side-b/experience/"
+          },
+          {
+            "label": "Listening log",
+            "href": "/side-b/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "The record shelf",
+        "links": [
+          {
+            "label": "Listening sessions",
+            "href": "/side-b/listening-sessions/"
+          },
+          {
+            "label": "Release catalogue",
+            "href": "/side-b/release-catalogue/"
+          }
+        ]
+      }
+    ],
+    "guides": [],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Listening sessions",
+        "summary": "Two concept listening programmes use the same three previews to tell different stories. Try the sequences at home through the player.",
+        "href": "/side-b/listening-sessions/"
+      },
+      {
+        "name": "Release catalogue",
+        "summary": "A listening index for the label’s original synthesized previews. Choose a release by tempo, movement or the texture of its lead voice.",
+        "href": "/side-b/release-catalogue/"
+      },
+      {
+        "name": "Listening log",
+        "summary": "Listen to a release twice. Follow the rhythm first, then the shape of the melody. Use the second pass to decide where it belongs in a set.",
+        "href": "/side-b/fieldbook/"
+      }
+    ],
+    "group": "Play & learn",
+    "latest": false,
+    "cover": "/media/side-b/editorial.webp",
+    "worksheet": {
+      "label": "Listening log",
+      "intro": "Listen to a release twice. Follow the rhythm first, then the shape of the melody. Use the second pass to decide where it belongs in a set.",
+      "prompts": [
+        {
+          "name": "Release and setting",
+          "hint": "Choose Signal Drift, Last Platform or Leaf Pattern. Note headphones or room speakers."
+        },
+        {
+          "name": "First impression",
+          "hint": "Which rhythm or texture catches your attention before the phrase repeats?"
+        },
+        {
+          "name": "Transition cue",
+          "hint": "Describe the moment when the next piece could enter without crowding the motif."
+        },
+        {
+          "name": "Sequence decision",
+          "hint": "Choose an opener and a closer, then explain what changes between them."
+        }
+      ]
+    },
+    "toolIntro": "Browse the release sleeves and listen to original synthesized previews.",
+    "toolAnchors": [
+      "artartist",
+      "catalog",
+      "ed-title",
+      "releases"
+    ]
+  },
+  {
+    "slug": "ridgeline",
+    "name": "Ridgeline",
+    "sector": "Outdoor exploration",
+    "locations": "Portland",
+    "summary": "Find a trail by length and difficulty, then explore its route.",
+    "business": "For destination publishers helping visitors choose an outing by distance, ascent and terrain.",
+    "design": "field",
+    "brand": "#2b483a",
+    "accent": "#dbe4b5",
+    "hero": "Follow the contours.",
+    "lead": "Browse six imagined walks by the shape of the day: a quiet loop by a brook, a steady ascent to a saddle, or a longer traverse over open ground. Each entry pairs narrative notes with an elevation profile.",
+    "photo": {
+      "src": "/media/ridgeline/editorial.webp",
+      "alt": "A narrow path crossing a sunlit alpine ridge above layers of mist"
+    },
+    "jump": "Compare two route cards",
+    "tool": "Trail atlas",
+    "toolPath": "/ridgeline/experience/#atlas",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Trail atlas"
+      },
+      {
+        "slug": "landscape-studies",
+        "label": "Landscape studies",
+        "title": "Reading the landscape.",
+        "intro": "Two interpretations of a walking atlas, developed for imagined briefs in the United States and the European Union. Each turns a different landscape question into a way to browse the six fictional routes.",
+        "photo": {
+          "src": "/media/ridgeline/editorial.webp",
+          "alt": "A narrow ridge above layers of mist"
+        },
+        "actions": []
+      },
+      {
+        "slug": "map-room",
+        "label": "Map room",
+        "title": "How to read a route card.",
+        "intro": "Distance, ascent and route form describe different aspects of a walk. Read all three together before opening the route notes.",
+        "photo": {
+          "src": "/media/ridgeline/editorial.webp",
+          "alt": "A narrow ridge above layers of mist"
+        },
+        "actions": []
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Route comparison"
+      }
+    ],
+    "note": "Independent walking atlas",
+    "strap": "Read the distance alongside the ascent. Open the route profile, then compare it with another walk.",
+    "footnote": "Illustrative landscapes and fictional routes",
+    "footGroups": [
+      {
+        "title": "Explore the atlas",
+        "links": [
+          {
+            "label": "Trail atlas",
+            "href": "/ridgeline/experience/"
+          },
+          {
+            "label": "Route comparison",
+            "href": "/ridgeline/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Read the terrain",
+        "links": [
+          {
+            "label": "Landscape studies",
+            "href": "/ridgeline/landscape-studies/"
+          },
+          {
+            "label": "Map room",
+            "href": "/ridgeline/map-room/"
+          }
+        ]
+      }
+    ],
+    "guides": [],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Landscape studies",
+        "summary": "Two interpretations of a walking atlas, developed for imagined briefs in the United States and the European Union. Each turns a different landscape question into a way to browse the six fictional routes.",
+        "href": "/ridgeline/landscape-studies/"
+      },
+      {
+        "name": "Map room",
+        "summary": "Distance, ascent and route form describe different aspects of a walk. Read all three together before opening the route notes.",
+        "href": "/ridgeline/map-room/"
+      },
+      {
+        "name": "Route comparison",
+        "summary": "Choose two fictional walks and compare the shape of the outing, from the first climb to the return. The atlas profiles provide the distance and ascent.",
+        "href": "/ridgeline/fieldbook/"
+      }
+    ],
+    "group": "Book & plan",
+    "latest": false,
+    "cover": "/media/ridgeline/editorial.webp",
+    "worksheet": {
+      "label": "Route comparison",
+      "intro": "Choose two fictional walks and compare the shape of the outing, from the first climb to the return. The atlas profiles provide the distance and ascent.",
+      "prompts": [
+        {
+          "name": "First route",
+          "hint": "Copy the route name, distance and elevation gain from the atlas."
+        },
+        {
+          "name": "Alternative route",
+          "hint": "Pick a contrasting loop or out-and-back and record the same figures."
+        },
+        {
+          "name": "Profile reading",
+          "hint": "Which part of the profile carries the longest climb? Where would the scenery change?"
+        },
+        {
+          "name": "Selection",
+          "hint": "State which route fits your imagined walking brief and why."
+        }
+      ]
+    },
+    "toolIntro": "Find a trail by length and difficulty, then explore its route.",
+    "toolAnchors": [
+      "atlas",
+      "count",
+      "detail",
+      "difficulty",
+      "distance",
+      "ed-title",
+      "notes",
+      "routes",
+      "terrain"
+    ]
+  },
+  {
+    "slug": "night-frame",
+    "name": "Night Frame",
+    "sector": "Film & culture",
+    "locations": "New York & Marseille",
+    "summary": "Browse festival screenings and build your own film shortlist.",
+    "business": "For festivals helping audiences build a screening shortlist around time and taste.",
+    "design": "culture",
+    "brand": "#3f2036",
+    "accent": "#f7b19b",
+    "hero": "Night Frame.",
+    "lead": "A weekend of independent film in six screenings. Begin with a chamber drama on Saturday, follow a documentary across the river on Sunday, or assemble a double bill around a question of your own.",
+    "photo": {
+      "src": "/media/night-frame/editorial.webp",
+      "alt": "Velvet seats and aisle lights in an intimate independent cinema"
+    },
+    "jump": "Compare two film evenings",
+    "tool": "Film programme",
+    "toolPath": "/night-frame/experience/#programme",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Film programme"
+      },
+      {
+        "slug": "audience-guide",
+        "label": "Audience guide",
+        "title": "Plan the weekend",
+        "intro": "A practical companion to the six-film concept programme. The schedule uses the festival’s local 24-hour clock and your shortlist stays in this browser.",
+        "actions": [
+          {
+            "label": "Weekend planner",
+            "href": "#studies"
+          }
+        ]
+      },
+      {
+        "slug": "curators-notebook",
+        "label": "Curator’s notebook",
+        "title": "Reading the programme",
+        "intro": "Two guest-curation briefs for the fictional weekend pair films by a question. Choose the pairing that interests you, then save the individual screenings in the programme.",
+        "photo": {
+          "src": "/media/night-frame/editorial.webp",
+          "alt": "Velvet auditorium seats facing a softly illuminated cinema screen"
+        },
+        "actions": [
+          {
+            "label": "Curatorial notes",
+            "href": "#studies"
+          }
+        ]
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Screening diary"
+      }
+    ],
+    "note": "Independent film weekend",
+    "strap": "Build a double bill, follow a director’s visual thread and keep a note when the house lights rise.",
+    "footnote": "Programme times use the local 24-hour clock",
+    "footGroups": [
+      {
+        "title": "The screenings",
+        "links": [
+          {
+            "label": "Film programme",
+            "href": "/night-frame/experience/"
+          },
+          {
+            "label": "Screening diary",
+            "href": "/night-frame/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Festival reading",
+        "links": [
+          {
+            "label": "Audience guide",
+            "href": "/night-frame/audience-guide/"
+          },
+          {
+            "label": "Curator’s notebook",
+            "href": "/night-frame/curators-notebook/"
+          }
+        ]
+      }
+    ],
+    "guides": [],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Audience guide",
+        "summary": "A practical companion to the six-film concept programme. The schedule uses the festival’s local 24-hour clock and your shortlist stays in this browser.",
+        "href": "/night-frame/audience-guide/"
+      },
+      {
+        "name": "Curator’s notebook",
+        "summary": "Two guest-curation briefs for the fictional weekend pair films by a question. Choose the pairing that interests you, then save the individual screenings in the programme.",
+        "href": "/night-frame/curators-notebook/"
+      },
+      {
+        "name": "Screening diary",
+        "summary": "Turn a weekend shortlist into a viewing diary. Choose a pair of films and a question that will carry from one screening to the next.",
+        "href": "/night-frame/fieldbook/"
+      }
+    ],
+    "group": "Book & plan",
+    "latest": false,
+    "cover": "/media/night-frame/editorial.webp",
+    "worksheet": {
+      "label": "Screening diary",
+      "intro": "Turn a weekend shortlist into a viewing diary. Choose a pair of films and a question that will carry from one screening to the next.",
+      "prompts": [
+        {
+          "name": "Double bill",
+          "hint": "Record both film titles, screening days and local start times."
+        },
+        {
+          "name": "Viewing question",
+          "hint": "Choose something observable, such as the way a doorway frames a character."
+        },
+        {
+          "name": "First screening",
+          "hint": "Describe one image or sound that answered your question."
+        },
+        {
+          "name": "After the second film",
+          "hint": "What did the second filmmaker do differently with the same idea?"
+        }
+      ]
+    },
+    "toolIntro": "Browse festival screenings and build your own film shortlist.",
+    "toolAnchors": [
+      "count",
+      "ed-title",
+      "list",
+      "programme",
+      "status"
+    ]
+  },
+  {
+    "slug": "warp-weft",
+    "name": "Warp & Weft",
+    "sector": "Textile design",
+    "locations": "Seattle & Copenhagen",
+    "summary": "Explore woven collections and compose a new pattern with your own colorway.",
+    "business": "For textile studios turning material exploration into precise sample specifications.",
+    "design": "atelier",
+    "brand": "#503440",
+    "accent": "#f0c7ad",
+    "hero": "Cloth in conversation.",
+    "lead": "A textile changes character between a sample in the hand and a length stretched across a seat. Explore three woven families, compare their repeats and take a colour study into a room.",
+    "photo": {
+      "src": "/media/warp-weft/editorial.webp",
+      "alt": "Wooden handloom with rust, cream and plum threads in a geometric textile"
+    },
+    "jump": "Compare two swatch requests",
+    "tool": "Swatch table",
+    "toolPath": "/warp-weft/experience/#sampling",
+    "pages": [
+      {
+        "slug": "experience",
+        "label": "Swatch table"
+      },
+      {
+        "slug": "interior-commissions",
+        "label": "Interior commissions",
+        "title": "Cloth in a room",
+        "intro": "Two interior concepts follow a textile from its first colour study to its placement in a room. Use the sample table to reinterpret the design direction.",
+        "photo": {
+          "src": "/media/warp-weft/editorial.webp",
+          "alt": "Rust and cream threads woven on a wooden handloom"
+        },
+        "actions": [
+          {
+            "label": "Interior studies",
+            "href": "#studies"
+          }
+        ]
+      },
+      {
+        "slug": "materials-journal",
+        "label": "Materials journal",
+        "title": "Notes from the loom",
+        "intro": "A studio exercise in reading cloth. Each entry isolates one element of a weave so a client can compare samples before choosing a direction.",
+        "actions": [
+          {
+            "label": "Material studies",
+            "href": "#studies"
+          }
+        ]
+      },
+      {
+        "slug": "fieldbook",
+        "label": "Sample specification"
+      }
+    ],
+    "note": "Independent textile studio",
+    "strap": "Follow a single thread across a repeat, then sample a colourway for the room it will inhabit.",
+    "footnote": "Field Check · Broken Tide · Terrace",
+    "footGroups": [
+      {
+        "title": "Sample a textile",
+        "links": [
+          {
+            "label": "Swatch table",
+            "href": "/warp-weft/experience/"
+          },
+          {
+            "label": "Sample specification",
+            "href": "/warp-weft/fieldbook/"
+          }
+        ]
+      },
+      {
+        "title": "Studio references",
+        "links": [
+          {
+            "label": "Interior commissions",
+            "href": "/warp-weft/interior-commissions/"
+          },
+          {
+            "label": "Materials journal",
+            "href": "/warp-weft/materials-journal/"
+          }
+        ]
+      }
+    ],
+    "guides": [],
+    "namedGuides": {},
+    "related": [
+      {
+        "name": "Interior commissions",
+        "summary": "Two interior concepts follow a textile from its first colour study to its placement in a room. Use the sample table to reinterpret the design direction.",
+        "href": "/warp-weft/interior-commissions/"
+      },
+      {
+        "name": "Materials journal",
+        "summary": "A studio exercise in reading cloth. Each entry isolates one element of a weave so a client can compare samples before choosing a direction.",
+        "href": "/warp-weft/materials-journal/"
+      },
+      {
+        "name": "Sample specification",
+        "summary": "Specify one fabric direction for an interior. Start with the room and application, then record enough detail to recreate the sample at the swatch table.",
+        "href": "/warp-weft/fieldbook/"
+      }
+    ],
+    "group": "Configure & shop",
+    "latest": false,
+    "cover": "/media/warp-weft/editorial.webp",
+    "worksheet": {
+      "label": "Sample specification",
+      "intro": "Specify one fabric direction for an interior. Start with the room and application, then record enough detail to recreate the sample at the swatch table.",
+      "prompts": [
+        {
+          "name": "Placement",
+          "hint": "Window seat, cushion or wall panel? Note how far away the viewer will stand."
+        },
+        {
+          "name": "Weave and repeat",
+          "hint": "Record the pattern name and repeat setting shown in the sampler."
+        },
+        {
+          "name": "Colour relationship",
+          "hint": "Which tone should read as the ground, and which should carry the motif?"
+        },
+        {
+          "name": "Approval note",
+          "hint": "Describe the crop or contrast you want to compare in the next sample."
+        }
+      ]
+    },
+    "toolIntro": "Explore woven collections and compose a new pattern with your own colorway.",
+    "toolAnchors": [
+      "caption",
+      "collections",
+      "cover",
+      "ed-title",
+      "lab-heading",
+      "live",
+      "pattern",
+      "repeat",
+      "repeat-value",
+      "reset",
+      "sampling"
+    ]
+  }
+]

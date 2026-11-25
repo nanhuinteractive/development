@@ -1,0 +1,434 @@
+[data-tool="ridgeline"] * {
+  box-sizing: border-box;
+}
+[data-tool="ridgeline"] {
+  scroll-behavior: smooth;
+}
+[data-tool="ridgeline"] {
+  margin: 0;
+  background: #f5f1e6;
+  color: #193b33;
+  font:
+    17px/1.55 "Inter",
+    Arial,
+    sans-serif;
+}
+[data-tool="ridgeline"] a,
+[data-tool="ridgeline"] button,
+[data-tool="ridgeline"] select {
+  color: inherit;
+}
+[data-tool="ridgeline"] a {
+  text-underline-offset: 5px;
+}
+[data-tool="ridgeline"] a:focus-visible,
+[data-tool="ridgeline"] button:focus-visible,
+[data-tool="ridgeline"] select:focus-visible {
+  outline: 3px solid #dc5d26;
+  outline-offset: 4px;
+}
+[data-tool="ridgeline"] header,
+[data-tool="ridgeline"] .studio-content,
+[data-tool="ridgeline"] footer {
+  width: min(1380px, 100%);
+  margin: auto;
+}
+[data-tool="ridgeline"] header,
+[data-tool="ridgeline"] footer,
+[data-tool="ridgeline"] .sectionhead,
+[data-tool="ridgeline"] .finders,
+[data-tool="ridgeline"] .row,
+[data-tool="ridgeline"] .key,
+[data-tool="ridgeline"] .topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+[data-tool="ridgeline"] header,
+[data-tool="ridgeline"] footer {
+  padding: 20px clamp(20px, 5vw, 80px);
+}
+[data-tool="ridgeline"] header {
+  border-bottom: 1px solid #a6afa0;
+}
+[data-tool="ridgeline"] .brand {
+  font-weight: 800;
+  font-size: 23px;
+  letter-spacing: -0.06em;
+  text-decoration: none;
+}
+[data-tool="ridgeline"] .mark {
+  display: inline-block;
+  width: 26px;
+  height: 17px;
+  border-left: 6px solid;
+  border-top: 6px solid;
+  transform: rotate(45deg) skew(-9deg, -9deg);
+  margin-right: 8px;
+}
+[data-tool="ridgeline"] header nav {
+  display: flex;
+  gap: 24px;
+}
+[data-tool="ridgeline"] header nav a,
+[data-tool="ridgeline"] footer a {
+  font-size: 14px;
+}
+[data-tool="ridgeline"] .hero {
+  margin: clamp(12px, 2.5vw, 36px);
+  position: relative;
+  min-height: 520px;
+  background: #173c35;
+  overflow: hidden;
+  color: #fff8db;
+  isolation: isolate;
+}
+[data-tool="ridgeline"] .hero canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+[data-tool="ridgeline"] .hero:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #173c35 0%, #173c35e0 18%, #173c3500 72%);
+  z-index: -1;
+}
+[data-tool="ridgeline"] .intro {
+  padding: clamp(24px, 5vw, 76px);
+  max-width: 670px;
+}
+[data-tool="ridgeline"] .type {
+  font:
+    700 13px/1.5 "Courier Prime",
+    monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+[data-tool="ridgeline"] .intro h1 {
+  font-family: "Castoro", Georgia, serif;
+  line-height: 0.92;
+  font-size: clamp(68px, 8.7vw, 138px);
+  font-weight: 400;
+  letter-spacing: -0.075em;
+  margin: 42px 0 22px;
+}
+[data-tool="ridgeline"] .intro h1 em {
+  color: #d2e6a9;
+}
+[data-tool="ridgeline"] .intro p {
+  max-width: 350px;
+  margin: 14px 0 30px;
+}
+[data-tool="ridgeline"] .jump {
+  display: inline-block;
+  background: #e5ebc6;
+  padding: 11px 20px;
+  color: #173c35;
+  text-decoration: none;
+  font-weight: bold;
+}
+[data-tool="ridgeline"] .coord {
+  position: absolute;
+  bottom: 18px;
+  right: 24px;
+  color: #f4f3db;
+  background: #173c35;
+  padding: 4px 7px;
+}
+[data-tool="ridgeline"] .atlas {
+  padding: 36px clamp(20px, 5vw, 80px) 70px;
+}
+[data-tool="ridgeline"] h2 {
+  font:
+    normal clamp(38px, 5.5vw, 74px) / 1 "Castoro",
+    Georgia,
+    serif;
+  letter-spacing: -0.064em;
+  margin: 9px 0 28px;
+}
+[data-tool="ridgeline"] .sectionhead {
+  align-items: end;
+}
+[data-tool="ridgeline"] .finders {
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 20px 32px;
+  border-block: 1px solid #a6afa0;
+  padding: 16px 0;
+}
+[data-tool="ridgeline"] .finders label {
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+[data-tool="ridgeline"] select {
+  font: inherit;
+  border: 1px solid #758a7e;
+  background: #faf7ed;
+  padding: 7px 30px 7px 9px;
+  border-radius: 0;
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, #193b33 50%),
+    linear-gradient(135deg, #193b33 50%, transparent 50%);
+  background-position:
+    calc(100% - 13px) 54%,
+    calc(100% - 9px) 54%;
+  background-size: 4px 4px;
+  background-repeat: no-repeat;
+}
+[data-tool="ridgeline"] .count {
+  margin-left: auto;
+  font: 14px monospace;
+}
+[data-tool="ridgeline"] .row {
+  padding: 21px 0;
+  border-bottom: 1px solid #b5bbaa;
+  display: grid;
+  grid-template-columns: 1fr 135px 130px 125px;
+}
+[data-tool="ridgeline"] .name {
+  font:
+    normal clamp(23px, 3vw, 39px) / 1.2 "Castoro",
+    Georgia,
+    serif;
+  letter-spacing: -0.04em;
+}
+[data-tool="ridgeline"] .row small {
+  font-size: 14px;
+}
+[data-tool="ridgeline"] .row button,
+[data-tool="ridgeline"] dialog button,
+[data-tool="ridgeline"] .empty button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid currentColor;
+  background: none;
+  padding: 7px 12px;
+}
+[data-tool="ridgeline"] .row button:hover,
+[data-tool="ridgeline"] dialog button:hover,
+[data-tool="ridgeline"] .empty button:hover {
+  background: #193b33;
+  color: #fff;
+}
+[data-tool="ridgeline"] .empty {
+  padding: 30px 0;
+}
+[data-tool="ridgeline"] footer {
+  border-top: 1px solid #a6afa0;
+  font-size: 14px;
+}
+[data-tool="ridgeline"] dialog {
+  width: min(610px, calc(100% - 32px));
+  max-height: 88vh;
+  border: 0;
+  background: #f5f1e6;
+  color: #193b33;
+  padding: clamp(20px, 4vw, 42px);
+  overflow-y: auto;
+}
+[data-tool="ridgeline"] dialog::backdrop {
+  background: #0b201dcc;
+}
+[data-tool="ridgeline"] dialog h2 {
+  margin: 22px 0;
+}
+[data-tool="ridgeline"] dialog h3 {
+  font:
+    normal 26px Georgia,
+    serif;
+}
+[data-tool="ridgeline"] .facts {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  border-block: 1px solid #a6afa0;
+  padding: 14px 0;
+}
+[data-tool="ridgeline"] .facts dt {
+  font-size: 14px;
+}
+[data-tool="ridgeline"] .facts dd {
+  margin: 0;
+  font-weight: 700;
+}
+[data-tool="ridgeline"] dialog canvas {
+  width: 100%;
+  height: 140px;
+  background: #e0e6cf;
+}
+[data-tool="ridgeline"] .empty p {
+  margin-top: 0;
+}
+@media (max-width: 700px) {
+  [data-tool="ridgeline"] header nav {
+    gap: 12px;
+  }
+  [data-tool="ridgeline"] .hero {
+    min-height: 520px;
+  }
+  [data-tool="ridgeline"] .hero:after {
+    background: linear-gradient(90deg, #173c35ed, #173c35b0 45%, #173c3522);
+  }
+  [data-tool="ridgeline"] .intro {
+    padding-top: 45px;
+  }
+  [data-tool="ridgeline"] .row {
+    grid-template-columns: 1fr 1fr auto;
+    gap: 8px;
+  }
+  [data-tool="ridgeline"] .name {
+    grid-column: 1/-1;
+  }
+  [data-tool="ridgeline"] .count {
+    margin: 0;
+  }
+  [data-tool="ridgeline"] .finders label {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+  [data-tool="ridgeline"] .finders {
+    gap: 13px;
+  }
+  [data-tool="ridgeline"] .coord {
+    font-size: 11px;
+  }
+  [data-tool="ridgeline"] .atlas {
+    padding-top: 24px;
+  }
+  [data-tool="ridgeline"] footer {
+    align-items: start;
+    flex-wrap: wrap;
+  }
+  [data-tool="ridgeline"] .sectionhead {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-tool="ridgeline"] {
+    scroll-behavior: auto;
+  }
+}
+
+[data-tool="ridgeline"] .ed-story {
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 74px);
+  max-width: 1600px;
+  margin: clamp(32px, 5vw, 80px) auto;
+  padding: clamp(18px, 3.7vw, 60px);
+  align-items: center;
+  background: var(--ed-paper);
+  color: var(--ed-ink);
+  text-align: left;
+  border: 0;
+  position: relative;
+}
+[data-tool="ridgeline"] .ed-story figure {
+  display: block;
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+[data-tool="ridgeline"] .ed-story figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.38;
+  object-fit: cover;
+  border-radius: 2px;
+}
+[data-tool="ridgeline"] .ed-story figcaption {
+  margin: 0.7rem 0 0;
+  font:
+    italic 0.9rem/1.45 Georgia,
+    serif;
+  color: inherit;
+}
+[data-tool="ridgeline"] .ed-story .ed-copy {
+  min-width: 0;
+}
+[data-tool="ridgeline"] .ed-story h2 {
+  color: inherit;
+  max-width: 16ch;
+  font:
+    normal clamp(2rem, 3.6vw, 4.2rem) / 1.03 Georgia,
+    serif;
+  letter-spacing: -0.052em;
+  margin: 0 0 0.38em;
+}
+[data-tool="ridgeline"] .ed-story p,
+[data-tool="ridgeline"] .ed-story summary,
+[data-tool="ridgeline"] .ed-story a {
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: inherit;
+}
+[data-tool="ridgeline"] .ed-story p {
+  margin: 0.6rem 0 1rem;
+  max-width: 60ch;
+}
+[data-tool="ridgeline"] .ed-story details {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid currentColor;
+  background: none;
+}
+[data-tool="ridgeline"] .ed-story summary {
+  display: list-item;
+  cursor: pointer;
+  font-weight: 650;
+  padding: 0.74rem 0;
+  list-style: revert;
+}
+[data-tool="ridgeline"] .ed-story a.ed-link {
+  display: inline-block;
+  font-weight: 650;
+  text-underline-offset: 4px;
+  text-decoration: underline;
+  margin-top: 0.7rem;
+}
+[data-tool="ridgeline"] .ed-story :focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+@media (max-width: 800px) {
+  [data-tool="ridgeline"] .ed-story {
+    grid-template-columns: 1fr;
+  }
+  [data-tool="ridgeline"] .ed-story figure img {
+    aspect-ratio: 1.7;
+  }
+}
+@media print {
+  [data-tool="ridgeline"] .ed-story {
+    display: none;
+  }
+}
+[data-tool="ridgeline"] header {
+  flex-wrap: wrap;
+}
+[data-tool="ridgeline"] header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+[data-tool="ridgeline"] header nav a[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

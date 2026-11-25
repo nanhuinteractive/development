@@ -1,0 +1,556 @@
+[data-tool="pawprint-house"] * {
+  box-sizing: border-box;
+}
+[data-tool="pawprint-house"] {
+  scroll-behavior: smooth;
+}
+[data-tool="pawprint-house"] {
+  margin: 0;
+  color: #233d36;
+  background: #fffbf3;
+  font:
+    1rem/1.55 "Trebuchet MS",
+    Arial,
+    sans-serif;
+}
+[data-tool="pawprint-house"] a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+[data-tool="pawprint-house"] button,
+[data-tool="pawprint-house"] select {
+  font: inherit;
+}
+[data-tool="pawprint-house"] button {
+  cursor: pointer;
+}
+[data-tool="pawprint-house"] a:focus-visible,
+[data-tool="pawprint-house"] button:focus-visible,
+[data-tool="pawprint-house"] select:focus-visible {
+  outline: 3px solid #92472a;
+  outline-offset: 3px;
+}
+[data-tool="pawprint-house"] header,
+[data-tool="pawprint-house"] footer,
+[data-tool="pawprint-house"] .frame {
+  max-width: 1280px;
+  padding-inline: clamp(18px, 5vw, 76px);
+  margin: auto;
+}
+[data-tool="pawprint-house"] header,
+[data-tool="pawprint-house"] footer,
+[data-tool="pawprint-house"] nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+[data-tool="pawprint-house"] header {
+  padding-block: 17px;
+}
+[data-tool="pawprint-house"] header strong {
+  font-size: 1.45rem;
+  letter-spacing: -0.07em;
+}
+[data-tool="pawprint-house"] nav {
+  font-size: 0.9rem;
+}
+[data-tool="pawprint-house"] .hero {
+  background: #c9e1c6;
+  border-block: 1px solid #95bda1;
+}
+[data-tool="pawprint-house"] .spread {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6%;
+  padding-block: 40px;
+}
+[data-tool="pawprint-house"] .eyebrow {
+  font: 700 0.82rem/1.5 monospace;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+[data-tool="pawprint-house"] h1,
+[data-tool="pawprint-house"] h2,
+[data-tool="pawprint-house"] h3,
+[data-tool="pawprint-house"] p {
+  margin: 0;
+}
+[data-tool="pawprint-house"] h1,
+[data-tool="pawprint-house"] h2 {
+  font-family: Georgia, serif;
+  letter-spacing: -0.065em;
+  font-weight: 400;
+}
+[data-tool="pawprint-house"] h1 {
+  font-size: clamp(3.8rem, 7.6vw, 7.7rem);
+  line-height: 0.92;
+  margin: 0.22em 0;
+}
+[data-tool="pawprint-house"] h1 em {
+  color: #456d51;
+}
+[data-tool="pawprint-house"] .spread p {
+  font-size: 1.12rem;
+  max-width: 38ch;
+}
+[data-tool="pawprint-house"] .btn,
+[data-tool="pawprint-house"] .smallbtn {
+  border: 1px solid #234537;
+  border-radius: 99px;
+  background: #294f3c;
+  color: white;
+  padding: 10px 18px;
+  font:
+    600 0.96rem/1.4 "Trebuchet MS",
+    sans-serif;
+  text-decoration: none;
+  display: inline-block;
+}
+[data-tool="pawprint-house"] .hero .btn {
+  margin-top: 18px;
+}
+[data-tool="pawprint-house"] .btn[disabled] {
+  opacity: 0.55;
+  cursor: default;
+}
+[data-tool="pawprint-house"] .smallbtn {
+  color: #294f3c;
+  background: #fffbef;
+  padding: 7px 12px;
+  font-size: 0.92rem;
+}
+[data-tool="pawprint-house"] .smallbtn[aria-pressed="true"] {
+  background: #294f3c;
+  color: white;
+}
+[data-tool="pawprint-house"] .portraits {
+  aspect-ratio: 1.35;
+  position: relative;
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  background:
+    repeating-linear-gradient(0deg, #93baa0 0 1px, transparent 1px 44px),
+    repeating-linear-gradient(90deg, #93baa0 0 1px, transparent 1px 44px);
+  overflow: hidden;
+  border-radius: 50% 48% 30% 40%;
+}
+[data-tool="pawprint-house"] .portraits .art {
+  position: absolute;
+  width: 62%;
+  height: 73%;
+  left: 3%;
+  bottom: 6%;
+  transform: rotate(-11deg);
+  border: 8px solid #fcf2de;
+  box-shadow: 0 3px 7px #37513b55;
+}
+[data-tool="pawprint-house"] .portraits .art:nth-child(2) {
+  width: 48%;
+  height: 57%;
+  left: auto;
+  right: 3%;
+  bottom: 2%;
+  transform: rotate(12deg);
+}
+[data-tool="pawprint-house"] .art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--bg);
+}
+[data-tool="pawprint-house"] .face {
+  display: block;
+  width: 53%;
+  height: 68%;
+  max-height: 150px;
+  max-width: 145px;
+  position: relative;
+  isolation: isolate;
+  filter: drop-shadow(1px 5px 0 #0001);
+}
+[data-tool="pawprint-house"] .skull,
+[data-tool="pawprint-house"] .ear,
+[data-tool="pawprint-house"] .eye,
+[data-tool="pawprint-house"] .snout,
+[data-tool="pawprint-house"] .nose,
+[data-tool="pawprint-house"] .stripe {
+  position: absolute;
+  display: block;
+}
+[data-tool="pawprint-house"] .skull {
+  inset: 12% 5% 2%;
+  border-radius: 43% 43% 48% 48%;
+  background: var(--fur);
+}
+[data-tool="pawprint-house"] .ear {
+  width: 34%;
+  height: 53%;
+  background: var(--fur);
+  top: 8%;
+  border-radius: 55% 18% 65% 34%;
+  transform: rotate(18deg);
+  left: 0;
+  z-index: -1;
+  filter: brightness(0.85);
+}
+[data-tool="pawprint-house"] .ear.r {
+  left: auto;
+  right: 0;
+  transform: scaleX(-1) rotate(18deg);
+}
+[data-tool="pawprint-house"] .cat .ear {
+  height: 54%;
+  top: -4%;
+  width: 44%;
+  clip-path: polygon(7% 0, 100% 88%, 15% 100%);
+  border-radius: 10%;
+  transform: rotate(-7deg);
+}
+[data-tool="pawprint-house"] .cat .ear.r {
+  transform: scaleX(-1) rotate(-7deg);
+}
+[data-tool="pawprint-house"] .eye {
+  background: #242f28;
+  width: 7%;
+  height: 8%;
+  border-radius: 50%;
+  top: 48%;
+  left: 25%;
+  box-shadow: inset 1px 1px 0 #faf1cc;
+}
+[data-tool="pawprint-house"] .eye.r {
+  left: auto;
+  right: 25%;
+}
+[data-tool="pawprint-house"] .snout {
+  background: var(--muzzle);
+  width: 51%;
+  height: 38%;
+  left: 24%;
+  top: 56%;
+  border-radius: 50%;
+}
+[data-tool="pawprint-house"] .nose {
+  background: #443029;
+  width: 17%;
+  height: 10%;
+  left: 41%;
+  top: 57%;
+  border-radius: 50% 50% 70% 70%;
+}
+[data-tool="pawprint-house"] .stripe {
+  width: 17%;
+  height: 32%;
+  top: 0;
+  left: 42%;
+  border-radius: 0 0 60% 60%;
+  background: var(--muzzle);
+  opacity: 0.82;
+}
+[data-tool="pawprint-house"] .cat .snout:before,
+[data-tool="pawprint-house"] .cat .snout:after {
+  content: "";
+  position: absolute;
+  top: 55%;
+  width: 70%;
+  height: 5px;
+  border-block: 1px solid #514937;
+  left: -40%;
+  transform: rotate(9deg);
+}
+[data-tool="pawprint-house"] .cat .snout:after {
+  left: auto;
+  right: -40%;
+  transform: rotate(-9deg);
+}
+[data-tool="pawprint-house"] .title {
+  padding: 40px 0 15px;
+}
+[data-tool="pawprint-house"] .title h2 {
+  font-size: clamp(2.6rem, 4.6vw, 4.8rem);
+  line-height: 1.06;
+}
+[data-tool="pawprint-house"] .title p {
+  margin-top: 8px;
+  max-width: 64ch;
+}
+[data-tool="pawprint-house"] .filters {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 8px 0 20px;
+}
+[data-tool="pawprint-house"] label {
+  font-size: 0.92rem;
+  font-weight: bold;
+}
+[data-tool="pawprint-house"] select {
+  display: block;
+  background: #fffdf9;
+  color: #233d36;
+  padding: 9px 11px;
+  border: 1px solid #94a994;
+  border-radius: 6px;
+  max-width: 100%;
+  margin-top: 3px;
+}
+[data-tool="pawprint-house"] input {
+  accent-color: #326041;
+}
+[data-tool="pawprint-house"] .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+[data-tool="pawprint-house"] .pet {
+  border: 1px solid #b4c6b3;
+  background: #fffef8;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+[data-tool="pawprint-house"] .pet .art {
+  height: 156px;
+}
+[data-tool="pawprint-house"] .pet .body {
+  padding: 14px 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 7px;
+}
+[data-tool="pawprint-house"] .pet h3 {
+  font: 400 1.8rem Georgia;
+}
+[data-tool="pawprint-house"] .meta,
+[data-tool="pawprint-house"] .result {
+  font: 0.87rem/1.5 monospace;
+  color: #426051;
+}
+[data-tool="pawprint-house"] .pet summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+[data-tool="pawprint-house"] .pet details p {
+  padding-top: 5px;
+}
+[data-tool="pawprint-house"] .pet .smallbtn {
+  margin-top: auto;
+}
+[data-tool="pawprint-house"] .planner {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 6%;
+  border: 1px solid #d4b892;
+  background: #fae9cf;
+  border-radius: 12px;
+  padding: clamp(18px, 3vw, 40px);
+  margin: 38px 0;
+}
+[data-tool="pawprint-house"] .planner h2 {
+  font-size: clamp(2.4rem, 4vw, 4.2rem);
+  line-height: 1;
+}
+[data-tool="pawprint-house"] .planner label {
+  display: block;
+  margin-bottom: 12px;
+}
+[data-tool="pawprint-house"] .planner select {
+  width: 100%;
+}
+[data-tool="pawprint-house"] .planner p {
+  margin: 12px 0;
+}
+[data-tool="pawprint-house"] .planner .result {
+  color: #304e3f;
+}
+[data-tool="pawprint-house"] .notes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin: 6px 0 40px;
+}
+[data-tool="pawprint-house"] .notes h3 {
+  font: 400 1.5rem Georgia;
+  margin-bottom: 5px;
+}
+[data-tool="pawprint-house"] footer {
+  padding-block: 18px;
+  border-top: 1px solid #bdcbb9;
+  font-size: 0.9rem;
+}
+@media (max-width: 760px) {
+  [data-tool="pawprint-house"] .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  [data-tool="pawprint-house"] .spread,
+  [data-tool="pawprint-house"] .planner {
+    grid-template-columns: 1fr;
+  }
+  [data-tool="pawprint-house"] .portraits {
+    max-height: 240px;
+    width: min(100%, 420px);
+    margin: auto;
+  }
+  [data-tool="pawprint-house"] .spread {
+    gap: 20px;
+  }
+  [data-tool="pawprint-house"] .notes {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+}
+@media (max-width: 480px) {
+  [data-tool="pawprint-house"] .grid {
+    grid-template-columns: 1fr;
+  }
+  [data-tool="pawprint-house"] nav {
+    gap: 12px;
+  }
+  [data-tool="pawprint-house"] .filters label {
+    flex: auto;
+  }
+  [data-tool="pawprint-house"] .filters select {
+    width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-tool="pawprint-house"] {
+    scroll-behavior: auto;
+  }
+}
+
+[data-tool="pawprint-house"] .latest-photo {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+  border-radius: 3px;
+}
+[data-tool="pawprint-house"] .project-guide {
+  box-sizing: border-box;
+  margin: clamp(32px, 6vw, 92px) auto;
+  padding: clamp(22px, 4vw, 62px);
+  max-width: 1440px;
+  border-block: 1px solid currentColor;
+  background: var(--guide-bg);
+  color: var(--guide-fg);
+  text-align: left;
+}
+[data-tool="pawprint-house"] .project-guide .guide-head {
+  display: grid;
+  grid-template-columns: minmax(210px, 0.9fr) minmax(250px, 1fr);
+  align-items: end;
+  gap: 1rem 5%;
+  margin-bottom: clamp(24px, 4vw, 48px);
+}
+[data-tool="pawprint-house"] .project-guide h2,
+[data-tool="pawprint-house"] .project-guide h3 {
+  color: inherit;
+  margin: 0;
+  letter-spacing: -0.045em;
+  line-height: 1.07;
+  text-transform: none;
+}
+[data-tool="pawprint-house"] .project-guide h2 {
+  font-size: clamp(2.35rem, 4.6vw, 5rem);
+  max-width: 18ch;
+}
+[data-tool="pawprint-house"] .project-guide h3 {
+  font-size: clamp(1.45rem, 2.3vw, 2.45rem);
+  max-width: 23ch;
+}
+[data-tool="pawprint-house"] .project-guide .guide-head p {
+  font-size: 1.05rem;
+  max-width: 58ch;
+  margin: 0;
+}
+[data-tool="pawprint-house"] .project-guide .guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 3.4vw, 48px);
+}
+[data-tool="pawprint-house"] .project-guide .guide-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 0;
+  border-top: 2px solid currentColor;
+  background: transparent;
+  color: inherit;
+  padding: 18px 0 0;
+  margin: 0;
+  min-width: 0;
+}
+[data-tool="pawprint-house"] .project-guide .guide-item p {
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.55;
+  margin: 12px 0 20px;
+  color: inherit;
+  max-width: 58ch;
+}
+[data-tool="pawprint-house"] .project-guide .guide-meta {
+  font-size: 0.88rem;
+  margin: 0 0 9px;
+  line-height: 1.4;
+}
+[data-tool="pawprint-house"] .project-guide a.guide-use {
+  margin: auto 0 0;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  padding: 3px 0;
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  font-weight: bold;
+}
+[data-tool="pawprint-house"] .guide-use:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+@media (max-width: 760px) {
+  [data-tool="pawprint-house"] .project-guide .guide-head,
+  [data-tool="pawprint-house"] .project-guide .guide-grid {
+    grid-template-columns: 1fr;
+  }
+  [data-tool="pawprint-house"] .project-guide h2 {
+    max-width: none;
+  }
+  [data-tool="pawprint-house"] .project-guide .guide-grid {
+    gap: 22px;
+  }
+  [data-tool="pawprint-house"] .latest-photo {
+    aspect-ratio: 1.6;
+  }
+}
+@media print {
+  [data-tool="pawprint-house"] .project-guide,
+  [data-tool="pawprint-house"] .latest-photo {
+    display: none !important;
+  }
+}
+
+[data-tool="pawprint-house"] header {
+  flex-wrap: wrap;
+}
+[data-tool="pawprint-house"] header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+[data-tool="pawprint-house"] header nav a[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}

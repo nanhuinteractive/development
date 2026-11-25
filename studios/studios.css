@@ -1,0 +1,61 @@
+.studio-island {
+  display: flow-root;
+  min-width: 0;
+}
+.studio-island canvas {
+  max-width: 100%;
+}
+.studio-island img[src] {
+  max-width: 100%;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+}
+.studio-island .workspace-intro {
+  width: min(92%, 1400px);
+  margin-inline: auto;
+  padding-block: clamp(35px, 5vw, 85px);
+}
+.studio-island .workspace-intro h1 {
+  font:
+    400 clamp(3.25rem, 6.7vw, 7.5rem) / 0.96 var(--serif),
+    Georgia,
+    serif;
+  letter-spacing: -0.055em;
+  margin: 0 0 0.25em;
+}
+.studio-island .workspace-intro p {
+  max-width: 62ch;
+  line-height: 1.55;
+}
+.studio-island .ed-story img {
+  max-width: 100%;
+  height: auto !important;
+  object-fit: contain !important;
+  aspect-ratio: auto !important;
+}
+.studio-error {
+  padding: 16px;
+  background: #fff4da;
+  color: #362c10;
+}
+.studio-error button {
+  color: inherit;
+}
+@media (max-width: 650px) {
+  .studio-island .workspace-intro h1 {
+    font-size: clamp(2.75rem, 11vw, 4.25rem);
+  }
+}
+.studio-island .studio-content {
+  min-width: 0;
+}
+.studio-island :is(input, select, textarea) {
+  max-width: 100%;
+}
+@media print {
+  .studio-island .workspace-intro,
+  .studio-island .project-guide {
+    display: none;
+  }
+}

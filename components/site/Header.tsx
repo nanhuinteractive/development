@@ -15,7 +15,7 @@ export default function Header({ apps = false }: { apps?: boolean }) {
   const pathname = usePathname();
   const menuButton = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLElement>(null);
-  const links = apps ? [["Apps", "/apps-site"], ["Showcase", "/apps-site/showcase"], ["Acquisitions", "/apps-site/acquisitions"], ["Agency", "/"]] : [["Work", "/case-studies"], ["Services", "/services"], ["Studio", "/about"], ["Process", "/process"]];
+  const links = apps ? [["Apps", "/apps-site"], ["Showcase", "/apps-site/showcase"], ["Acquisitions", "/apps-site/acquisitions"], ["Agency", "/"]] : [["Work", "/case-studies"], ["Portfolio", "/portfolio"], ["Services", "/services"], ["Studio", "/about"], ["Process", "/process"]];
   useEffect(() => {
     if (!open) return;
     const original = document.body.style.overflow;

@@ -1,0 +1,470 @@
+[data-tool="daybreak-roasters"] * {
+  box-sizing: border-box;
+}
+[data-tool="daybreak-roasters"] {
+  scroll-behavior: smooth;
+}
+[data-tool="daybreak-roasters"] {
+  margin: 0;
+  background: #fff6dc;
+  color: #31291d;
+  font:
+    1rem/1.5 "Trebuchet MS",
+    Arial,
+    sans-serif;
+}
+[data-tool="daybreak-roasters"] a {
+  color: inherit;
+  text-underline-offset: 0.22em;
+}
+[data-tool="daybreak-roasters"] header,
+[data-tool="daybreak-roasters"] footer,
+[data-tool="daybreak-roasters"] section {
+  padding-inline: clamp(20px, 6vw, 90px);
+}
+[data-tool="daybreak-roasters"] header,
+[data-tool="daybreak-roasters"] footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-block: 16px;
+  background: #322e22;
+  color: #fff4d6;
+}
+[data-tool="daybreak-roasters"] header b {
+  font:
+    bold 1.5rem/1.1 Georgia,
+    serif;
+}
+[data-tool="daybreak-roasters"] nav {
+  display: flex;
+  gap: 18px;
+}
+[data-tool="daybreak-roasters"] nav a,
+[data-tool="daybreak-roasters"] footer a {
+  font-size: 0.9rem;
+}
+[data-tool="daybreak-roasters"] .hero {
+  padding-block: clamp(38px, 7vw, 92px);
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1fr 1fr;
+  gap: 5vw;
+  background: #f5bf53;
+  overflow: hidden;
+  position: relative;
+}
+[data-tool="daybreak-roasters"] .hero h1,
+[data-tool="daybreak-roasters"] h2,
+[data-tool="daybreak-roasters"] h3 {
+  font:
+    900 3rem/0.95 Georgia,
+    serif;
+  letter-spacing: -0.065em;
+}
+[data-tool="daybreak-roasters"] .hero h1 {
+  font-size: clamp(3.5rem, 7.8vw, 8rem);
+  margin: 0.17em 0;
+}
+[data-tool="daybreak-roasters"] .hero h1 i {
+  color: #713e24;
+}
+[data-tool="daybreak-roasters"] .hero p {
+  max-width: 36ch;
+  font-size: 1.12rem;
+}
+[data-tool="daybreak-roasters"] .tag {
+  font: 0.84rem/1.35 monospace;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+[data-tool="daybreak-roasters"] button,
+[data-tool="daybreak-roasters"] .go {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid #332d20;
+  background: #332d20;
+  color: #fff9e7;
+  padding: 10px 16px;
+  border-radius: 30px;
+}
+[data-tool="daybreak-roasters"] .go {
+  display: inline-block;
+  text-decoration: none;
+}
+[data-tool="daybreak-roasters"] .display {
+  position: relative;
+  background: #de823c;
+  min-height: clamp(280px, 31vw, 430px);
+  overflow: hidden;
+  border-radius: 50% 50% 6% 6%;
+}
+[data-tool="daybreak-roasters"] .sun {
+  position: absolute;
+  width: 67%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ffcf62;
+  left: 16%;
+  top: 7%;
+}
+[data-tool="daybreak-roasters"] .bag {
+  position: absolute;
+  bottom: 11%;
+  left: 18%;
+  width: 34%;
+  height: 70%;
+  transform: rotate(-10deg);
+  background: linear-gradient(
+    95deg,
+    #c1ba98 0 11%,
+    #fff3cb 12% 87%,
+    #dbcca5 88%
+  );
+  box-shadow: 6px 9px 9px #51341844;
+  display: grid;
+  align-content: center;
+  text-align: center;
+  color: #502c21;
+}
+[data-tool="daybreak-roasters"] .bag:before {
+  content: "";
+  position: absolute;
+  top: 5%;
+  left: 0;
+  right: 0;
+  height: 5%;
+  border-block: 2px solid #a79d7d;
+}
+[data-tool="daybreak-roasters"] .bag b {
+  font: 900 clamp(1.3rem, 3.3vw, 3rem) / 0.85 Georgia;
+  letter-spacing: -0.08em;
+}
+[data-tool="daybreak-roasters"] .bag small {
+  font: 0.78rem monospace;
+  margin-top: 8px;
+}
+[data-tool="daybreak-roasters"] .bag.b {
+  background: linear-gradient(
+    95deg,
+    #49513c 0 11%,
+    #667344 12% 87%,
+    #434d36 88%
+  );
+  color: #ffedbd;
+  left: 51%;
+  bottom: 8%;
+  transform: rotate(12deg);
+  height: 61%;
+}
+[data-tool="daybreak-roasters"] .band {
+  padding-block: 48px;
+}
+[data-tool="daybreak-roasters"] .heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+[data-tool="daybreak-roasters"] h2 {
+  font-size: clamp(2.4rem, 4.5vw, 4.8rem);
+  margin: 0.18em 0;
+}
+[data-tool="daybreak-roasters"] h3 {
+  font-size: 1.7rem;
+  margin: 0.25em 0;
+}
+[data-tool="daybreak-roasters"] .catalog {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+[data-tool="daybreak-roasters"] article {
+  border: 1px solid #beb597;
+  background: #fffaf0;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-top: 8px solid var(--tone);
+}
+[data-tool="daybreak-roasters"] article small {
+  font: 0.85rem monospace;
+  color: #514939;
+}
+[data-tool="daybreak-roasters"] article strong {
+  margin: 10px 0 0;
+  font-size: 1rem;
+}
+[data-tool="daybreak-roasters"] article p {
+  margin: 0.35em 0 1em;
+}
+[data-tool="daybreak-roasters"] article button {
+  align-self: start;
+  margin-top: auto;
+}
+[data-tool="daybreak-roasters"] .build {
+  background: #dce1c1;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 4vw;
+}
+[data-tool="daybreak-roasters"] .build p {
+  max-width: 43ch;
+}
+[data-tool="daybreak-roasters"] .manifest {
+  background: #fff9e8;
+  padding: clamp(16px, 3vw, 36px);
+  border-top: 4px solid #3d4d31;
+}
+[data-tool="daybreak-roasters"] .settings {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+[data-tool="daybreak-roasters"] label {
+  display: grid;
+  gap: 3px;
+  font-weight: bold;
+}
+[data-tool="daybreak-roasters"] select {
+  width: 100%;
+  padding: 9px;
+  font: inherit;
+  background: #fffaf0;
+  border: 1px solid #9b997d;
+  color: #322e23;
+}
+[data-tool="daybreak-roasters"] .item,
+[data-tool="daybreak-roasters"] .bill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #c1b99e;
+}
+[data-tool="daybreak-roasters"] .item em {
+  display: block;
+  font-size: 0.86rem;
+  color: #5e5647;
+}
+[data-tool="daybreak-roasters"] .adjust {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+[data-tool="daybreak-roasters"] .adjust button {
+  padding: 0;
+  width: 36px;
+  height: 36px;
+}
+[data-tool="daybreak-roasters"] .bill {
+  font-weight: bold;
+}
+[data-tool="daybreak-roasters"] .muted {
+  font-size: 0.92rem;
+}
+[data-tool="daybreak-roasters"] .status {
+  min-height: 1.5em;
+}
+[data-tool="daybreak-roasters"] button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+[data-tool="daybreak-roasters"] button:focus-visible,
+[data-tool="daybreak-roasters"] a:focus-visible,
+[data-tool="daybreak-roasters"] select:focus-visible {
+  outline: 3px solid #ab481a;
+  outline-offset: 3px;
+}
+[data-tool="daybreak-roasters"] .guides {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+[data-tool="daybreak-roasters"] .guides p {
+  max-width: 40ch;
+}
+[data-tool="daybreak-roasters"] .guides h3 {
+  border-top: 1px solid #968866;
+  padding-top: 12px;
+}
+[data-tool="daybreak-roasters"] footer small {
+  font: 0.85rem monospace;
+}
+@media (max-width: 800px) {
+  [data-tool="daybreak-roasters"] .catalog,
+  [data-tool="daybreak-roasters"] .guides {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  [data-tool="daybreak-roasters"] .build {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 590px) {
+  [data-tool="daybreak-roasters"] .hero,
+  [data-tool="daybreak-roasters"] .catalog,
+  [data-tool="daybreak-roasters"] .guides {
+    grid-template-columns: 1fr;
+  }
+  [data-tool="daybreak-roasters"] .display {
+    min-height: 250px;
+  }
+  [data-tool="daybreak-roasters"] .settings {
+    grid-template-columns: 1fr;
+  }
+  [data-tool="daybreak-roasters"] .band {
+    padding-block: 32px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-tool="daybreak-roasters"] {
+    scroll-behavior: auto;
+  }
+}
+
+[data-tool="daybreak-roasters"] .latest-photo {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+  border-radius: 3px;
+}
+[data-tool="daybreak-roasters"] .project-guide {
+  box-sizing: border-box;
+  margin: clamp(32px, 6vw, 92px) auto;
+  padding: clamp(22px, 4vw, 62px);
+  max-width: 1440px;
+  border-block: 1px solid currentColor;
+  background: var(--guide-bg);
+  color: var(--guide-fg);
+  text-align: left;
+}
+[data-tool="daybreak-roasters"] .project-guide .guide-head {
+  display: grid;
+  grid-template-columns: minmax(210px, 0.9fr) minmax(250px, 1fr);
+  align-items: end;
+  gap: 1rem 5%;
+  margin-bottom: clamp(24px, 4vw, 48px);
+}
+[data-tool="daybreak-roasters"] .project-guide h2,
+[data-tool="daybreak-roasters"] .project-guide h3 {
+  color: inherit;
+  margin: 0;
+  letter-spacing: -0.045em;
+  line-height: 1.07;
+  text-transform: none;
+}
+[data-tool="daybreak-roasters"] .project-guide h2 {
+  font-size: clamp(2.35rem, 4.6vw, 5rem);
+  max-width: 18ch;
+}
+[data-tool="daybreak-roasters"] .project-guide h3 {
+  font-size: clamp(1.45rem, 2.3vw, 2.45rem);
+  max-width: 23ch;
+}
+[data-tool="daybreak-roasters"] .project-guide .guide-head p {
+  font-size: 1.05rem;
+  max-width: 58ch;
+  margin: 0;
+}
+[data-tool="daybreak-roasters"] .project-guide .guide-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 3.4vw, 48px);
+}
+[data-tool="daybreak-roasters"] .project-guide .guide-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 0;
+  border-top: 2px solid currentColor;
+  background: transparent;
+  color: inherit;
+  padding: 18px 0 0;
+  margin: 0;
+  min-width: 0;
+}
+[data-tool="daybreak-roasters"] .project-guide .guide-item p {
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.55;
+  margin: 12px 0 20px;
+  color: inherit;
+  max-width: 58ch;
+}
+[data-tool="daybreak-roasters"] .project-guide .guide-meta {
+  font-size: 0.88rem;
+  margin: 0 0 9px;
+  line-height: 1.4;
+}
+[data-tool="daybreak-roasters"] .project-guide a.guide-use {
+  margin: auto 0 0;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  padding: 3px 0;
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  font-weight: bold;
+}
+[data-tool="daybreak-roasters"] .guide-use:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+@media (max-width: 760px) {
+  [data-tool="daybreak-roasters"] .project-guide .guide-head,
+  [data-tool="daybreak-roasters"] .project-guide .guide-grid {
+    grid-template-columns: 1fr;
+  }
+  [data-tool="daybreak-roasters"] .project-guide h2 {
+    max-width: none;
+  }
+  [data-tool="daybreak-roasters"] .project-guide .guide-grid {
+    gap: 22px;
+  }
+  [data-tool="daybreak-roasters"] .latest-photo {
+    aspect-ratio: 1.6;
+  }
+}
+@media print {
+  [data-tool="daybreak-roasters"] .project-guide,
+  [data-tool="daybreak-roasters"] .latest-photo {
+    display: none !important;
+  }
+}
+
+[data-tool="daybreak-roasters"] .editionnav {
+  display: flex;
+  gap: 12px 26px;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 12px clamp(18px, 5vw, 76px);
+  border-block: 1px solid color-mix(in srgb, currentColor 28%, transparent);
+}
+[data-tool="daybreak-roasters"] .editionnav a {
+  font:
+    500 0.95rem/1.3 Arial,
+    sans-serif;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+}
+[data-tool="daybreak-roasters"] .editionnav a:hover,
+[data-tool="daybreak-roasters"] .editionnav [aria-current] {
+  text-decoration-color: currentColor;
+}
+@media print {
+  [data-tool="daybreak-roasters"] .editionnav {
+    display: none;
+  }
+}
