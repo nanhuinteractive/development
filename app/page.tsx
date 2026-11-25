@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { PageShell, ProjectCard, ContactBlock, PricingSection, ProcessSection, FAQSection } from "@/components/studio/Shared";
+import FounderVoiceNote from "@/components/studio/FounderVoiceNote";
 import { projects, services } from "@/lib/studio-data";
 import { agency, pageMetadata } from "@/lib/agency";
 import { AgencyIdentity } from "@/components/studio/StructuredData";
@@ -23,6 +24,6 @@ export default function HomePage() {
         />
         <figcaption>NITIN KUMAR · FOUNDER & DEVELOPER</figcaption>
       </figure>
-      <div data-reveal><span className="n-eyebrow">SMALL STUDIO. PERSONAL INVESTMENT.</span><h2>You bring the vision.<br /><em>I bring it to life.</em></h2><p>When we work together, you work directly with me — from the first conversation to the final detail. A clear point of contact, a shared ambition, and a website built with care.</p><Link href="/about" className="n-text-link">Meet the studio <span aria-hidden="true">+</span></Link><div className="n-studio-promises"><span>Founder-led delivery</span><span>Full source ownership</span><span>30-day launch support</span></div></div></div></section>
+      <div data-reveal><span className="n-eyebrow">SMALL STUDIO. PERSONAL INVESTMENT.</span><h2>You bring the vision.<br /><em>I bring it to life.</em></h2><p>When we work together, you work directly with me — from the first conversation to the final detail. A clear point of contact, a shared ambition, and a website built with care.</p><div className="my-6"><FounderVoiceNote /></div><Link href="/about" className="n-text-link">Meet the studio <span aria-hidden="true">+</span></Link><div className="n-studio-promises"><span>Founder-led delivery</span><span>Full source ownership</span><span>30-day launch support</span></div></div></div></section>
   <AgencyIdentity/><ProcessSection/><PricingSection/><FAQSection/><ContactBlock/></PageShell>;
 }
