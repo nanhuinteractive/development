@@ -1,5 +1,5 @@
 export const studioWhatsApp = {
-  href: "https://wa.me/19176958977",
+  href: "https://wa.me/19176958977?text=Hi%20Nitin!%20I%20came%20across%20Nanhu%20Interactive%20and%20would%20love%20to%20discuss%20a%20project%20with%20you.",
   label: "+1 (917) 695-8977, WhatsApp only",
 } as const;
 
