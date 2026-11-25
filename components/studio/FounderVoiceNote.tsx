@@ -19,7 +19,7 @@ const BAR_HEIGHTS = [
 export default function FounderVoiceNote({ className = "", variant = "card" }: FounderVoiceNoteProps) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
-  const [duration, setDuration] = useState(30);
+  const [duration, setDuration] = useState(51);
   const [playbackRate, setPlaybackRate] = useState<1 | 1.25 | 1.5 | 2>(1);
   const [isMuted, setIsMuted] = useState(false);
   const [showTranscript, setShowTranscript] = useState(false);
@@ -148,7 +148,7 @@ export default function FounderVoiceNote({ className = "", variant = "card" }: F
               </span>
             </div>
             <p className="text-xs text-[#63685f]">
-              Direct Founder & Lead Engineer · 30s Audio Memo
+              Direct Founder & Lead Engineer · 50s Audio Memo
             </p>
           </div>
         </div>
@@ -256,7 +256,7 @@ export default function FounderVoiceNote({ className = "", variant = "card" }: F
         >
           <span className="flex items-center gap-1.5">
             <MessageSquare className="w-3.5 h-3.5 text-[#729b22]" />
-            {showTranscript ? "Hide voice transcript" : "Read voice transcript (30s)"}
+            {showTranscript ? "Hide voice transcript" : "Read voice transcript (50s)"}
           </span>
           <span className="font-mono text-sm">{showTranscript ? "−" : "+"}</span>
         </button>
@@ -264,11 +264,12 @@ export default function FounderVoiceNote({ className = "", variant = "card" }: F
         {showTranscript && (
           <div className="mt-3 rounded-2xl bg-[#f2f4ec] p-4 text-xs leading-relaxed text-[#363a32] border border-[#20241f0a] animate-in fade-in slide-in-from-top-1 duration-200">
             <p className="italic">
-              &ldquo;Hi there, thanks for checking out Nanhu Interactive. I&apos;m Nitin, the founder and lead developer here. 
-              I recorded this quick voice note because I believe the web needs less bloated agency bureaucracy and more genuine craftsmanship. 
-              When you work with us, you work directly with me on your Next.js website, landing page, or product UI. 
-              Whether you need a 48-hour performance sprint or a full launch, tap the WhatsApp button below or drop me a line. 
-              Let&apos;s make something extraordinary.&rdquo;
+              &ldquo;Hey there, thanks for checking out Nanhu Interactive. I&apos;m Nitin, the founder and lead developer here. 
+              I wanted to leave this quick voice note because I believe the web needs a lot less agency bureaucracy, and a lot more genuine craft. 
+              When you work with us, you don&apos;t get passed off to an account manager who doesn&apos;t write code. 
+              You and I collaborate directly on your Next.js website, product landing page, or UI sprint — from the first wireframe right through to launch. 
+              Whether you need a 48-hour performance sprint or a full product redesign, just tap the WhatsApp button or drop me an email. 
+              I&apos;d love to build something great with you.&rdquo;
             </p>
             <div className="mt-2.5 flex items-center gap-2 text-[11px] text-[#5d8315] font-medium">
               <CheckCircle2 className="w-3.5 h-3.5" />
