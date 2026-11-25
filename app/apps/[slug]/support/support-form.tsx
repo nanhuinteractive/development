@@ -15,23 +15,48 @@ export default function SupportForm({ appName }: SupportFormProps) {
   const [message, setMessage] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [success, setSuccess] = useState(false);
+  const [errorMessage, setErrorMessage] = useState("");
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!name || !email || !message) return;
+    if (!name || !email || !message || isSubmitting) return;
 
     setIsSubmitting(true);
-    setTimeout(() => {
-      setIsSubmitting(false);
+    setErrorMessage("");
+
+    try {
+      const res = await fetch("https://formspree.io/f/xjywlaez", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          subject,
+          message,
+          appName,
+          _subject: `Support Ticket: ${appName} - ${subject} (${name})`,
+        }),
+      });
+
+      if (!res.ok) {
+        throw new Error("Unable to submit support ticket. Please try again or email support@nanhuinteractive.dev");
+      }
+
       setSuccess(true);
-      
       confetti({
         particleCount: 60,
         spread: 50,
         origin: { y: 0.75 },
         colors: ["#0066cc", "#ffffff"],
       });
-    }, 1200);
+    } catch (err: unknown) {
+      setErrorMessage(err instanceof Error ? err.message : "An unexpected error occurred. Please try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   if (success) {
@@ -105,6 +130,12 @@ export default function SupportForm({ appName }: SupportFormProps) {
           className="w-full bg-white border border-border rounded-xl px-3 py-2 text-xs text-[#1d1d1f] focus:outline-none focus:border-neutral-400 transition-colors resize-none"
         />
       </div>
+
+      {errorMessage && (
+        <div className="p-2.5 rounded-xl bg-red-50 border border-red-200 text-red-600 text-xs text-center">
+          {errorMessage}
+        </div>
+      )}
 
       <button
         type="submit"

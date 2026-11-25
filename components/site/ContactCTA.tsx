@@ -5,6 +5,8 @@ import { useState } from "react";
 export default function ContactCTA() {
   const [showModal, setShowModal] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [errorMessage, setErrorMessage] = useState("");
   const [formData, setFormData] = useState({
     name: "",
     company: "",
@@ -15,22 +17,48 @@ export default function ContactCTA() {
     description: "",
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => {
-      setShowModal(false);
-      setSubmitted(false);
-      setFormData({
-        name: "",
-        company: "",
-        email: "",
-        website: "",
-        type: "Growth Website ($2,900)",
-        budget: "$3,000–$5,500",
-        description: "",
+    if (submitting) return;
+    setSubmitting(true);
+    setErrorMessage("");
+
+    try {
+      const res = await fetch("https://formspree.io/f/xjywlaez", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          ...formData,
+          _subject: `New Project Inquiry: ${formData.company || formData.name} (${formData.type})`,
+        }),
       });
-    }, 2500);
+
+      if (!res.ok) {
+        throw new Error("Failed to send inquiry. Please try again or email hello@nanhuinteractive.dev directly.");
+      }
+
+      setSubmitted(true);
+      setTimeout(() => {
+        setShowModal(false);
+        setSubmitted(false);
+        setFormData({
+          name: "",
+          company: "",
+          email: "",
+          website: "",
+          type: "Growth Website ($2,900)",
+          budget: "$3,000–$5,500",
+          description: "",
+        });
+      }, 3500);
+    } catch (err: unknown) {
+      setErrorMessage(err instanceof Error ? err.message : "An unexpected error occurred. Please try again.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -181,11 +209,18 @@ export default function ContactCTA() {
                     />
                   </label>
 
+                  {errorMessage && (
+                    <div className="p-2.5 rounded-lg bg-red-50 border border-red-200 text-red-600 text-xs">
+                      {errorMessage}
+                    </div>
+                  )}
+
                   <button
                     type="submit"
-                    className="w-full py-3 bg-[#0a1020] text-white font-semibold rounded-full hover:bg-[#b8ff72] hover:text-[#0a1020] transition duration-200 text-xs flex items-center justify-center gap-2"
+                    disabled={submitting}
+                    className="w-full py-3 bg-[#0a1020] text-white font-semibold rounded-full hover:bg-[#b8ff72] hover:text-[#0a1020] transition duration-200 text-xs flex items-center justify-center gap-2 disabled:opacity-50"
                   >
-                    Submit Project Inquiry <span>→</span>
+                    {submitting ? "Sending Project Inquiry..." : <>Submit Project Inquiry <span>→</span></>}
                   </button>
                 </form>
               </>

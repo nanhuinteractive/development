@@ -23,7 +23,7 @@ export default function ContactForm() {
     const controller = new AbortController();
     const timeout = window.setTimeout(() => controller.abort(), 20000);
     try {
-      const result = await fetch("https://formspree.io/f/mpqgeyqb", { method: "POST", body: form, headers: { Accept: "application/json" }, signal: controller.signal });
+      const result = await fetch("https://formspree.io/f/xjywlaez", { method: "POST", body: form, headers: { Accept: "application/json" }, signal: controller.signal });
       if (!result.ok) throw new Error("We couldn’t send your inquiry. Please try again, or email hello@nanhuinteractive.dev directly.");
       setStatus("sent");
     } catch (e) { setError(e instanceof Error && e.name !== "AbortError" ? e.message : "The request timed out. Please try again or contact us by email."); setStatus("error"); }

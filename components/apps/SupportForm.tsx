@@ -15,23 +15,48 @@ export default function SupportForm({ appName }: SupportFormProps) {
   const [message, setMessage] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [success, setSuccess] = useState(false);
+  const [errorMessage, setErrorMessage] = useState("");
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!name || !email || !message) return;
+    if (!name || !email || !message || isSubmitting) return;
 
     setIsSubmitting(true);
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setSuccess(true);
+    setErrorMessage("");
 
+    try {
+      const res = await fetch("https://formspree.io/f/xjywlaez", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          subject,
+          message,
+          appName,
+          _subject: `Support Ticket: ${appName} - ${subject} (${name})`,
+        }),
+      });
+
+      if (!res.ok) {
+        throw new Error("Unable to submit support ticket. Please try again or email support@nanhuinteractive.dev");
+      }
+
+      setSuccess(true);
       confetti({
         particleCount: 60,
         spread: 50,
         origin: { y: 0.75 },
         colors: ["#10b981", "#0f172a", "#64748b"],
       });
-    }, 1000);
+    } catch (err: unknown) {
+      setErrorMessage(err instanceof Error ? err.message : "An unexpected error occurred. Please try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   if (success) {
@@ -47,7 +72,7 @@ export default function SupportForm({ appName }: SupportFormProps) {
           </p>
         </div>
         <button
-          onClick={() => setSuccess(false)}
+          onClick={() => { setSuccess(false); setErrorMessage(""); }}
           className="text-xs text-emerald-600 font-medium hover:underline cursor-pointer pt-1"
         >
           Submit another ticket
@@ -115,6 +140,12 @@ export default function SupportForm({ appName }: SupportFormProps) {
           className="w-full bg-slate-50/70 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-slate-900 focus:bg-white transition-colors resize-none"
         />
       </div>
+
+      {errorMessage && (
+        <div className="p-2.5 rounded-xl bg-red-50 border border-red-200 text-red-600 text-xs text-center">
+          {errorMessage}
+        </div>
+      )}
 
       <button
         type="submit"

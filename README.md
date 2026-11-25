@@ -55,7 +55,7 @@ The ten project pages under `/services/` are generated from `lib/service-briefs.
 
 ## Integrations and configuration
 
-The project inquiry form retains the supplied Formspree endpoint `mpqgeyqb`. It includes real HTTP success/error handling, timeout handling, required-field validation, a honeypot, and a privacy acknowledgement. Package/service choices carry into the inquiry page. Verify receipt in your Formspree account before your public launch; automated checks do not send a real inquiry.
+The project inquiry form retains the supplied Formspree endpoint `xjywlaez`. It includes real HTTP success/error handling, timeout handling, required-field validation, a honeypot, and a privacy acknowledgement. Package/service choices carry into the inquiry page. Verify receipt in your Formspree account before your public launch; automated checks do not send a real inquiry.
 
 Live portal authentication, private storage, billing, and transactional email require your existing Supabase, Stripe, and Resend credentials. `.env.example` lists the settings. No credentials are included. The sign-in page explains when the portal is not connected. A missing profile role now defaults to client, rather than inferring administrator access from an email address. Existing server-side authorization and database policies remain in place; this redesign is not a security audit.
 

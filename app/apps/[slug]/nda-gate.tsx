@@ -18,12 +18,30 @@ export default function NdaGate({ appSlug, appName }: NdaGateProps) {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [unlocked, setUnlocked] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!name || !email || !agreed) return;
+    if (!name || !email || !agreed || isSubmitting) return;
 
     setIsSubmitting(true);
-    setTimeout(() => {
+    try {
+      await fetch("https://formspree.io/f/xjywlaez", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          agreedTerms: "yes",
+          appSlug,
+          appName,
+          _subject: `NDA Executed: ${appName} by ${name}`,
+        }),
+      });
+    } catch (err) {
+      console.warn("Non-blocking Formspree notification error:", err);
+    } finally {
       setIsSubmitting(false);
       setUnlocked(true);
       
@@ -37,7 +55,7 @@ export default function NdaGate({ appSlug, appName }: NdaGateProps) {
       setTimeout(() => {
         router.push(`/acquire?app=${appSlug}`);
       }, 2500);
-    }, 1500);
+    }
   };
 
   if (unlocked) {
