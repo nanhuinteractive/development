@@ -115,9 +115,9 @@ export default function FounderVoiceNote({ className = "", variant = "card" }: F
     >
       {/* Hidden audio element with fallback paths */}
       <audio ref={audioRef} preload="metadata">
-        <source src="/founder-voice-note.m4a" type="audio/mp4" />
-        <source src="/founder-voice-note.wav" type="audio/wav" />
-        <source src="/founder-voice-note.mp3" type="audio/mpeg" />
+        <source src="/founder-voice-note.mp3?v=2" type="audio/mpeg" />
+        <source src="/founder-voice-note.m4a?v=2" type="audio/mp4" />
+        <source src="/founder-voice-note.wav?v=2" type="audio/wav" />
       </audio>
 
       {/* Header Info */}
