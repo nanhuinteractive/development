@@ -1,0 +1,336 @@
+{
+  "meridian": [
+    {
+      "title": "The Vulnerability of Healthcare Decisions",
+      "paragraphs": [
+        "Patients seeking private executive health assessments are often anxious about potential health risks or frustrated by opaque NHS wait times. A healthcare website must communicate unwavering clinical competence while remaining warm, accessible, and transparent about procedures and pricing.",
+        "How can healthcare information feel reassuring and authoritative without oversimplifying critical clinical data or feeling sterile and clinical?"
+      ]
+    },
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "We selected an open, light clinical aesthetic using crisp whites (#ffffff), soft slate backdrops (#f8fafc), deep navy typography (#0d2238), and a calm restorative teal accent (#0f766e)."
+      ]
+    },
+    {
+      "title": "Accessible Scheduling & Package Explorer",
+      "paragraphs": [
+        "The live concept demonstrates how patient users compare package tiers (Essential vs Comprehensive vs Elite) and complete a low-friction, accessible appointment intake.",
+        "Interactive package switcher allowing instant comparison of included blood panels, MRI imaging, and doctor time.",
+        "A high-contrast form with native datepickers, location selection, and instant confirmation feedback."
+      ]
+    }
+  ],
+  "northstar": [
+    {
+      "title": "The Cybersecurity Communication Challenge",
+      "paragraphs": [
+        "Enterprise security buyers (CISOs, VP of Infrastructure, DevSecOps Directors) evaluate dozens of tools each quarter. They immediately dismiss marketing sites cluttered with dark-web tropes (green terminal code, hooded figures) and demand clear architectural visibility, agentless deployment models, and developer SDK clarity.",
+        "How can an enterprise security platform communicate complex graph-based attack paths and real-time containment workflows without looking like a generic template or a cliché hacker movie?"
+      ]
+    },
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "We designed an enterprise-grade dark canvas (#060911) with high-legibility monospace identifiers, cobalt focal points (#2563eb), and phosphor status indicators (#10b981)."
+      ]
+    },
+    {
+      "title": "Interactive Threat Simulation & SDK Console",
+      "paragraphs": [
+        "The live concept features an interactive security incident console where visitors can inspect real-time alerts (IAM privilege escalation, S3 exposure, port scans) and test 1-click automated containment.",
+        "Interactive incident switcher showing contextual attack paths and blast radius containment options.",
+        "Tab-switched SDK documentation with one-click copy and clean parameter definitions."
+      ]
+    }
+  ],
+  "fit60": [
+    {
+      "title": "Zero Latency for Frictionless Habit Formation",
+      "paragraphs": [
+        "Most modern mobile apps suffer from network spinners: you tap a button to log a workout set, and you wait 1.5 seconds for a cloud API request to resolve. Fit60 was engineered with a strict local-first philosophy—all data reads and writes execute in memory and persist immediately."
+      ]
+    }
+  ],
+  "northline": [
+    {
+      "title": "The Legacy B2B Website Problem",
+      "paragraphs": [
+        "Many \\$50M–\\$500M industrial logistics and freight carriers still run websites built 10–15 years ago: cluttered navigation, 14-field rate quote forms, zero mobile responsiveness, and wall-of-text service lists. Modern enterprise procurement directors leave these sites within 10 seconds."
+      ]
+    },
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "We selected deep maritime navy (#0f172a), crisp steel slate, and focused safety amber (#f59e0b)."
+      ]
+    }
+  ],
+  "relayops": [
+    {
+      "title": "The Problem of Abstract AI Positioning",
+      "paragraphs": [
+        "Most AI automation tools speak in vague buzzwords (\"empower your enterprise\", \"next-gen intelligence\") without showing what the product actually does. For RevOps, Finance, and Operations leads, ambiguity kills conversion. Buyers need to see exact trigger-condition-action logic and quantify their ROI.",
+        "How can a mid-market SaaS platform balance the simplicity of no-code automation with the rigor required by enterprise security and engineering buyers?"
+      ]
+    },
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "Unlike Strata Engine's dark developer terminal aesthetic, RelayOps uses a clean, warm neutral canvas (#faf9f6), structured modular cards, and focused cobalt blue accents (#2563eb)."
+      ]
+    },
+    {
+      "title": "Interactive Workflow Engine & ROI Simulator",
+      "paragraphs": [
+        "The live concept features a tabbed automation canvas (Lead Inbound, Invoice Reconciliation, P1 Incident Escalation) and a dynamic financial savings estimator.",
+        "Demonstrates 3-step autonomous execution: Source ingestion → AI inference → Multi-app destination routing.",
+        "Interactive sliders calculating annual cost avoidance and hours reclaimed across different team sizes."
+      ]
+    }
+  ],
+  "veyra": [
+    {
+      "title": "The High-AOV Real Estate Requirement",
+      "paragraphs": [
+        "Selling multi-million-pound off-plan residences requires bridging two distinct buyer mindsets: the emotional longing for architectural beauty and the rational need for precise spatial dimensions, lease terms, and floorplans.",
+        "How can a digital property showroom evoke architectural exclusivity while presenting dense dimensional floorplan specifications without clutter?"
+      ]
+    },
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "We combined an obsidian slate canvas (#0d1017), champagne bronze accents (#d4af37), and classical serif typography."
+      ]
+    }
+  ],
+  "forme45": [
+    {
+      "title": "The Intimidation Barrier in Boutique Fitness",
+      "paragraphs": [
+        "Boutique Pilates and movement studios often struggle with digital positioning: they either appear overly intense and aggressive, or unapproachable and elitist. For urban professionals balancing demanding careers, a fitness brand must inspire calm consistency, offer frictionless booking, and clearly explain class intensities.",
+        "How can a high-end Reformer studio communicate refined luxury and premium quality while remaining warm, welcoming, and easy to book for regular members?"
+      ]
+    },
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "We developed an organic warm stone palette (#faf8f4), soft clay cards (#f4f0e8), rich espresso typography (#1d1e1c), and tactile serif headings."
+      ]
+    },
+    {
+      "title": "Interactive Timetable & Mobile Wallet Pass",
+      "paragraphs": [
+        "The live concept demonstrates a location-filtered schedule engine, a personalized programme questionnaire, and an interactive digital membership pass.",
+        "Real-time studio and class-type filtering with remaining spot counters and instant reservation triggers.",
+        "Apple Wallet-style pass showing active credit balances, next booked class, and turnstile QR code."
+      ]
+    }
+  ],
+  "calder-rowe": [
+    {
+      "title": "The High-Stakes Professional Services Standard",
+      "paragraphs": [
+        "General Counsel and private equity partners hiring external legal counsel do not want trendy animations or startup jargon. They require clear practice disciplines, senior partner credentials, representative transaction experience, and authoritative editorial commentary.",
+        "How can a traditional legal and advisory brand feel modern, crisp, and performant while retaining deep institutional gravitas and unshakeable commercial credibility?"
+      ]
+    },
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "We selected an editorial parchment canvas (#faf8f5), deep Oxford navy (#0c1524), classical serif typography, and razor-sharp borders."
+      ]
+    },
+    {
+      "title": "Practice Area Explorer & Legal Insights Hub",
+      "paragraphs": [
+        "The live concept demonstrates structured legal practice breakdown with representative matter disclosures and an editorial publication archive.",
+        "Clear categorisation across M&A, contentious litigation, regulatory scrutiny, and technology IP.",
+        "Clean article layout designed for sustained boardroom reading on tablets and desktop screens."
+      ]
+    }
+  ],
+  "maison-verre": [
+    {
+      "title": "The Challenge: Translating Tactile Physical Space to Digital",
+      "paragraphs": [
+        "Luxury hospitality websites are notorious for slow, heavy page loads: unoptimized 15MB hero images, sluggish video embeds, and clunky third-party booking widgets that ruin the aspirational brand illusion.",
+        "The Objective: Create a digital presence that feels like flipping through a high-production architectural monograph—deeply atmospheric, tranquil, and fast enough to feel completely weightless on mobile devices."
+      ]
+    },
+    {
+      "title": "Cinematic Scroll Choreography",
+      "paragraphs": [
+        "Rather than cramming dense feature lists, we structured the narrative in sequential architectural movements: Arrival (The Alpine Setting) → Sanctuaries (The Suites) → Gastronomy (The Mountain Table) → Direct Concierge Booking."
+      ]
+    },
+    {
+      "title": "Warm Linen, Smoked Glass & Organic Serifs",
+      "paragraphs": [
+        "We developed a visual system grounded in natural Alpine tones: raw linen ivory (#f7f4ed), charcoal slate (#16181b), and muted moss accents. Fluid typography scales naturally across viewport widths without abrupt breakpoint jumps.",
+        "Creates an organic, tactile aesthetic that mirrors physical materiality.",
+        "High-resolution imagery compressed to under 120KB per hero asset with zero layout shift."
+      ]
+    },
+    {
+      "title": "Zero-Jank Image Pipelines & Next.js RSC",
+      "paragraphs": [
+        "By utilizing Next.js React Server Components and modern `fetchpriority=\"high\"` hints, we achieved instant Largest Contentful Paint (LCP) even with full-bleed editorial imagery.",
+        "Environment: Production deployment · Tool: Lighthouse · Profile: Mobile · Runs: 3 (Median) · Tested: August 2026"
+      ]
+    }
+  ],
+  "apex": [
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "We engineered a visual system combining a matte charcoal base (#0a0d12), high-contrast off-white typography, and a purposeful laser crimson accent (#ff334b)."
+      ]
+    },
+    {
+      "title": "Interactive Intake & Client Telemetry",
+      "paragraphs": [
+        "Rather than static screenshots, the concept includes a live client telemetry dashboard and an interactive multi-step performance diagnostic intake modal.",
+        "Demonstrates how clients review V02 max threshold data, relative strength ratios, and weekly training workloads.",
+        "A low-friction 2-step qualification flow designed to maximize consultation conversions on mobile."
+      ]
+    }
+  ],
+  "client-portal": [
+    {
+      "title": "The Problem with Traditional Agency Communication",
+      "paragraphs": [
+        "Most agency projects suffer from communication entropy: feedback lost in 40-message Slack threads, Figma comments missed, invoices sent on separate PDF attachments, and clients unsure of exact project progress.",
+        "The Solution: A dedicated, private portal for every Nanhu Interactive client. Everything in one place: live progress rings, interactive staging reviews, milestone file downloads, and asynchronous scope requests."
+      ]
+    },
+    {
+      "title": "Typed Decoupling for Future Database Scale",
+      "paragraphs": [
+        "Rather than hardcoding mock states, the client portal is built on a clean `IPortalRepository` abstraction. Today, it runs on deterministic demo mock data; tomorrow, it connects to Supabase PostgreSQL without refactoring a single UI component."
+      ]
+    }
+  ],
+  "solis": [
+    {
+      "title": "The Clinic Trust Dilemma",
+      "paragraphs": [
+        "Medical aesthetics websites frequently suffer from two extremes: either appearing overly surgical and sterile, or looking like a generic salon with exaggerated before-and-after photo filters. For discerning private patients, clarity of protocol and clinician expertise are paramount.",
+        "How can a skin clinic communicate rigorous clinical methodology while maintaining an inviting, warm lifestyle aesthetic?"
+      ]
+    },
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "We paired warm cream canvases (#faf7f5), soft rose terracotta accents (#c2847a), and refined serif typography."
+      ]
+    }
+  ],
+  "aurelius-capital": [
+    {
+      "title": "The Challenge: Moving Past Stodgy Wall Street Clichés",
+      "paragraphs": [
+        "Most boutique wealth management websites fall into two extremes: outdated 2005 corporate templates with stock photos of skylines and handshakes, or overly playful crypto startups with neon gradients that undermine institutional trust.",
+        "The Objective: Engineer a modern, restrained visual and technical language that signals algorithmic precision, fiduciary security, and institutional quiet luxury to high-net-worth investors."
+      ]
+    },
+    {
+      "title": "Structuring Frictionless Capital Allocation",
+      "paragraphs": [
+        "We mapped a 4-tier conversion architecture: establishing mathematical track record above the fold, providing an interactive risk-adjusted return modeler in the middle, and offering direct confidential LP intake at the base."
+      ]
+    },
+    {
+      "title": "Monochromatic Depth & Serif Authority",
+      "paragraphs": [
+        "We paired high-contrast typography (Instrument Serif paired with geometric DM Sans) against obsidian slate and warm ivory backgrounds, creating a tactile editorial feeling inspired by classic financial broadsheets and high-end horology.",
+        "Deliberate contrast ratio of 12.8:1, far exceeding accessibility thresholds.",
+        "Combines historical institutional authority with algorithmic data precision."
+      ]
+    },
+    {
+      "title": "Static Generation & Canvas Simulation",
+      "paragraphs": [
+        "The platform was built on Next.js App Router with React Server Components to ensure instant page delivery. The yield calculator runs locally via client-side canvas rendering, ensuring instant 60fps responsiveness without server roundtrips.",
+        "Environment: Production deployment · Tool: Lighthouse · Profile: Mobile · Runs: 3 (Median) · Tested: August 2026"
+      ]
+    }
+  ],
+  "rove": [
+    {
+      "title": "The E-Commerce Speed & Abandonment Barrier",
+      "paragraphs": [
+        "Standard Shopify templates slow down significantly when packed with review widgets, currency switchers, and intrusive popups. For high-AOV performance apparel, every 100ms of latency directly decreases cart conversion rates.",
+        "How can a direct-to-consumer apparel brand deliver an immersive editorial showcase while maintaining sub-second cart additions and zero checkout friction?"
+      ]
+    },
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "We selected an ultra-dark obsidian palette (#09090b), high-legibility monospace identifiers, and razor-sharp white buttons."
+      ]
+    }
+  ],
+  "harrington": [
+    {
+      "title": "The Trap of Decorative Novelty",
+      "paragraphs": [
+        "Many digital agencies default to the same formula: dark mode, heavy 3D canvases, neon glows, and aggressive scroll animations. When applied to enterprise consulting, restructuring, and board advisory, this aesthetic feels trivial and untrustworthy. Board directors want clarity, structured thinking, and seriousness.",
+        "How can a studio prove its design and engineering mastery without relying on animation, 3D, or visual spectacle?"
+      ]
+    },
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "Harrington Advisory is built around a monochrome ivory canvas (#faf9f5), crisp ink black (#111111), and disciplined grid borders."
+      ]
+    }
+  ],
+  "casa-aurea": [
+    {
+      "title": "The Art of Slower Luxury",
+      "paragraphs": [
+        "Unlike the cold architectural minimalism of Alpine retreats, a Mediterranean coastal resort must communicate tactile warmth, fragrant flora, and timeless leisure. At €1,350–€4,200/night, prospective guests need to feel the sanctuary's secluded ambiance before requesting reservations.",
+        "How can a digital presence make guests feel unhurried peace while maintaining clear reservation inquiry paths and villa comparison tools?"
+      ]
+    },
+    {
+      "title": "Why It Looks This Way",
+      "paragraphs": [
+        "We developed a warm linen palette (#fbf8f2), earthy terracotta accents (#c86446), deep Aegean navy (#1e3a5f), and organic serif typography."
+      ]
+    }
+  ],
+  "strata": [
+    {
+      "title": "The Developer Trust Hurdle",
+      "paragraphs": [
+        "Developer tools and AI infrastructure live or die by technical credibility. Modern software engineers dismiss vague marketing buzzwords; they demand clean copyable code, transparent architectural diagrams, and quantifiable performance models within the first 5 seconds of landing on a page."
+      ]
+    },
+    {
+      "title": "Precision Cyberpunk & Monospace Grid",
+      "paragraphs": [
+        "We selected an obsidian canvas (#06080e) with phosphor cyan and electric indigo accents to communicate cutting-edge compute speeds without resorting to distracting glow artifacts.",
+        "Provides deep contrast for syntax highlighted code blocks.",
+        "Used for critical interactive actions, active states, and latency metrics."
+      ]
+    },
+    {
+      "title": "Sub-5ms UI Feedback & Client Simulation",
+      "paragraphs": [
+        "The platform features zero third-party layout shift or heavy tracking dependencies. Client state is managed with zero external state overhead, ensuring 60fps animations across mobile and desktop Safari.",
+        "Tab-switched syntax blocks with native clipboard integration and 1.5-second success micro-animations.",
+        "Interactive benchmark simulation measuring simulated p99 retrieval against legacy cloud baselines."
+      ]
+    },
+    {
+      "title": "Engineered Across Desktop, Tablet & Mobile",
+      "paragraphs": [
+        "Complex code blocks and dense pricing grids gracefully adapt to narrow viewports. Horizontal overflow containers with subtle indicator fades allow mobile developers to view full code snippets without layout breakage.",
+        "Environment: Production deployment · Tool: Lighthouse · Profile: Mobile · Runs: 3 (Median) · Tested: August 2026"
+      ]
+    }
+  ]
+}
