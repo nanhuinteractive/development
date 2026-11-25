@@ -19,7 +19,7 @@ const BAR_HEIGHTS = [
 export default function FounderVoiceNote({ className = "", variant = "card" }: FounderVoiceNoteProps) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
-  const [duration, setDuration] = useState(51);
+  const [duration, setDuration] = useState(38);
   const [playbackRate, setPlaybackRate] = useState<1 | 1.25 | 1.5 | 2>(1);
   const [isMuted, setIsMuted] = useState(false);
   const [showTranscript, setShowTranscript] = useState(false);
@@ -148,7 +148,7 @@ export default function FounderVoiceNote({ className = "", variant = "card" }: F
               </span>
             </div>
             <p className="text-xs text-[#63685f]">
-              Direct Founder & Lead Engineer · 50s Audio Memo
+              Direct Founder & Lead Engineer · 38s Audio Memo
             </p>
           </div>
         </div>
@@ -256,7 +256,7 @@ export default function FounderVoiceNote({ className = "", variant = "card" }: F
         >
           <span className="flex items-center gap-1.5">
             <MessageSquare className="w-3.5 h-3.5 text-[#729b22]" />
-            {showTranscript ? "Hide voice transcript" : "Read voice transcript (50s)"}
+            {showTranscript ? "Hide voice transcript" : "Read voice transcript (38s)"}
           </span>
           <span className="font-mono text-sm">{showTranscript ? "−" : "+"}</span>
         </button>
