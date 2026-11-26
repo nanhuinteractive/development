@@ -13,6 +13,16 @@ const nextConfig: NextConfig = {
     return [
       { source: "/sitemap-images.xml", destination: "/sitemap.xml", permanent: true },
       { source: "/video-sitemap.xml", destination: "https://apps.nanhuinteractive.dev/sitemap.xml", permanent: true },
+      // Redirect legacy app marketplace paths
+      { source: "/apps-site/:path*", destination: "/portfolio", permanent: true },
+      { source: "/apps-site", destination: "/portfolio", permanent: true },
+      { source: "/apps/:path*", destination: "/portfolio", permanent: true },
+      { source: "/apps", destination: "/portfolio", permanent: true },
+      { source: "/acquisitions/:path*", destination: "/services", permanent: true },
+      { source: "/acquisitions", destination: "/services", permanent: true },
+      { source: "/acquire", destination: "/services", permanent: true },
+      { source: "/apps-studio", destination: "/portfolio", permanent: true },
+      // Redirect portfolio projects to /portfolio/:slug
       {
         source: `/:slug(${PORTFOLIO_SLUGS})/:path*`,
         destination: "/portfolio/:slug/:path*",
