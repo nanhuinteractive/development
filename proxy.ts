@@ -32,6 +32,24 @@ export function proxy(request: NextRequest) {
   const currentHost = hostname.replace(/:\d+$/, "").toLowerCase();
   const pathname = url.pathname;
 
+  // 0. Preview Subdomain (preview.nanhuinteractive.dev or local testing preview.localhost)
+  const isPreviewSubdomain =
+    currentHost === "preview.nanhuinteractive.dev" ||
+    currentHost === "preview.localhost" ||
+    currentHost.startsWith("preview.");
+
+  if (isPreviewSubdomain) {
+    if (pathname === "/" || pathname === "") {
+      url.pathname = "/preview";
+      return NextResponse.rewrite(url);
+    }
+    if (!pathname.startsWith("/preview")) {
+      url.pathname = `/preview${pathname}`;
+      return NextResponse.rewrite(url);
+    }
+    return NextResponse.rewrite(url);
+  }
+
   // 1. Portal Subdomain (portal.nanhuinteractive.dev or local testing portal.localhost)
   const isPortalSubdomain =
     currentHost === "portal.nanhuinteractive.dev" ||
