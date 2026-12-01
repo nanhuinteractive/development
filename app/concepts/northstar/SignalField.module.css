@@ -1,0 +1,52 @@
+.figure {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.fieldMarks {
+  stroke: #879ad5;
+  stroke-width: .8;
+  opacity: .48;
+}
+
+.leader {
+  fill: none;
+  stroke: #b2c2f9;
+  stroke-width: .65;
+  stroke-opacity: .66;
+}
+
+.label {
+  fill: #c7d0f3;
+  stroke: #0b1021;
+  stroke-width: 3px;
+  paint-order: stroke;
+  font-family: var(--font-jetbrains-mono), ui-monospace, monospace;
+  font-size: 13px;
+  letter-spacing: .035em;
+}
+
+.packet {
+  stroke: #eef2ff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-dasharray: 2 98;
+  stroke-dashoffset: -49;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .packet {
+    animation: relay 4.5s ease-in-out both;
+  }
+
+  @keyframes relay {
+    from { stroke-dashoffset: 0; }
+    to { stroke-dashoffset: -98; }
+  }
+}
+
+@media (max-width: 600px) {
+  .label { font-size: 17px; }
+}

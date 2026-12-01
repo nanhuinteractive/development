@@ -33,15 +33,15 @@
     {
       "title": "Why It Looks This Way",
       "paragraphs": [
-        "We designed an enterprise-grade dark canvas (#060911) with high-legibility monospace identifiers, cobalt focal points (#2563eb), and phosphor status indicators (#10b981)."
+        "Northstar takes its visual language from a star chart. A compass mark and a dotted globe connect the three cloud providers on a midnight-blue canvas. Periwinkle traces their connections, while warmer colors in the incident queue mark severity.",
+        "Each alert has an exposure path. Following it from the first signal to the affected resource gives an analyst context for the containment decision."
       ]
     },
     {
       "title": "Interactive Threat Simulation & SDK Console",
       "paragraphs": [
-        "The live concept features an interactive security incident console where visitors can inspect real-time alerts (IAM privilege escalation, S3 exposure, port scans) and test 1-click automated containment.",
-        "Interactive incident switcher showing contextual attack paths and blast radius containment options.",
-        "Tab-switched SDK documentation with one-click copy and clean parameter definitions."
+        "The console simulates three investigations across AWS, Google Cloud, and Azure. Visitors can run a containment playbook, switch to another incident, and return to see the outcome.",
+        "The SDK explorer shows how a developer could subscribe to alerts, inspect affected resources, or request containment. Each example can be copied in its original format."
       ]
     }
   ],

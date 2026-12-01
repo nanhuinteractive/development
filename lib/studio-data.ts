@@ -15,7 +15,7 @@ export const projects: Project[] = [
   { slug: "veyra", name: "Veyra Residences", category: "Property", description: "An architectural approach to a residential property experience.", visual: "architecture" },
   { slug: "relayops", name: "RelayOps", category: "Technology", description: "A modular story for a business automation platform.", visual: "terminal" },
   { slug: "casa-aurea", name: "Casa Aurea", category: "Hospitality", description: "A warm, unhurried digital experience inspired by Mediterranean living.", visual: "architecture" },
-  { slug: "northstar", name: "Northstar Security", category: "Technology", description: "A precise visual language for a cloud security concept.", visual: "terminal" },
+  { slug: "northstar", name: "Northstar Security", category: "Technology", description: "A cloud security concept that lets you trace an alert from detection to containment.", visual: "northstar" },
   { slug: "forme45", name: "Forme 45", category: "Wellness", description: "A welcoming identity and booking journey for a movement studio.", visual: "clinic" },
   { slug: "harrington", name: "Harrington Advisory", category: "Professional services", description: "A focused, typography-led presence for an advisory practice.", visual: "editorial" },
   { slug: "calder-rowe", name: "Calder & Rowe", category: "Professional services", description: "Thoughtful information design for a legal practice concept.", visual: "editorial" },

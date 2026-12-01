@@ -3,7 +3,9 @@ import type { Project } from "@/lib/studio-data";
 export default function ProjectVisual({ project, priority = false }: { project: Project; priority?: boolean }) {
   const { visual, name } = project;
   return <div className={`n-project-visual n-visual-${visual}`} aria-label={`${name} design concept preview`}>
-    {visual === "architecture" ? <>
+    {visual === "northstar" ? (
+      <Image src="/images/northstar-concept.webp" alt="Northstar’s cloud security platform with its orbital signal map" fill sizes="(max-width: 700px) 100vw, 65vw" preload={priority} style={{ objectFit: "contain", background: "#080b15" }} />
+    ) : visual === "architecture" ? <>
       <Image src="/images/architecture-concept.webp" alt="Architectural concept artwork of a coastal villa at dusk" fill sizes="(max-width: 700px) 100vw, 60vw" priority={priority} className="n-architecture-image" />
       <div className="n-architecture-overlay" /><div className="n-mini-top"><span>{name.toUpperCase()}</span><span>STAY A LITTLE LONGER</span></div>
       <div className="n-architecture-title">Somewhere<br /><em>extraordinary.</em></div><span className="n-mini-bottom">A considered escape. A different pace.</span>
