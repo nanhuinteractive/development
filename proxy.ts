@@ -38,6 +38,18 @@ export function proxy(request: NextRequest) {
     currentHost === "preview.localhost" ||
     currentHost.startsWith("preview.");
 
+  const lowerPath = pathname.toLowerCase();
+  if (lowerPath === "/midnight-spoke" || lowerPath.startsWith("/midnight-spoke/")) {
+    const rest = pathname.slice("/Midnight-Spoke".length);
+    url.pathname = `/preview/Midnight-Spoke${rest}`;
+    return NextResponse.rewrite(url);
+  }
+  if (lowerPath === "/preview/midnight-spoke" || lowerPath.startsWith("/preview/midnight-spoke/")) {
+    const rest = pathname.slice("/preview/Midnight-Spoke".length);
+    url.pathname = `/preview/Midnight-Spoke${rest}`;
+    return NextResponse.rewrite(url);
+  }
+
   if (isPreviewSubdomain) {
     if (pathname === "/" || pathname === "") {
       url.pathname = "/preview";
