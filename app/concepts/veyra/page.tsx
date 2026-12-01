@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { ResidencePlan } from "./ResidencePlan";
 import Link from "next/link";
 import ConceptBanner from "@/components/concepts/ConceptBanner";
 import { ArrowLeft, ArrowRight, Bath, Bed, Building2, Calendar, CheckCircle2, ChevronRight, Eye, Home, Layers, MapPin, Maximize2, Phone, Shield, Sparkles, User } from "lucide-react";
@@ -90,7 +91,7 @@ export default function VeyraResidencesPage() {
 
       <main>
         {/* Hero Section */}
-        <section className="n-hospitality-hero pt-28 pb-24 px-6 md:px-12 text-center relative overflow-hidden border-b border-white/10 bg-gradient-to-b from-[#141824] to-[#0d1017]">
+        <section className="n-hospitality-hero property-veyra pt-28 pb-24 px-6 md:px-12 text-center relative overflow-hidden border-b border-white/10 bg-gradient-to-b from-[#141824] to-[#0d1017]">
           <div className="max-w-4xl mx-auto space-y-6 relative z-10">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-sm bg-white/5 border border-[#d4af37]/30 text-xs font-serif text-[#d4af37]">
               <Sparkles className="w-3.5 h-3.5" />
@@ -215,6 +216,7 @@ export default function VeyraResidencesPage() {
                   </p>
                 </div>
 
+                <ResidencePlan unit={selectedUnit}/>
                 <div className="grid grid-cols-3 gap-4 pt-4 border-t border-white/10 text-center font-serif">
                   <div className="p-4 bg-white/5 rounded-sm">
                     <Bed className="w-4 h-4 mx-auto text-[#d4af37] mb-1" />
@@ -317,7 +319,7 @@ export default function VeyraResidencesPage() {
                 <CheckCircle2 className="w-8 h-8 mx-auto text-[#d4af37]" />
                 <strong className="block text-sm text-white">Viewing Requested (Demo)</strong>
                 <p className="text-[#9ca3af] text-[11px]">
-                  Ref #{Math.floor(100000 + Math.random() * 900000)}. Our development sales director will contact your family office.
+                  Your simulated viewing request is for {currentUnit.name}.
                 </p>
               </div>
             ) : (
@@ -330,10 +332,10 @@ export default function VeyraResidencesPage() {
               >
                 <div className="space-y-1 text-left">
                   <label className="text-[10px] font-mono text-[#9ca3af] uppercase block">SELECTED RESIDENCE</label>
-                  <select className="w-full px-3.5 py-2.5 rounded-sm border border-white/10 bg-[#0a0c12] text-white focus:outline-none">
-                    <option>The Crown Penthouse (Unit PH) - £14.5M</option>
-                    <option>The Parkview Suite (Unit 05) - £7.8M</option>
-                    <option>The Garden Residence (Unit 02) - £4.25M</option>
+                  <select aria-label="Selected residence" value={selectedUnit} onChange={e => setSelectedUnit(e.target.value as keyof typeof units)} className="w-full px-3.5 py-2.5 rounded-sm border border-white/10 bg-[#0a0c12] text-white focus:outline-none">
+                    <option value="penthouse">The Crown Penthouse (Unit PH) - £14.5M</option>
+                    <option value="terrace">The Parkview Suite (Unit 05) - £7.8M</option>
+                    <option value="garden">The Garden Residence (Unit 02) - £4.25M</option>
                   </select>
                 </div>
 

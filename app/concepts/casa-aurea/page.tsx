@@ -79,7 +79,7 @@ export default function CasaAureaPage() {
 
       <main>
         {/* Hero Section */}
-        <section className="n-hospitality-hero pt-28 pb-24 px-6 md:px-12 text-center bg-[#f3eee4] border-b border-[#e7e1d5]">
+        <section className="n-hospitality-hero property-casa-aurea pt-28 pb-24 px-6 md:px-12 text-center bg-[#f3eee4] border-b border-[#e7e1d5]">
           <div className="max-w-4xl mx-auto space-y-6">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 border border-[#e7e1d5] text-xs font-serif text-[#57534e]">
               <Sun className="w-3.5 h-3.5 text-[#c86446]" />
@@ -304,10 +304,10 @@ export default function CasaAureaPage() {
               >
                 <div className="space-y-1 text-left">
                   <label className="text-[10px] font-mono text-[#78716c] uppercase block">CHOSEN SANCTUARY</label>
-                  <select className="w-full px-3.5 py-2.5 rounded-xl border border-[#e7e1d5] bg-white text-[#1e3a5f] focus:outline-none">
-                    <option>Villa Tramonto (Cliffside Sanctuary)</option>
-                    <option>Villa Ulivo (Century Olive Estate)</option>
-                    <option>Palazzo del Mare (Grand Coastal Estate)</option>
+                  <select aria-label="Villa" value={selectedVilla} onChange={event => setSelectedVilla(event.target.value as keyof typeof villas)} className="w-full px-3.5 py-2.5 rounded-xl border border-[#e7e1d5] bg-white text-[#1e3a5f] focus:outline-none">
+                    <option value="cliff">Villa Tramonto (Cliffside Sanctuary)</option>
+                    <option value="grove">Villa Ulivo (Century Olive Estate)</option>
+                    <option value="palazzo">Palazzo del Mare (Grand Coastal Estate)</option>
                   </select>
                 </div>
 

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import ConceptBanner from "@/components/concepts/ConceptBanner";
 import { ArrowLeft, ArrowRight, Calendar, CheckCircle2, ChevronRight, Clock, FileText, Heart, Lock, MapPin, Shield, ShieldCheck, Sparkles, Stethoscope, User, Users } from "lucide-react";
@@ -8,11 +8,16 @@ import { ArrowLeft, ArrowRight, Calendar, CheckCircle2, ChevronRight, Clock, Fil
 export default function MeridianHealthPage() {
   // Booking modal state
   const [isBookingOpen, setIsBookingOpen] = useState(false);
-  const [selectedAssessment, setSelectedAssessment] = useState("Comprehensive Health Assessment");
-  const [bookingDate, setBookingDate] = useState("2026-09-15");
-  const [bookingLocation, setBookingLocation] = useState("Harley Street Medical Centre, London");
+  const [selectedAssessment, setSelectedAssessment] = useState("Comprehensive Assessment");
+  const [bookingDate, setBookingDate] = useState("");
+  const [bookingLocation, setBookingLocation] = useState("Harley Street Medical Centre, London W1");
   const [bookingConfirmed, setBookingConfirmed] = useState(false);
 
+  const dialog = useRef<HTMLDialogElement>(null);
+  const weekend = bookingDate && [0, 6].includes(new Date(bookingDate + "T12:00:00").getDay());
+  useEffect(() => {
+    if (isBookingOpen) dialog.current?.showModal();
+  }, [isBookingOpen]);
   // Active package comparison state
   const [activeTier, setActiveTier] = useState<"foundation" | "comprehensive" | "elite">("comprehensive");
 
@@ -323,9 +328,9 @@ export default function MeridianHealthPage() {
 
       {/* Booking Modal */}
       {isBookingOpen && (
-        <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <dialog ref={dialog} aria-label="Schedule assessment" onClose={() => {setIsBookingOpen(false); setBookingConfirmed(false);}} className="m-auto max-h-[90dvh] w-[min(94vw,28rem)] rounded-2xl backdrop:bg-black/60">
           <div className="bg-white rounded-3xl p-8 max-w-md w-full relative space-y-6 shadow-2xl border border-[#cbd5e1] text-xs">
-            <button
+            <button aria-label="Close appointment desk"
               onClick={() => {
                 setIsBookingOpen(false);
                 setBookingConfirmed(false);
@@ -345,33 +350,33 @@ export default function MeridianHealthPage() {
                 <CheckCircle2 className="w-8 h-8 mx-auto" />
                 <strong className="block text-sm text-[#0d2238]">Appointment Requested (Demo)</strong>
                 <p className="text-[#475569] text-[11px]">
-                  Ref #{Math.floor(100000 + Math.random() * 900000)}. Our patient coordination team will confirm clinic arrival instructions.
+                  {selectedAssessment} · {bookingLocation} · {bookingDate}
                 </p>
               </div>
             ) : (
               <form
                 onSubmit={(e) => {
                   e.preventDefault();
-                  setBookingConfirmed(true);
+                  if (!weekend) setBookingConfirmed(true);
                 }}
                 className="space-y-4"
               >
                 <div className="space-y-1">
-                  <label className="text-[10px] text-[#64748b] uppercase block font-bold">SELECTED ASSESSMENT</label>
-                  <select
+                  <label htmlFor="assessment" className="text-[10px] text-[#64748b] uppercase block font-bold">SELECTED ASSESSMENT</label>
+                  <select id="assessment"
                     value={selectedAssessment}
                     onChange={(e) => setSelectedAssessment(e.target.value)}
                     className="w-full px-3.5 py-2.5 rounded-xl border border-[#cbd5e1] bg-[#f8fafc] text-[#0d2238] focus:outline-none focus:border-[#0f766e]"
                   >
-                    <option>Essential Diagnostic (£650)</option>
-                    <option>Comprehensive Health Assessment (£1,450)</option>
-                    <option>Executive Precision Assessment (£2,900)</option>
+                    <option value="Essential Diagnostic">Essential Diagnostic (£650)</option>
+                    <option value="Comprehensive Assessment">Comprehensive Assessment (£1,450)</option>
+                    <option value="Executive Precision Assessment">Executive Precision Assessment (£2,900)</option>
                   </select>
                 </div>
 
                 <div className="space-y-1">
-                  <label className="text-[10px] text-[#64748b] uppercase block font-bold">CLINIC LOCATION</label>
-                  <select
+                  <label htmlFor="clinic" className="text-[10px] text-[#64748b] uppercase block font-bold">CLINIC LOCATION</label>
+                  <select id="clinic"
                     value={bookingLocation}
                     onChange={(e) => setBookingLocation(e.target.value)}
                     className="w-full px-3.5 py-2.5 rounded-xl border border-[#cbd5e1] bg-[#f8fafc] text-[#0d2238] focus:outline-none focus:border-[#0f766e]"
@@ -383,8 +388,10 @@ export default function MeridianHealthPage() {
                 </div>
 
                 <div className="space-y-1">
-                  <label className="text-[10px] text-[#64748b] uppercase block font-bold">PREFERRED DATE</label>
+                  <label htmlFor="visit-date" className="text-[10px] text-[#64748b] uppercase block font-bold">PREFERRED DATE</label>
                   <input
+                    id="visit-date"
+                    min={new Date().toLocaleDateString("en-CA")}
                     type="date"
                     required
                     value={bookingDate}
@@ -393,7 +400,9 @@ export default function MeridianHealthPage() {
                   />
                 </div>
 
+                {weekend && <p role="status">This clinic offers weekday assessments. Choose a Monday through Friday.</p>}
                 <button
+                  disabled={Boolean(weekend)}
                   type="submit"
                   className="w-full py-3.5 rounded-xl bg-[#0f766e] text-white font-semibold hover:bg-[#115e59] transition-all shadow-sm"
                 >
@@ -402,7 +411,7 @@ export default function MeridianHealthPage() {
               </form>
             )}
           </div>
-        </div>
+        </dialog>
       )}
 
       {/* Footer with Mandatory Concept Disclaimer */}

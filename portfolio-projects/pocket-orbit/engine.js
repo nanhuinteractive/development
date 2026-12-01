@@ -15,6 +15,10 @@ export function mount({ document, onLeave, onVisibility }) {
   try {
     best = Number(localStorage.getItem("pocket-orbit-best")) || 0;
   } catch {}
+  const lastRun = document.createElement("p");
+  lastRun.id = "last-playtest";
+  el("state").after(lastRun);
+  try { lastRun.textContent = sessionStorage.getItem("pocket-orbit-last-run") || ""; } catch {}
   function hud() {
     el("score").textContent = "Score " + points;
     el("time").textContent = Math.max(0, Math.ceil(30 - elapsed)) + "s";
@@ -68,6 +72,8 @@ export function mount({ document, onLeave, onVisibility }) {
       " Final score " +
       points +
       ". Start another run to play again.";
+    lastRun.textContent = "Comet Courier · " + (won ? "delivered" : "collision") + " · " + points + " points · " + Math.round(elapsed) + " seconds";
+    try { sessionStorage.setItem("pocket-orbit-last-run", lastRun.textContent); } catch {}
     if (points > best) {
       best = points;
       try {

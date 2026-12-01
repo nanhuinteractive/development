@@ -7,6 +7,7 @@ import { ArrowLeft, ArrowRight, BookOpen, Briefcase, Building2, CheckCircle2, Ch
 
 export default function HarringtonAdvisoryPage() {
   // Consultation modal state
+  const [mandate, setMandate] = useState("Financial Restructuring & Turnaround");
   const [isConsultOpen, setIsConsultOpen] = useState(false);
   const [consultSubmitted, setConsultSubmitted] = useState(false);
 
@@ -202,6 +203,7 @@ export default function HarringtonAdvisoryPage() {
                   </div>
                   <h3 className="text-2xl font-serif font-bold text-[#111111]">{p.name}</h3>
                   <p className="text-sm text-[#555555] font-serif leading-relaxed">{p.description}</p>
+                  <button type="button" className="underline underline-offset-4" onClick={() => {setMandate(p.name); setIsConsultOpen(true);}}>Discuss this practice</button>
                 </div>
               ))}
             </div>
@@ -352,11 +354,8 @@ export default function HarringtonAdvisoryPage() {
               >
                 <div className="space-y-1 text-left">
                   <label className="text-[10px] font-mono text-[#777777] uppercase block">RELEVANT MANDATE</label>
-                  <select className="w-full px-3.5 py-2.5 rounded-none border border-[#d6d2c7] bg-white text-[#111111] focus:outline-none">
-                    <option>Financial Restructuring & Turnaround</option>
-                    <option>Transaction Due Diligence & M&A</option>
-                    <option>Performance Improvement & Supply Chain</option>
-                    <option>Board Advisory & Interim Leadership</option>
+                  <select value={mandate} onChange={e => setMandate(e.target.value)} className="w-full px-3.5 py-2.5 rounded-none border border-[#d6d2c7] bg-white text-[#111111] focus:outline-none">
+                    {practices.map(item => <option key={item.name}>{item.name}</option>)}
                   </select>
                 </div>
 

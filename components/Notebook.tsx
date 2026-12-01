@@ -8,6 +8,8 @@ export function Notebook({
   slug: string;
   questions: Prompt[];
 }) {
+  const [previous, setPrevious] = useState("");
+  const [result, setResult] = useState("");
   const [answers, setAnswers] = useState<string[]>(questions.map(() => ""));
   const [message, setMessage] = useState(
     "Notes are saved on this device as you type.",
@@ -21,12 +23,16 @@ export function Notebook({
     "/fieldbook.html";
   useEffect(() => {
     try {
+      setPrevious(sessionStorage.getItem("studio-result:" + slug + ":previous") || "");
+      setResult(sessionStorage.getItem("studio-result:" + slug) || "");
+    } catch {}
+    try {
       const v = JSON.parse(localStorage.getItem(key) || "[]");
       setAnswers(
         questions.map((_, i) => (typeof v?.[i] === "string" ? v[i] : "")),
       );
     } catch {}
-  }, [key, questions]);
+  }, [key, slug, questions]);
   function change(i: number, value: string) {
     const next = answers.map((old, j) => (j === i ? value : old));
     setAnswers(next);
@@ -39,6 +45,10 @@ export function Notebook({
   }
   return (
     <div className="notebook-form">
+      {result && <div className="worksheet-comparison">
+        {previous && previous !== result && <section className="worksheet-result"><h2>Reference result</h2><p>{previous}</p></section>}
+        <section className="worksheet-result"><h2>Current result</h2><p>{result}</p></section>
+      </div>}
       {questions.map((q, i) => (
         <div key={q.name} className="notebook-field">
           <label htmlFor={"note-" + i}>{q.name}</label>

@@ -56,6 +56,7 @@ export default function Studio() {
               </div>
               <div>
                 <div className="screen">{"STAGE"}</div>
+                <div className="seat-perspectives">{[["Front stalls","€38","A closer view of the performers."],["Rear stalls","€26","A wider view of the entire stage."]].map(([name,price,view],i)=><figure key={name}><svg viewBox="0 0 120 55" aria-hidden="true"><path d={i ? "M60 53 7 8h106Z" : "M60 43 25 8h70Z"} fill={i ? "#a58eae" : "#c69c75"}/><path d="M9 7h102" stroke="currentColor" strokeWidth="4"/></svg><figcaption><strong>{name} · {price}</strong><br/>{view}</figcaption></figure>)}</div>
                 <div id="seats" className="seats" aria-label="Seat map"></div>
               </div>
             </div>

@@ -199,6 +199,20 @@ export function mount({ document }) {
     el("repeat").hidden = false;
     el("repeat").focus();
   }
+  if ("speechSynthesis" in window) {
+    const listen = document.createElement("button");
+    listen.type = "button";
+    listen.textContent = "Hear the selected phrase";
+    el("answers").after(listen);
+    listen.onclick = () => {
+      const question = courses[idx].q[step];
+      if (!question) return;
+      const phrase = new SpeechSynthesisUtterance(question[1][answer ?? question[2]]);
+      phrase.lang = ["es-ES", "fr-FR", "it-IT"][idx];
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(phrase);
+    };
+  }
   el("next").onclick = () => {
     if (!graded && answer !== null) {
       const q = courses[idx].q[step];

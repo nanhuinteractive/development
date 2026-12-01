@@ -1,13 +1,57 @@
+import { projectRationale } from "@/lib/project-rationale";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PageShell, ContactBlock } from "./Shared";
-import ProjectVisual from "./ProjectVisual";
+import { walkthroughs } from "@/lib/case-walkthroughs";
 import { projects } from "@/lib/studio-data";
 import content from "@/lib/case-content.json";
+import { PageShell, ContactBlock } from "./Shared";
+import ProjectVisual from "./ProjectVisual";
+
 export default function CaseStudy({ slug }: { slug: string }) {
-  const project = projects.find(p => p.slug === slug);
-  if (!project) notFound();
+  const index = projects.findIndex(project => project.slug === slug);
+  if (index < 0) notFound();
+  const project = projects[index];
+  const next = projects[(index + 1) % projects.length];
+  const flow = walkthroughs[slug];
+  const story = projectRationale[slug];
+  const demo = project.demo || "/concepts/" + slug;
   const sections = (content as Record<string, { title: string; paragraphs: string[] }[]>)[slug] || [];
-  const next = projects[(projects.findIndex(p => p.slug === slug) + 1) % projects.length];
-  return <PageShell><section className="n-case-hero n-wrap"><Link href="/case-studies" className="n-text-link">All selected work</Link><span className="n-eyebrow">{project.category.toUpperCase()} · {project.label ? project.label.toUpperCase() : "SELF-INITIATED CONCEPT"}</span><h1>{project.name}</h1><div className="n-case-intro"><p>{project.description}</p><Link href={project.demo || `/concepts/${project.slug}`} className="n-btn n-btn-dark">{project.label ? "Explore the product" : "Explore interactive concept"}<span aria-hidden="true">+</span></Link></div><div className="n-case-preview"><ProjectVisual project={project} priority/></div><div className="n-case-meta"><div><span>DISCIPLINE</span>Strategy · Design · Development</div><div><span>INDUSTRY</span>{project.category}</div><div><span>TECHNOLOGY</span>{slug === "fit60" ? "Swift · SwiftUI · HealthKit" : "Next.js · React · TypeScript"}</div><div><span>PROJECT TYPE</span>{project.label || "Self-initiated concept"}</div></div>{!project.label && <p className="n-case-note">An original studio concept for a fictional business, not a commissioned client engagement. Cover artwork is illustrative.</p>}</section><div className="n-wrap">{sections.map(section => <section key={section.title} className="n-case-content" data-reveal><h2>{section.title.replace(/^\d+\.\s*/, "")}</h2><div>{section.paragraphs.map(p => <p key={p} style={{ marginBottom: 20 }}>{p}</p>)}</div></section>)}<section className="n-case-content" data-reveal><h2>Made to be<br /><em>experienced.</em></h2><div><p>The details are best explored in context. Open the {project.label ? "product" : "interactive concept"} to see the layouts, navigation, and interactions that bring this direction to life.</p><div className="n-tags"><span>Responsive layouts</span><span>Purposeful interaction</span><span>Original visual direction</span></div><Link className="n-text-link" style={{ marginTop: 28 }} href={project.demo || `/concepts/${project.slug}`}>Take a closer look</Link></div></section><section className="n-next-project"><div><span className="n-eyebrow">KEEP EXPLORING</span><h2>{next.name}</h2></div><Link href={`/case-studies/${next.slug}`} className="n-btn n-btn-outline">Next project <span aria-hidden="true">+</span></Link></section></div><ContactBlock/></PageShell>;
+
+  return <PageShell>
+    <section className="n-case-hero n-wrap">
+      <Link href="/case-studies" className="n-text-link">All selected work</Link>
+      <span className="n-eyebrow">{project.category.toUpperCase()} · {project.label?.toUpperCase() || "SELF-INITIATED CONCEPT"}</span>
+      <h1>{project.name}</h1>
+      <div className="n-case-intro"><p>{project.description}</p><Link href={demo} className="n-btn n-btn-dark">{project.label ? "Explore the product" : "Explore interactive concept"}</Link></div>
+      <div className="n-case-preview"><ProjectVisual project={project} priority/></div>
+      <div className="n-case-meta">
+        <div><span>DISCIPLINE</span>Strategy · Design · Development</div><div><span>INDUSTRY</span>{project.category}</div>
+        <div><span>TECHNOLOGY</span>{slug === "fit60" ? "Swift · SwiftUI · HealthKit" : "Next.js · React · TypeScript"}</div>
+        <div><span>PROJECT TYPE</span>{project.label || "Self-initiated concept"}</div>
+      </div>
+      {!project.label && <p className="n-case-note">An original studio concept for a fictional business.</p>}
+    </section>
+    <div className="n-wrap">
+      <section className="case-walk">
+        <div><span className="n-eyebrow">INSIDE THE PRODUCT</span><h2>{story.question}</h2>
+          <p>{story.rationale}</p>
+          <Link className="n-text-link" href={flow ? demo + "#" + flow[2] : demo}>{flow ? "Try this workflow" : "Explore the Fit60 product"}</Link>
+        </div>
+        <figure className="case-device-study">
+          <Image src={`/work/${slug}/workflow.webp`} width={1152} height={787} sizes="(max-width:750px) 94vw, 50vw" alt={flow?.[0] || "Fit60 training split, session and progress screens"}/>
+          {flow && <Image className="case-phone" src={`/work/${slug}/mobile.webp`} width={414} height={800} sizes="(max-width:750px) 26vw, 15vw" alt={project.name + " workflow on a phone"} />}
+        </figure>
+      </section>
+      {slug === "northstar" && <section className="case-sequence"><h2>One incident, three decisions</h2><div>{[
+        ["alert","Choose the AWS alert","The queue keeps its severity and cloud provider in view."],
+        ["path","Trace the exposure","The service account, admin role and bucket explain the reach of the alert."],
+        ["containment","Review the outcome","The playbook revokes the simulated session and isolates workload egress."]
+      ].map(([file,title,detail]) => <figure key={file}><Image src={`/work/northstar/${file}.webp`} width={600} height={390} sizes="(max-width:700px) 92vw, 30vw" alt={title}/><figcaption><strong>{title}</strong><p>{detail}</p></figcaption></figure>)}</div></section>}
+      {sections.map(section => <section key={section.title} className="n-case-content" data-reveal>
+        <h2>{section.title.replace(/^\d+\.\s*/, "")}</h2><div>{section.paragraphs.map(p => <p key={p} style={{marginBottom:20}}>{p}</p>)}</div>
+      </section>)}
+      <section className="n-next-project"><div><span className="n-eyebrow">KEEP EXPLORING</span><h2>{next.name}</h2></div><Link href={`/case-studies/${next.slug}`} className="n-btn n-btn-outline">Next project</Link></section>
+    </div><ContactBlock/>
+  </PageShell>;
 }

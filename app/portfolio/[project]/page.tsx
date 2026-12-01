@@ -1,4 +1,7 @@
+import { projectRationale } from "@/lib/project-rationale";
 import { notFound } from "next/navigation";
+import Image from "next/image";
+import { portfolioStudies } from "@/lib/portfolio-studies";
 import Link from "next/link";
 import { findProject, projectPath } from "@/lib/catalog";
 import { editions } from "@/content/editions";
@@ -15,6 +18,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function Page({ params }: Props) {
   const p = findProject((await params).project);
   if (!p) notFound();
+  const story = projectRationale[p.slug];
   const Chapters = (await editions[p.slug + "/home"]()).default;
   return (
     <main id="main-content">
@@ -48,10 +52,21 @@ export default async function Page({ params }: Props) {
           </figure>
         </div>
       </section>
+      <section className="wrap paired-studies" aria-label={p.tool + " examples"}>
+        <h2>{story.question}</h2>
+        <p style={{ maxWidth: "68ch", marginBottom: "1.5rem" }}>{story.rationale}</p>
+        <div>{p.pages.filter(page => page.title).map((page, index) => {
+          const [title, detail, query] = portfolioStudies[p.slug][index];
+          return <article key={page.slug}><Link href={projectPath(p.slug,"experience") + query}>
+            <Image src={`/work/${p.slug}/${page.slug}.webp`} width={650} height={390} sizes="(max-width:700px) 94vw, 45vw" alt={title + " in the " + p.tool.toLowerCase()}/>
+            <h3>{title}</h3></Link><p>{detail}</p></article>;
+        })}</div>
+      </section>
       <div className="source-home" data-scope={p.slug + "-home"}>
         <Chapters />
       </div>
       <section className="wrap explore">
+        <p className="eyebrow">{p.business}</p>
         <h2>Explore {p.name}</h2>
         <div>
           {p.related.map((a) => (
@@ -63,6 +78,7 @@ export default async function Page({ params }: Props) {
             </article>
           ))}
         </div>
+        <Link className="text-action" href="/contact">Discuss a similar project</Link>
       </section>
     </main>
   );

@@ -240,6 +240,17 @@ export function mount({ document, asset }) {
     week();
     $("notice").textContent = recipes[active].name + " added to " + day + ".";
   };
+  $("pair-meals").onclick = () => {
+    const free = days.filter(day => !plan[day]);
+    if (free.length < 2) {
+      $("pair-note").textContent = "Two free days are needed. Remove a meal or choose individual days.";
+      return;
+    }
+    plan[free[0]] = { recipe: 0, serves: 2 };
+    plan[free[1]] = { recipe: 1, serves: 4 };
+    save(); week();
+    $("pair-note").textContent = "Tomato orzo and ginger chickpeas share tomatoes, stock and olive oil. Their amounts are combined in the shopping list.";
+  };
   $("week").onclick = (e) => {
     const d = e.target.closest("[data-remove]")?.dataset.remove;
     if (!d) return;

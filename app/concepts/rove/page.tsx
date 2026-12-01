@@ -8,6 +8,7 @@ import { ArrowLeft, ArrowRight, Check, CheckCircle2, ChevronRight, Eye, Filter, 
 export default function RoveApparelPage() {
   // Cart state
   const [isCartOpen, setIsCartOpen] = useState(false);
+  const [receipt, setReceipt] = useState("");
   const [cartItems, setCartItems] = useState<Array<{ id: string; name: string; size: string; color: string; price: number; qty: number }>>([
     {
       id: "R-01",
@@ -70,6 +71,7 @@ export default function RoveApparelPage() {
   const cartSubtotal = cartItems.reduce((acc, item) => acc + item.price * item.qty, 0);
 
   const handleAddToCart = (product: typeof products[0]) => {
+    setReceipt("");
     setCartItems((prev) => {
       const existing = prev.find((item) => item.id === product.id && item.size === selectedSize);
       if (existing) {
@@ -393,6 +395,7 @@ export default function RoveApparelPage() {
               </div>
             </div>
 
+            {receipt && <div role="status" className="p-4 text-sm text-white"><strong>Demo order confirmed</strong><p>{receipt}</p></div>}
             {/* Cart Footer */}
             <div className="border-t border-white/10 pt-4 space-y-3">
               <div className="flex justify-between items-center text-sm">
@@ -403,10 +406,11 @@ export default function RoveApparelPage() {
                 Complimentary shipping & 30-day carbon-neutral return policy applied.
               </p>
               <button
-                onClick={() => alert("Demo Checkout Complete! Fictional order simulated.")}
+                disabled={!cartItems.length}
+                onClick={() => {setReceipt(cartItems.map(item => item.qty + " × " + item.name + " · " + item.size).join(", ") + " · £" + cartSubtotal);setCartItems([]);}}
                 className="w-full py-3.5 rounded-xl bg-white text-black font-bold hover:bg-[#e4e4e7] transition-all shadow-lg"
               >
-                Proceed to Checkout (Demo) →
+                Confirm demo order
               </button>
             </div>
           </div>

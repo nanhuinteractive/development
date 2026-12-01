@@ -8,6 +8,7 @@ export default function Edition() {
           <div className="meta">{"Relay Field · Signal Drift"}</div>
           <div>
             <h2>{"Detroit listening brief"}</h2>
+            <ContentLink className="text-action" href="/side-b/experience/?release=signal-drift#signal-drift">Audition this release</ContentLink>
             <p>
               {
                 "An eight-step phrase has a springy middle register and a rounded triangle-wave lead. Hear it once for the small interruptions in the beat, then follow the octave leap on the second pass."
@@ -23,6 +24,7 @@ export default function Edition() {
           <div className="meta">{"Night Transfer · Last Platform"}</div>
           <div>
             <h2>{"Berlin listening brief"}</h2>
+            <ContentLink className="text-action" href="/side-b/experience/?release=last-platform#last-platform">Audition this release</ContentLink>
             <p>
               {
                 "A compact sequence climbs against a firmer pulse. The sawtooth edge catches on the rhythm and gives a small speaker something to bite into. Compare the high point of the loop with the way it restarts."
@@ -38,6 +40,7 @@ export default function Edition() {
           <div className="meta">{"Soft Circuit · Leaf Pattern"}</div>
           <div>
             <h2>{"Lyon listening brief"}</h2>
+            <ContentLink className="text-action" href="/side-b/experience/?release=leaf-pattern#leaf-pattern">Audition this release</ContentLink>
             <p>
               {
                 "The slower sine-wave piece leaves more space between attacks. Notice how the upper notes hold the melody together while the pulse keeps moving below. Finish the sequence here for a quieter landing."

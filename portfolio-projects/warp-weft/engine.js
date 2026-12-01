@@ -136,6 +136,7 @@ export function mount({ document }) {
   const sampleBrief = new URLSearchParams(location.search).get("example");
   if (Object.hasOwn(sampleBriefs, sampleBrief)) {
     const [weave, dye, scale] = sampleBriefs[sampleBrief];
+    document.getElementById("sample-placement").value = sampleBrief === "bench" ? "Upholstered bench" : "Dining chair";
     pattern.value = weave;
     document.querySelector(
       'input[name="palette"][value="' + dye + '"]',

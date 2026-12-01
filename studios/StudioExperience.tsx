@@ -2,11 +2,14 @@
 import { Suspense, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useResultMotion } from "./useResultMotion";
+import Link from "next/link";
+import { readStudioResult } from "./handoffs";
 import { engines } from "./engines";
 import { createStudioContext } from "./scope";
 
 type Props = {
   slug: string;
+  worksheet: string;
   guides: Record<string, string | number | boolean>[];
   names: Record<string, number>;
   children: React.ReactNode;
@@ -36,9 +39,28 @@ function applyGuide(root: HTMLElement, values: Props["guides"][number]) {
   for (const [id, value] of Object.entries(values))
     if (id !== "@" && id !== "!recipe") change(id, value);
 }
-function StudioIsland({ slug, guides, names, children }: Props) {
+function StudioIsland({ slug, worksheet, guides, names, children }: Props) {
   const node = useRef<HTMLDivElement>(null);
   const [error, setError] = useState(false);
+  const [ready, setReady] = useState(false);
+  const [feedback, setFeedback] = useState("");
+  function recordResult(baseline = false) {
+    if (!node.current) return;
+    const value = readStudioResult(slug, node.current);
+    const key = "studio-result:" + slug;
+    try {
+      const previous = sessionStorage.getItem(key);
+      if (baseline) {
+        sessionStorage.setItem(key + ":previous", value);
+        setFeedback("Reference saved. Change a setting to compare the two results in your worksheet.");
+      } else if (previous && previous !== value && !sessionStorage.getItem(key + ":previous")) {
+        sessionStorage.setItem(key + ":previous", previous);
+      }
+      sessionStorage.setItem(key, value);
+    } catch {
+      setFeedback("Your browser could not save this result. Print this page to keep it.");
+    }
+  }
   useResultMotion(node);
   useEffect(() => {
     const root = node.current;
@@ -70,6 +92,7 @@ function StudioIsland({ slug, guides, names, children }: Props) {
             if (mounted) target.scrollIntoView({ behavior: "instant" });
           });
         root.dataset.ready = "true";
+        setReady(true);
       })
       .catch((reason) => {
         if (mounted) {
@@ -88,6 +111,7 @@ function StudioIsland({ slug, guides, names, children }: Props) {
       className="studio-island"
       ref={node}
       onClick={(e) => {
+        if ((e.target as Element).closest("[data-compare-route]")) recordResult(true);
         if ((e.target as Element).closest("[data-print-action]"))
           window.print();
       }}
@@ -101,6 +125,16 @@ function StudioIsland({ slug, guides, names, children }: Props) {
         </p>
       )}
       {children}
+      {ready && (
+        <section className="wrap studio-handoff" aria-label={worksheet}>
+          <h2>{worksheet}</h2>
+          <div>
+            <Link className="primary" href={`/portfolio/${slug}/fieldbook`} onClick={() => recordResult()}>Open worksheet with this result</Link>
+            <button className="text-action" type="button" onClick={() => recordResult(true)}>Save a comparison</button>
+          </div>
+          <p role="status">{feedback}</p>
+        </section>
+      )}
     </div>
   );
 }

@@ -36,7 +36,7 @@ export function MotionSettings({ children }: { children: React.ReactNode }) {
     } catch {}
   }
   return (
-    <Settings.Provider value={{ reduced, system, toggle }}>
+    <Settings.Provider value={{ reduced, system: ready && system, toggle }}>
       <LazyMotion features={features} strict>
         <MotionConfig reducedMotion={reduced ? "always" : "user"}>
           {children}

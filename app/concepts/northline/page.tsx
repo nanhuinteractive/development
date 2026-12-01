@@ -372,10 +372,10 @@ export default function NorthlineLogisticsPage() {
               >
                 <div className="space-y-1 text-left">
                   <label className="text-[10px] font-semibold text-[#475569] uppercase block">ORIGIN & DESTINATION CORRIDOR</label>
-                  <select className="w-full px-3.5 py-2.5 rounded-xl border border-[#cbd5e1] bg-[#f8fafc] text-[#0f172a] focus:outline-none">
-                    <option>Transatlantic (UK/EU ↔ North America)</option>
-                    <option>Asia-Pacific Supply Chain Corridor</option>
-                    <option>Pan-European Rail & Road</option>
+                  <select aria-label="Shipping corridor" value={selectedCorridor} onChange={event => setSelectedCorridor(event.target.value as keyof typeof corridors)} className="w-full px-3.5 py-2.5 rounded-xl border border-[#cbd5e1] bg-[#f8fafc] text-[#0f172a] focus:outline-none">
+                    <option value="transatlantic">Transatlantic (UK/EU ↔ North America)</option>
+                    <option value="pacific">Asia-Pacific Supply Chain Corridor</option>
+                    <option value="europe">Pan-European Rail & Road</option>
                   </select>
                 </div>
 

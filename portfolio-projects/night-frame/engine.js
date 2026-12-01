@@ -72,7 +72,26 @@ export function mount({ document }) {
   } catch {}
   const list = document.querySelector("#list"),
     statusLine = document.querySelector("#status");
+  const schedule = document.createElement("p");
+  schedule.id = "shortlist-summary";
+  list.before(schedule);
+  const showing = document.querySelector("#glass-showing");
+  try { if (localStorage.getItem(storageKey + ":glass") === "17:45") showing.value = "17:45"; } catch {}
+  showing.onchange = () => {
+    try { localStorage.setItem(storageKey + ":glass", showing.value); } catch {}
+    paint();
+  };
   function paint() {
+    films[1][2] = showing.value;
+    const selected = films.filter(([id]) => saved.has(id));
+    schedule.textContent = selected.map(([, day, time, name, , minutes]) => {
+      const [hour, minute] = time.split(":").map(Number);
+      const end = hour * 60 + minute + Number(minutes);
+      return day + " " + time + "–" + Math.floor(end / 60) + ":" + String(end % 60).padStart(2, "0") + " · " + name;
+    }).join(" / ");
+    if (saved.has("glass") && saved.has("tollbooth") && showing.value === "17:45")
+      schedule.textContent += " · These screenings overlap. Choose the 19:00 showing of The Glass Choir to keep both.";
+    schedule.hidden = !selected.length;
     document.querySelector("#count").textContent = saved.size;
     const visible = films.filter(
       ([id, day]) =>

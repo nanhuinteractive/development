@@ -10,6 +10,7 @@ export default function SolisDermatologyPage() {
   const [selectedCategory, setSelectedCategory] = useState<"ALL" | "MEDICAL" | "COSMETIC" | "LASER">("ALL");
 
   // Booking modal state
+  const [concern, setConcern] = useState("Acne Vulgaris & Scarring Remodeling");
   const [isBookingOpen, setIsBookingOpen] = useState(false);
   const [bookingConfirmed, setBookingConfirmed] = useState(false);
 
@@ -216,7 +217,7 @@ export default function SolisDermatologyPage() {
                       <strong className="text-lg font-serif text-[#2c2927]">{t.price}</strong>
                     </div>
                     <button
-                      onClick={() => setIsBookingOpen(true)}
+                      onClick={() => {setConcern(t.name); setIsBookingOpen(true);}}
                       className="px-5 py-2 rounded-full bg-[#2c2927] text-white text-xs font-serif hover:bg-[#45413e] transition-all"
                     >
                       Book Protocol
@@ -359,11 +360,8 @@ export default function SolisDermatologyPage() {
               >
                 <div className="space-y-1 text-left">
                   <label className="text-[10px] font-mono text-[#8c827c] uppercase block">PRIMARY SKIN CONCERN</label>
-                  <select className="w-full px-3.5 py-2.5 rounded-xl border border-[#ece5df] bg-white text-[#2c2927] focus:outline-none">
-                    <option>Acne, Rosacea & Redness</option>
-                    <option>Pigmentation, Melasma & Sun Damage</option>
-                    <option>Collagen Loss & Skin Laxity</option>
-                    <option>Mole Check & Dermoscopy</option>
+                  <select value={concern} onChange={e => setConcern(e.target.value)} className="w-full px-3.5 py-2.5 rounded-xl border border-[#ece5df] bg-white text-[#2c2927] focus:outline-none">
+                    {treatments.map(item => <option key={item.name}>{item.name}</option>)}
                   </select>
                 </div>
 

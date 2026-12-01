@@ -12,6 +12,13 @@ export function mount({ document }) {
     sample.style.fontWeight = style.value === "Bold" ? "700" : "400";
     sample.style.fontSize = size.value + "px";
     sample.textContent = words.value;
+    for (const id of ["spread-sample", "sign-sample"]) {
+      const output = document.getElementById(id);
+      output.className = family.value;
+      output.style.fontStyle = sample.style.fontStyle;
+      output.style.fontWeight = sample.style.fontWeight;
+      output.textContent = words.value;
+    }
     document.querySelector("#amount").value = size.value + " px";
   }
   const examples = {
@@ -23,6 +30,7 @@ export function mount({ document }) {
     [words.value, family.value, style.value, size.value] = examples[example];
     updateSpecimen();
   }
+  updateSpecimen();
   controls.addEventListener("input", updateSpecimen);
   document.querySelectorAll("[data-face]").forEach((button) => {
     button.addEventListener("click", () => {

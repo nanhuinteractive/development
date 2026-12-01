@@ -72,6 +72,7 @@ export default function Studio() {
               <label>
                 {"Shortlisted resident"}
                 <select id="pet"></select>
+                <img id="visit-portrait" className="resident-photo" style={{maxWidth:200}} alt="" hidden/>
               </label>
               <label>
                 {"Sample visit window"}

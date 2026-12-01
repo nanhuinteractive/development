@@ -164,6 +164,8 @@ export default function Studio() {
               }
             </p>
             <div className="controls">
+              <label htmlFor="sample-placement">Intended placement</label>
+              <select id="sample-placement" defaultValue="Dining chair"><option>Dining chair</option><option>Upholstered bench</option><option>Curtain panel</option></select>
               <label className="control">
                 <span className="label">{"Weave"}</span>
                 <select id="pattern">

@@ -627,3 +627,17 @@
     display: none;
   }
 }
+
+.paired-studies{padding-block:clamp(32px,5vw,80px);border-top:1px solid var(--rule)}
+.paired-studies>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,4vw,54px)}
+.paired-studies img,.edition-photo img{object-fit:contain;background:color-mix(in srgb,var(--brand) 5%,#faf9f5)}
+.paired-studies img{width:100%;height:clamp(150px,21vw,310px);margin-block:20px 12px}
+.paired-studies p{max-width:48ch}.paired-studies a:hover h3{text-decoration:underline}
+.edition-photo img{max-height:430px}.edition-photo .text-action{display:inline-block;margin-top:10px}
+@media(max-width:650px){.paired-studies>div{grid-template-columns:1fr}.paired-studies img{height:auto;max-height:235px}.edition-photo img{max-height:285px}}
+
+.material-study{padding-block:2rem 3rem}.material-study>div,.seat-perspectives,.specimen-applications{display:grid;gap:1.1rem;grid-template-columns:repeat(3,minmax(0,1fr));margin:1rem 0}
+.material-study figure,.seat-perspectives figure,.specimen-applications figure{margin:0}.material-study img{width:100%;height:auto}.material-study figcaption,.seat-perspectives figcaption{margin-top:.65rem;font-size:.93rem;line-height:1.5}.material-study small{opacity:.75}
+.seat-perspectives,.specimen-applications{grid-template-columns:repeat(2,minmax(0,1fr))}.seat-perspectives svg{width:100%;height:60px}.specimen-applications figure{border:1px solid currentColor;padding:1.25rem;min-width:0}.specimen-applications strong{display:block;overflow-wrap:anywhere;font-size:clamp(1.4rem,3vw,3rem);margin:1rem 0}.specimen-applications figure+figure{background:#172947;color:white}.specimen-applications figcaption{font-size:.8rem}
+@media(max-width:650px){.material-study>div,.specimen-applications{grid-template-columns:minmax(0,1fr)}}
+.resident-photo{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}

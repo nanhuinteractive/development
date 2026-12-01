@@ -1,24 +1,15 @@
 {
   "meridian": [
     {
-      "title": "The Vulnerability of Healthcare Decisions",
+      "title": "Comparing assessments",
       "paragraphs": [
-        "Patients seeking private executive health assessments are often anxious about potential health risks or frustrated by opaque NHS wait times. A healthcare website must communicate unwavering clinical competence while remaining warm, accessible, and transparent about procedures and pricing.",
-        "How can healthcare information feel reassuring and authoritative without oversimplifying critical clinical data or feeling sterile and clinical?"
+        "Essential, comprehensive and executive packages expose their duration, included tests and illustrative price together. A visitor can inspect a package before opening the appointment desk."
       ]
     },
     {
-      "title": "Why It Looks This Way",
+      "title": "Recovering from an unavailable date",
       "paragraphs": [
-        "We selected an open, light clinical aesthetic using crisp whites (#ffffff), soft slate backdrops (#f8fafc), deep navy typography (#0d2238), and a calm restorative teal accent (#0f766e)."
-      ]
-    },
-    {
-      "title": "Accessible Scheduling & Package Explorer",
-      "paragraphs": [
-        "The live concept demonstrates how patient users compare package tiers (Essential vs Comprehensive vs Elite) and complete a low-friction, accessible appointment intake.",
-        "Interactive package switcher allowing instant comparison of included blood panels, MRI imaging, and doctor time.",
-        "A high-contrast form with native datepickers, location selection, and instant confirmation feedback."
+        "The scheduling dialogue retains the chosen assessment and clinic. A weekend selection explains the weekday constraint and lets the visitor correct the date in place. The confirmation repeats the selected details."
       ]
     }
   ],
@@ -47,153 +38,127 @@
   ],
   "fit60": [
     {
-      "title": "Zero Latency for Frictionless Habit Formation",
+      "title": "Choosing a sustainable split",
       "paragraphs": [
-        "Most modern mobile apps suffer from network spinners: you tap a button to log a workout set, and you wait 1.5 seconds for a cloud API request to resolve. Fit60 was engineered with a strict local-first philosophy—all data reads and writes execute in memory and persist immediately."
+        "Fit60 opens with a choice of training splits. Each option shows the rhythm of the week so a person can decide which schedule fits before committing to the challenge."
+      ]
+    },
+    {
+      "title": "Connecting the session to progress",
+      "paragraphs": [
+        "The next workout, session history and profile give the training plan a visible destination. Native SwiftUI screens present the workout and its progress, while the product page documents the local storage and HealthKit integration."
       ]
     }
   ],
   "northline": [
     {
-      "title": "The Legacy B2B Website Problem",
+      "title": "A route before a rate",
       "paragraphs": [
-        "Many \\$50M–\\$500M industrial logistics and freight carriers still run websites built 10–15 years ago: cluttered navigation, 14-field rate quote forms, zero mobile responsiveness, and wall-of-text service lists. Modern enterprise procurement directors leave these sites within 10 seconds."
+        "The transatlantic, Asia-Pacific and European corridors each expose their hubs, capacity and transit information. A procurement team can start with the lane it needs to discuss."
       ]
     },
     {
-      "title": "Why It Looks This Way",
+      "title": "A quote with a starting point",
       "paragraphs": [
-        "We selected deep maritime navy (#0f172a), crisp steel slate, and focused safety amber (#f59e0b)."
+        "The capacity request carries the selected corridor forward. The freight team and the visitor now share a specific route when the simulated inquiry begins."
       ]
     }
   ],
   "relayops": [
     {
-      "title": "The Problem of Abstract AI Positioning",
+      "title": "Worked example · Invoice review",
       "paragraphs": [
-        "Most AI automation tools speak in vague buzzwords (\"empower your enterprise\", \"next-gen intelligence\") without showing what the product actually does. For RevOps, Finance, and Operations leads, ambiguity kills conversion. Buyers need to see exact trigger-condition-action logic and quantify their ROI.",
-        "How can a mid-market SaaS platform balance the simplicity of no-code automation with the rigor required by enterprise security and engineering buyers?"
+        "Select Finance Invoice to follow a PDF through purchase-order matching, duplicate checks and payment routing. For an illustrative workload, assume six reviewers each spend two hours a week on those steps.",
+        "Set the calculator to six people and two hours. Across its 50-week model that represents 600 hours, valued at $39,000 at the displayed $65 hourly rate. That is the value of the assumed workload. Actual savings would depend on how many invoices still need human review."
       ]
     },
     {
-      "title": "Why It Looks This Way",
+      "title": "Making automation inspectable",
       "paragraphs": [
-        "Unlike Strata Engine's dark developer terminal aesthetic, RelayOps uses a clean, warm neutral canvas (#faf9f6), structured modular cards, and focused cobalt blue accents (#2563eb)."
+        "The workflow view separates a trigger, the operation and the resulting action. Visitors can inspect an example workflow before trying to estimate its value."
       ]
     },
     {
-      "title": "Interactive Workflow Engine & ROI Simulator",
+      "title": "Showing the basis of an estimate",
       "paragraphs": [
-        "The live concept features a tabbed automation canvas (Lead Inbound, Invoice Reconciliation, P1 Incident Escalation) and a dynamic financial savings estimator.",
-        "Demonstrates 3-step autonomous execution: Source ingestion → AI inference → Multi-app destination routing.",
-        "Interactive sliders calculating annual cost avoidance and hours reclaimed across different team sizes."
+        "Team size and manual hours feed the ROI calculator. The estimate changes with those assumptions, giving the buyer a way to question the model before a demo request."
       ]
     }
   ],
   "veyra": [
     {
-      "title": "The High-AOV Real Estate Requirement",
+      "title": "Reading a residence",
       "paragraphs": [
-        "Selling multi-million-pound off-plan residences requires bridging two distinct buyer mindsets: the emotional longing for architectural beauty and the rational need for precise spatial dimensions, lease terms, and floorplans.",
-        "How can a digital property showroom evoke architectural exclusivity while presenting dense dimensional floorplan specifications without clutter?"
+        "Bedroom count, internal area and floor level appear with a schematic room arrangement. Buyers can switch between square feet and square metres and compare different units."
       ]
     },
     {
-      "title": "Why It Looks This Way",
+      "title": "Carrying a unit into the viewing",
       "paragraphs": [
-        "We combined an obsidian slate canvas (#0d1017), champagne bronze accents (#d4af37), and classical serif typography."
+        "The viewing desk opens on the residence the visitor just inspected. Its confirmation names that unit so the request has a clear subject."
       ]
     }
   ],
   "forme45": [
     {
-      "title": "The Intimidation Barrier in Boutique Fitness",
+      "title": "A schedule someone can act on",
       "paragraphs": [
-        "Boutique Pilates and movement studios often struggle with digital positioning: they either appear overly intense and aggressive, or unapproachable and elitist. For urban professionals balancing demanding careers, a fitness brand must inspire calm consistency, offer frictionless booking, and clearly explain class intensities.",
-        "How can a high-end Reformer studio communicate refined luxury and premium quality while remaining warm, welcoming, and easy to book for regular members?"
+        "Location, class type, duration and open spots support the decision to reserve a particular session. The schedule brings those details together at the point of booking."
       ]
     },
     {
-      "title": "Why It Looks This Way",
+      "title": "A pass that reflects the booking",
       "paragraphs": [
-        "We developed an organic warm stone palette (#faf8f4), soft clay cards (#f4f0e8), rich espresso typography (#1d1e1c), and tactile serif headings."
-      ]
-    },
-    {
-      "title": "Interactive Timetable & Mobile Wallet Pass",
-      "paragraphs": [
-        "The live concept demonstrates a location-filtered schedule engine, a personalized programme questionnaire, and an interactive digital membership pass.",
-        "Real-time studio and class-type filtering with remaining spot counters and instant reservation triggers.",
-        "Apple Wallet-style pass showing active credit balances, next booked class, and turnstile QR code."
+        "Reserving a class opens the demo wallet pass with the class, time and location selected. Visitors can reopen the pass during the same visit to see their booking."
       ]
     }
   ],
   "calder-rowe": [
     {
-      "title": "The High-Stakes Professional Services Standard",
+      "title": "Illustrative matter · A cross-border carve-out",
       "paragraphs": [
-        "General Counsel and private equity partners hiring external legal counsel do not want trendy animations or startup jargon. They require clear practice disciplines, senior partner credentials, representative transaction experience, and authoritative editorial commentary.",
-        "How can a traditional legal and advisory brand feel modern, crisp, and performant while retaining deep institutional gravitas and unshakeable commercial credibility?"
+        "A buyer wants to acquire a division that shares supplier contracts with its parent. Before agreeing a timetable, the buyer needs to know which services can continue on closing day.",
+        "A sample matter brief separates contracts that transfer, contracts requiring consent and services needing a temporary agreement. It gives the deal team a list of open decisions, an owner for each and a reason to involve corporate counsel early."
       ]
     },
     {
-      "title": "Why It Looks This Way",
+      "title": "Starting with a matter",
       "paragraphs": [
-        "We selected an editorial parchment canvas (#faf8f5), deep Oxford navy (#0c1524), classical serif typography, and razor-sharp borders."
+        "A visitor choosing counsel may understand their transaction long before they know the name of a partner. Each practice pairs a named lead with illustrative matters so the visitor can recognize a relevant engagement."
       ]
     },
     {
-      "title": "Practice Area Explorer & Legal Insights Hub",
+      "title": "Preparing the inquiry",
       "paragraphs": [
-        "The live concept demonstrates structured legal practice breakdown with representative matter disclosures and an editorial publication archive.",
-        "Clear categorisation across M&A, contentious litigation, regulatory scrutiny, and technology IP.",
-        "Clean article layout designed for sustained boardroom reading on tablets and desktop screens."
+        "Discussing a practice opens the consultation with that discipline selected. The visitor can change it before submitting the simulated inquiry."
       ]
     }
   ],
   "maison-verre": [
     {
-      "title": "The Challenge: Translating Tactile Physical Space to Digital",
+      "title": "A suite before a reservation",
       "paragraphs": [
-        "Luxury hospitality websites are notorious for slow, heavy page loads: unoptimized 15MB hero images, sluggish video embeds, and clunky third-party booking widgets that ruin the aspirational brand illusion.",
-        "The Objective: Create a digital presence that feels like flipping through a high-production architectural monograph—deeply atmospheric, tranquil, and fast enough to feel completely weightless on mobile devices."
+        "The Glass Pavilion, Panorama Suite and Solitude Penthouse differ in area, outlook and nightly rate. The suite selector puts those details alongside the architectural study."
       ]
     },
     {
-      "title": "Cinematic Scroll Choreography",
+      "title": "Pricing the stay",
       "paragraphs": [
-        "Rather than cramming dense feature lists, we structured the narrative in sequential architectural movements: Arrival (The Alpine Setting) → Sanctuaries (The Suites) → Gastronomy (The Mountain Table) → Direct Concierge Booking."
-      ]
-    },
-    {
-      "title": "Warm Linen, Smoked Glass & Organic Serifs",
-      "paragraphs": [
-        "We developed a visual system grounded in natural Alpine tones: raw linen ivory (#f7f4ed), charcoal slate (#16181b), and muted moss accents. Fluid typography scales naturally across viewport widths without abrupt breakpoint jumps.",
-        "Creates an organic, tactile aesthetic that mirrors physical materiality.",
-        "High-resolution imagery compressed to under 120KB per hero asset with zero layout shift."
-      ]
-    },
-    {
-      "title": "Zero-Jank Image Pipelines & Next.js RSC",
-      "paragraphs": [
-        "By utilizing Next.js React Server Components and modern `fetchpriority=\"high\"` hints, we achieved instant Largest Contentful Paint (LCP) even with full-bleed editorial imagery.",
-        "Environment: Production deployment · Tool: Lighthouse · Profile: Mobile · Runs: 3 (Median) · Tested: August 2026"
+        "The booking drawer carries the selected suite into the estimate. Nights and the optional transfer change the displayed total so a guest can inspect the itinerary before confirming the simulation."
       ]
     }
   ],
   "apex": [
     {
-      "title": "Why It Looks This Way",
+      "title": "Reading an athlete’s progress",
       "paragraphs": [
-        "We engineered a visual system combining a matte charcoal base (#0a0d12), high-contrast off-white typography, and a purposeful laser crimson accent (#ff334b)."
+        "Strength, aerobic capacity, power and recovery answer different coaching questions. The dashboard keeps those views within the same athlete record so a coach can switch measures without losing context."
       ]
     },
     {
-      "title": "Interactive Intake & Client Telemetry",
+      "title": "Turning interest into an intake",
       "paragraphs": [
-        "Rather than static screenshots, the concept includes a live client telemetry dashboard and an interactive multi-step performance diagnostic intake modal.",
-        "Demonstrates how clients review V02 max threshold data, relative strength ratios, and weekly training workloads.",
-        "A low-friction 2-step qualification flow designed to maximize consultation conversions on mobile."
+        "The diagnostic intake starts with a training goal. A prospective athlete can identify the kind of assessment they need before sharing contact details."
       ]
     }
   ],
@@ -214,122 +179,99 @@
   ],
   "solis": [
     {
-      "title": "The Clinic Trust Dilemma",
+      "title": "A first consultation · Sample appointment note",
       "paragraphs": [
-        "Medical aesthetics websites frequently suffer from two extremes: either appearing overly surgical and sterile, or looking like a generic salon with exaggerated before-and-after photo filters. For discerning private patients, clarity of protocol and clinician expertise are paramount.",
-        "How can a skin clinic communicate rigorous clinical methodology while maintaining an inviting, warm lifestyle aesthetic?"
+        "Reason for visit: discuss the concern selected in the treatment directory. Before the appointment, the visitor can write down when it started, what they have tried and what they want to ask.",
+        "Question for the consultation: what options are appropriate and what follow-up would each involve? The chosen treatment gives the conversation a starting point. Suitability is a decision for the clinician and patient together."
       ]
     },
     {
-      "title": "Why It Looks This Way",
+      "title": "Beginning with a concern",
       "paragraphs": [
-        "We paired warm cream canvases (#faf7f5), soft rose terracotta accents (#c2847a), and refined serif typography."
+        "Medical, cosmetic and laser categories narrow the treatment list. Duration and illustrative price help visitors understand the appointment they are exploring."
+      ]
+    },
+    {
+      "title": "Bringing the choice into consultation",
+      "paragraphs": [
+        "Opening a consultation from a treatment carries that selection into the form. The visitor can review it or select another concern before sending the simulated request."
       ]
     }
   ],
   "aurelius-capital": [
     {
-      "title": "The Challenge: Moving Past Stodgy Wall Street Clichés",
+      "title": "Making the assumptions visible",
       "paragraphs": [
-        "Most boutique wealth management websites fall into two extremes: outdated 2005 corporate templates with stock photos of skylines and handshakes, or overly playful crypto startups with neon gradients that undermine institutional trust.",
-        "The Objective: Engineer a modern, restrained visual and technical language that signals algorithmic precision, fiduciary security, and institutional quiet luxury to high-net-worth investors."
+        "Capital, holding period and risk mandate sit beside the illustrative projection. Moving one control at a time shows which input changed the estimate."
       ]
     },
     {
-      "title": "Structuring Frictionless Capital Allocation",
+      "title": "Designing for scrutiny",
       "paragraphs": [
-        "We mapped a 4-tier conversion architecture: establishing mathematical track record above the fold, providing an interactive risk-adjusted return modeler in the middle, and offering direct confidential LP intake at the base."
-      ]
-    },
-    {
-      "title": "Monochromatic Depth & Serif Authority",
-      "paragraphs": [
-        "We paired high-contrast typography (Instrument Serif paired with geometric DM Sans) against obsidian slate and warm ivory backgrounds, creating a tactile editorial feeling inspired by classic financial broadsheets and high-end horology.",
-        "Deliberate contrast ratio of 12.8:1, far exceeding accessibility thresholds.",
-        "Combines historical institutional authority with algorithmic data precision."
-      ]
-    },
-    {
-      "title": "Static Generation & Canvas Simulation",
-      "paragraphs": [
-        "The platform was built on Next.js App Router with React Server Components to ensure instant page delivery. The yield calculator runs locally via client-side canvas rendering, ensuring instant 60fps responsiveness without server roundtrips.",
-        "Environment: Production deployment · Tool: Lighthouse · Profile: Mobile · Runs: 3 (Median) · Tested: August 2026"
+        "A restrained palette gives the numbers more emphasis than the surrounding navigation. The projection is a demonstration of the interface and does not represent investment performance."
       ]
     }
   ],
   "rove": [
     {
-      "title": "The E-Commerce Speed & Abandonment Barrier",
+      "title": "Choosing a technical garment",
       "paragraphs": [
-        "Standard Shopify templates slow down significantly when packed with review widgets, currency switchers, and intrusive popups. For high-AOV performance apparel, every 100ms of latency directly decreases cart conversion rates.",
-        "How can a direct-to-consumer apparel brand deliver an immersive editorial showcase while maintaining sub-second cart additions and zero checkout friction?"
+        "The product listing puts construction details, price and available sizing beside the selection. The bag preserves the item and size so a shopper can check the variant before confirming."
       ]
     },
     {
-      "title": "Why It Looks This Way",
+      "title": "Closing the shopping loop",
       "paragraphs": [
-        "We selected an ultra-dark obsidian palette (#09090b), high-legibility monospace identifiers, and razor-sharp white buttons."
+        "Quantity changes update the subtotal. The demo checkout returns an itemized confirmation and clears the bag once the order is recorded for the current session."
       ]
     }
   ],
   "harrington": [
     {
-      "title": "The Trap of Decorative Novelty",
+      "title": "Illustrative board brief · Cash headroom",
       "paragraphs": [
-        "Many digital agencies default to the same formula: dark mode, heavy 3D canvases, neon glows, and aggressive scroll animations. When applied to enterprise consulting, restructuring, and board advisory, this aesthetic feels trivial and untrustworthy. Board directors want clarity, structured thinking, and seriousness.",
-        "How can a studio prove its design and engineering mastery without relying on animation, 3D, or visual spectacle?"
+        "Decision requested: authorize a weekly cash review before committing to an expansion. The board needs to know when supplier payments fall due and which customer receipts could slip.",
+        "First deliverable: a rolling cash forecast with a base case and a delayed-receipts case. The finance lead owns collection dates. At the next review the board compares the earliest cash shortfall in each case before setting a spending limit."
       ]
     },
     {
-      "title": "Why It Looks This Way",
+      "title": "Choosing an engagement",
       "paragraphs": [
-        "Harrington Advisory is built around a monochrome ivory canvas (#faf9f5), crisp ink black (#111111), and disciplined grid borders."
+        "Restructuring, due diligence, operating performance and board advisory call for different expertise. Each mandate identifies its lead and describes the work that team would undertake."
+      ]
+    },
+    {
+      "title": "A qualified introduction",
+      "paragraphs": [
+        "The inquiry carries the selected mandate into the briefing form. The visitor can check or change the engagement before submitting the demo."
       ]
     }
   ],
   "casa-aurea": [
     {
-      "title": "The Art of Slower Luxury",
+      "title": "Choosing between three stays",
       "paragraphs": [
-        "Unlike the cold architectural minimalism of Alpine retreats, a Mediterranean coastal resort must communicate tactile warmth, fragrant flora, and timeless leisure. At €1,350–€4,200/night, prospective guests need to feel the sanctuary's secluded ambiance before requesting reservations.",
-        "How can a digital presence make guests feel unhurried peace while maintaining clear reservation inquiry paths and villa comparison tools?"
+        "A cliffside villa, an olive estate and a larger coastal residence give a guest three distinct reasons to stay. Comparing the villa and the number of nights makes the estimated cost legible before an inquiry."
       ]
     },
     {
-      "title": "Why It Looks This Way",
+      "title": "Keeping the reservation in context",
       "paragraphs": [
-        "We developed a warm linen palette (#fbf8f2), earthy terracotta accents (#c86446), deep Aegean navy (#1e3a5f), and organic serif typography."
+        "The reservation opens with the villa already selected. The guest can review that choice in the desk before sending the simulated request."
       ]
     }
   ],
   "strata": [
     {
-      "title": "The Developer Trust Hurdle",
+      "title": "From example to architecture",
       "paragraphs": [
-        "Developer tools and AI infrastructure live or die by technical credibility. Modern software engineers dismiss vague marketing buzzwords; they demand clean copyable code, transparent architectural diagrams, and quantifiable performance models within the first 5 seconds of landing on a page."
+        "The quickstart gives a developer a copyable example before the deeper architecture and pricing sections. Switching languages keeps the task and its surrounding explanation in place."
       ]
     },
     {
-      "title": "Precision Cyberpunk & Monospace Grid",
+      "title": "Labelling simulated performance",
       "paragraphs": [
-        "We selected an obsidian canvas (#06080e) with phosphor cyan and electric indigo accents to communicate cutting-edge compute speeds without resorting to distracting glow artifacts.",
-        "Provides deep contrast for syntax highlighted code blocks.",
-        "Used for critical interactive actions, active states, and latency metrics."
-      ]
-    },
-    {
-      "title": "Sub-5ms UI Feedback & Client Simulation",
-      "paragraphs": [
-        "The platform features zero third-party layout shift or heavy tracking dependencies. Client state is managed with zero external state overhead, ensuring 60fps animations across mobile and desktop Safari.",
-        "Tab-switched syntax blocks with native clipboard integration and 1.5-second success micro-animations.",
-        "Interactive benchmark simulation measuring simulated p99 retrieval against legacy cloud baselines."
-      ]
-    },
-    {
-      "title": "Engineered Across Desktop, Tablet & Mobile",
-      "paragraphs": [
-        "Complex code blocks and dense pricing grids gracefully adapt to narrow viewports. Horizontal overflow containers with subtle indicator fades allow mobile developers to view full code snippets without layout breakage.",
-        "Environment: Production deployment · Tool: Lighthouse · Profile: Mobile · Runs: 3 (Median) · Tested: August 2026"
+        "The benchmark illustrates how a response comparison could be presented. Its figures are simulated. The pricing controls provide a separate, adjustable example of how query volume affects a comparison."
       ]
     }
   ]

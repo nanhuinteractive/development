@@ -8,7 +8,7 @@ import { ArrowLeft, ArrowRight, BookOpen, Briefcase, Building, CheckCircle2, Che
 export default function CalderRowePage() {
   // Consultation modal state
   const [isConsultOpen, setIsConsultOpen] = useState(false);
-  const [practiceField, setPracticeField] = useState("Corporate & Cross-Border M&A");
+  const [practiceField, setPracticeField] = useState("Cross-Border M&A & Private Equity");
   const [consultSubmitted, setConsultSubmitted] = useState(false);
 
   // Selected practice area state
@@ -205,6 +205,7 @@ export default function CalderRowePage() {
                   </div>
                   <h3 className="text-2xl font-serif font-bold text-[#0c1524]">{p.name}</h3>
                   <p className="text-sm text-[#524d45] font-serif leading-relaxed">{p.description}</p>
+                  <button type="button" className="underline underline-offset-4" onClick={() => {setPracticeField(p.name); setIsConsultOpen(true);}}>Discuss this practice</button>
                   <div className="pt-3 border-t border-[#e2ded6] space-y-1 text-xs font-serif text-[#7a746a]">
                     <span className="text-[10px] font-mono uppercase block text-[#0c1524]">REPRESENTATIVE MATTERS (ILLUSTRATIVE)</span>
                     {p.matters.map((m) => (
@@ -360,13 +361,8 @@ export default function CalderRowePage() {
                   <label className="text-[10px] font-mono text-[#7a746a] uppercase block">RELEVANT PRACTICE AREA</label>
                   <select
                     value={practiceField}
-                    onChange={(e) => setPracticeField(e.target.value)}
-                    className="w-full px-3.5 py-2.5 rounded-sm border border-[#d6cec0] bg-white text-[#0c1524] focus:outline-none"
-                  >
-                    <option>Corporate & Cross-Border M&A</option>
-                    <option>Financial Regulation & Compliance</option>
-                    <option>Complex Commercial Litigation</option>
-                    <option>Intellectual Property & Technology</option>
+                    aria-label="Relevant practice" onChange={e => setPracticeField(e.target.value)} className="w-full p-3 border rounded-sm">
+                    {practices.map(item => <option key={item.name}>{item.name}</option>)}
                   </select>
                 </div>
 

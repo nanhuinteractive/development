@@ -59,3 +59,10 @@
     display: none;
   }
 }
+
+.studio-handoff {padding-block:2rem 4rem}
+.worksheet-result {padding:1.5rem;border:1px solid currentColor;margin-bottom:2rem}
+.worksheet-result p {line-height:1.65;overflow-wrap:anywhere}
+.studio-handoff>div{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-block:1rem}
+.worksheet-comparison{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1rem}
+.worksheet-result p{white-space:pre-line}.studio-handoff .text-action{padding:.6rem;cursor:pointer}

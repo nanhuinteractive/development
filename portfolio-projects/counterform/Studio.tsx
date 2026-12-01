@@ -80,6 +80,7 @@ export default function Studio() {
           >
             {"Room to breathe."}
           </div>
+        <div className="specimen-applications"><figure><figcaption>Opening spread</figcaption><strong id="spread-sample">Room to breathe.</strong><hr/><p>Set the opening line against the measure of the page.</p></figure><figure><figcaption>Station sign · distance study</figcaption><strong id="sign-sample">Room to breathe.</strong></figure></div>
         </section>
         <section
           className="ed-story"

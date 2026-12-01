@@ -18,6 +18,7 @@ export default function Forme45Page() {
   const [quizResult, setQuizResult] = useState<string | null>(null);
 
   // Digital pass state
+  const [bookedClass, setBookedClass] = useState("");
   const [showWalletPass, setShowWalletPass] = useState(false);
 
   const classes = [
@@ -271,7 +272,7 @@ export default function Forme45Page() {
                         {c.spots} {c.spots === 1 ? "Spot" : "Spots"} Open
                       </span>
                       <button
-                        onClick={() => alert(`Demo Booking Confirmed for ${c.name} at ${c.time}!`)}
+                        onClick={() => { setBookedClass(c.name + " · " + c.time + " · " + selectedLocation); setShowWalletPass(true); }}
                         className="px-5 py-2 rounded-full bg-[#1d1e1c] text-white text-xs font-serif hover:bg-[#383a36] transition-all"
                       >
                         Reserve Spot
@@ -502,7 +503,7 @@ export default function Forme45Page() {
               </div>
               <div>
                 <span className="text-white/60 block">NEXT BOOKING</span>
-                <strong className="text-white text-xs">Tomorrow 07:15</strong>
+                <strong className="text-white text-xs">{bookedClass || "No upcoming class"}</strong>
               </div>
             </div>
 

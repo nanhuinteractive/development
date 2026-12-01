@@ -35,7 +35,7 @@ export const projects: Project[] = catalog.map((project) => ({
     ...pg,
     actions: pg.actions?.map((a) => ({
       ...a,
-      href: "/portfolio" + a.href,
+      href: a.href.startsWith("/") ? "/portfolio" + a.href : a.href,
     })),
   })),
   footGroups: project.footGroups.map((g) => ({

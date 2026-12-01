@@ -168,6 +168,14 @@ export function mount({ document, onLeave }) {
     btn.addEventListener("click", () => select(i));
     tracks.append(btn);
   });
+  const requested = new URLSearchParams(location.search).get("release");
+  const index = releases.findIndex(release => release.name.toLowerCase().replaceAll(" ", "-") === requested);
+  if (index >= 0) {
+    cover.dataset.id = index;
+    document.querySelector(".sleeve-title").textContent = releases[index].name;
+    document.querySelector("#artartist").textContent = releases[index].artist;
+    document.querySelector("#catalog").textContent = "SB–00" + (index + 1);
+  }
   renderButtons();
   onLeave(() => {
     stop();

@@ -124,6 +124,12 @@ export function mount({ document, onLeave }) {
       '"></canvas><div class="key"><small>Start · 0 km</small><small>Finish · ' +
       t[2] +
       " km</small></div>";
+    const save = document.createElement("button");
+    save.type = "button";
+    save.dataset.compareRoute = "";
+    save.textContent = "Keep this route for comparison";
+    save.onclick = () => detail.close();
+    document.querySelector("#notes").append(save);
     detail.showModal();
     const c = document.querySelector("#profile"),
       ctx = c.getContext("2d");

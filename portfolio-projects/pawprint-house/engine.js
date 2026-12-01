@@ -83,25 +83,25 @@ export function mount({ document }) {
   } catch {}
   const saved = new Set(initial);
   function art(p) {
-    return (
-      '<div class="art" aria-hidden="true" style="--bg:' +
-      p[9] +
-      ";--fur:" +
-      p[7] +
-      ";--muzzle:" +
-      p[8] +
-      '"><span class="face ' +
-      p[1].toLowerCase() +
-      '"><i class="ear"></i><i class="ear r"></i><i class="skull"><i class="stripe"></i><i class="eye"></i><i class="eye r"></i><i class="snout"></i><i class="nose"></i></i></span></div>'
-    );
+    return '<img class="resident-photo" alt="' + p[4] + '" src="/work/pawprint-house/' + p[0].toLowerCase() + '.webp">';
   }
 
+  function visitPortrait() {
+    const name = $("pet").value;
+    const photo = $("visit-portrait");
+    photo.hidden = !name;
+    if (name) {
+      photo.src = "/work/pawprint-house/" + name.toLowerCase() + ".webp";
+      photo.alt = name + " · first visit";
+    } else photo.removeAttribute("src");
+  }
   function sync() {
     const old = $("pet").value;
     $("pet").replaceChildren();
     for (const name of saved) $("pet").add(new Option(name, name));
     if (!saved.size) $("pet").add(new Option("Shortlist a resident first", ""));
     if (saved.has(old)) $("pet").value = old;
+    visitPortrait();
     $("pet").disabled = $("plan").disabled = !saved.size;
     $("saved").textContent = saved.size
       ? "Your shortlist · " + [...saved].join(", ")
@@ -169,6 +169,7 @@ export function mount({ document }) {
     render();
   };
   $("pet").onchange = $("slot").onchange = () => {
+    visitPortrait();
     $("confirmation").textContent = "";
   };
   $("plan").onclick = () => {

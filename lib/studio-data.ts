@@ -7,7 +7,7 @@ export type Project = { slug: string; name: string; category: string; descriptio
 export const projects: Project[] = [
   { slug: "maison-verre", name: "Maison Verre", category: "Hospitality", description: "An atmospheric digital retreat for a boutique hospitality concept.", visual: "architecture" },
   { slug: "strata", name: "Strata Engine", category: "Technology", description: "Making complex developer infrastructure feel remarkably intuitive.", visual: "terminal" },
-  { slug: "fit60", name: "Fit60", category: "Digital products", description: "A native training companion, designed to keep progress personal.", visual: "fitness", label: "Studio product", demo: "/apps-site/app/fit60" },
+  { slug: "fit60", name: "Fit60", category: "Digital products", description: "A native training companion, designed to keep progress personal.", visual: "fitness", label: "Studio product", demo: "https://apps.nanhuinteractive.dev/fit60" },
   { slug: "rove", name: "RØVE", category: "Commerce", description: "An editorial shopping experience for technical performance apparel.", visual: "commerce" },
   { slug: "meridian", name: "Meridian Health", category: "Healthcare", description: "A reassuring, considered approach to private healthcare discovery.", visual: "clinic" },
   { slug: "aurelius-capital", name: "Aurelius Capital", category: "Professional services", description: "Quiet confidence and clarity for a wealth management concept.", visual: "editorial", demo: "/concepts/aurelius" },

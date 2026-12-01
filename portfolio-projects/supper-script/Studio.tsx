@@ -80,7 +80,7 @@ export default function Studio() {
           <div className="planner">
             <div>
               <h3>{"This week"}</h3>
-              <div id="week"></div>
+              <button id="pair-meals" type="button">Plan two tomato suppers</button><p id="pair-note" role="status"></p><div id="week"></div>
             </div>
             <div className="shopping">
               <h3>{"Shopping list"}</h3>

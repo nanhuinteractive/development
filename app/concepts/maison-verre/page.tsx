@@ -128,7 +128,7 @@ export default function MaisonVerrePage() {
 
       <main>
         {/* Hero Section */}
-        <section className="n-hospitality-hero pt-28 pb-24 px-6 md:px-12 text-center relative overflow-hidden">
+        <section className="n-hospitality-hero property-maison-verre pt-28 pb-24 px-6 md:px-12 text-center relative overflow-hidden">
           <div className="max-w-4xl mx-auto space-y-6">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-mono tracking-widest uppercase border opacity-75">
               <Compass className="w-3.5 h-3.5" />
@@ -236,25 +236,7 @@ export default function MaisonVerrePage() {
                 </div>
               </div>
 
-              {/* Architectural Preview Frame */}
-              <div className={`lg:col-span-6 aspect-[4/3] rounded-2xl border p-8 flex flex-col justify-between relative overflow-hidden ${
-                timeOfDay === "twilight" ? "bg-gradient-to-br from-[#242938] to-[#12151e] border-white/10 text-white" : "bg-gradient-to-br from-[#eae4d5] to-[#f4f0e8] border-[#1c1d21]/10 text-[#1c1d21]"
-              }`}>
-                <div className="flex justify-between text-xs font-mono opacity-60">
-                  <span>CANVAS PREVIEW</span>
-                  <span>ELEVATION: 2,200M</span>
-                </div>
-                <div className="text-center space-y-2">
-                  <div className="w-16 h-16 rounded-full border border-current/20 mx-auto flex items-center justify-center font-serif text-2xl">
-                    MV
-                  </div>
-                  <span className="font-serif italic text-lg block">{currentSuite.name}</span>
-                  <span className="text-[10px] font-mono tracking-widest uppercase opacity-60 block">Private Panoramic Perspective</span>
-                </div>
-                <div className="text-right text-[10px] font-mono opacity-60">
-                  Alpine Orientation · 46.0207° N, 7.7491° E
-                </div>
-              </div>
+              <figure className="suite-view"><img src="/work/maison-verre/alpine.webp" width="512" height="340" alt="Glass pavilion overlooking an Alpine valley"/><figcaption>{currentSuite.name} · {currentSuite.sqm} · {currentSuite.view}</figcaption></figure>
             </div>
           </div>
         </section>

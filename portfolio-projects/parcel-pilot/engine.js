@@ -116,6 +116,7 @@ export function mount({ document, onLeave }) {
         .join("") ||
       "<p>No matching shipments. Clear the search or select another status.</p>";
     const r = visible.find((a) => a.id === selected);
+    network(r);
     if (!r) {
       $("manifest").innerHTML =
         "<h3>Tracking history</h3><p>Select a matching shipment to view its movement log.</p>";
@@ -148,7 +149,7 @@ export function mount({ document, onLeave }) {
             "</span></li>",
         )
         .join("") +
-      "</ol>";
+      "</ol>" + (r.id === "PP-10478" ? "<p><strong>Depot delay</strong> · A missed connection at Brussels requires a new outbound scan before the delivery estimate can be confirmed.</p>" : "");
   }
   function formData() {
     return {
@@ -252,7 +253,7 @@ export function mount({ document, onLeave }) {
   $("status").onchange = $("query").oninput = board;
   $("form").oninput = quote;
   $("form").onsubmit = create;
-  function network() {
+  function network(record) {
     const ctx = $("network").getContext("2d");
     if (!ctx) return;
     const cities = [
@@ -303,6 +304,14 @@ export function mount({ document, onLeave }) {
       ctx.stroke();
     });
     ctx.setLineDash([]);
+    if (record) {
+      const [start, end] = [cities[record.o], cities[record.d]];
+      ctx.setLineDash([]);
+      ctx.lineWidth = 6;
+      ctx.strokeStyle = "#ffb65e";
+      ctx.beginPath(); ctx.moveTo(...start); ctx.lineTo(...end); ctx.stroke();
+      $("network").setAttribute("aria-label", record.id + " from " + depots[record.o] + " to " + depots[record.d]);
+    }
     cities.forEach(([x, y], i) => {
       ctx.fillStyle = "#233d39";
       ctx.strokeStyle = "#d9fa64";
@@ -368,5 +377,4 @@ export function mount({ document, onLeave }) {
   }
   board();
   quote();
-  network();
 }

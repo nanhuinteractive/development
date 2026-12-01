@@ -1,3 +1,5 @@
+import { portfolioStudies } from "@/lib/portfolio-studies";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { findProject, projectPath } from "@/lib/catalog";
@@ -5,6 +7,7 @@ import { editions } from "@/content/editions";
 import { studios } from "@/content/studio-components";
 import { StudioExperience } from "@/studios/StudioExperience";
 import { Photo } from "@/components/Photo";
+import { MaterialStudy } from "@/components/MaterialStudy";
 import { Notebook } from "@/components/Notebook";
 
 type Route = { project: string; section: string };
@@ -46,6 +49,7 @@ export default async function Page({ params }: { params: Promise<Route> }) {
       <main id="main-content" className="experience-page">
         <StudioExperience
           slug={project}
+          worksheet={p.worksheet.label}
           guides={p.guides}
           names={p.namedGuides}
         >
@@ -56,6 +60,7 @@ export default async function Page({ params }: { params: Promise<Route> }) {
   }
 
   const notebook = section === "fieldbook";
+  const study = portfolioStudies[project]?.[p.pages.filter(item => item.title).findIndex(item => item.slug === section)];
   const Article = notebook
     ? null
     : (await editions[project + "/" + section]()).default;
@@ -87,10 +92,11 @@ export default async function Page({ params }: { params: Promise<Route> }) {
           </div>
           {!notebook && (
             <figure className="edition-photo">
-              <Photo {...(page.photo || p.photo)} preload />
+              <Image src={`/work/${project}/${section}.webp`} width={1152} height={787} alt={study?.[0] || p.tool} preload sizes="(max-width: 700px) 92vw, 46vw" />
               <figcaption>
-                {p.name} · {page.label}
+                {study?.[1]}
               </figcaption>
+              {study && <Link className="text-action" href={projectPath(project,"experience") + study[2]}>Open {study[0].toLowerCase()}</Link>}
             </figure>
           )}
         </header>
@@ -121,7 +127,7 @@ export default async function Page({ params }: { params: Promise<Route> }) {
             </aside>
           </section>
         ) : (
-          <div className="article-body">{Article && <Article />}</div>
+          <div className="article-body"><MaterialStudy project={project} section={section}/>{Article && <Article />}</div>
         )}
         <nav className="next-reading" aria-label="Continue exploring">
           <Link href={p.toolPath}>

@@ -1,5 +1,6 @@
 import "./home.css";
 import type { CSSProperties } from "react";
+import Image from "next/image";
 import { ContentLink } from "@/components/ContentLink";
 import { ExampleTabs } from "@/components/ExampleTabs";
 
@@ -22,7 +23,7 @@ export default function HomeChapters() {
         <div className="home-cards">
           <article className="home-unit">
             <small>{"Dog · 4 years · Balanced"}</small>
-            <h3>{"Maple"}</h3>
+            <Image className="resident-photo" src="/work/pawprint-house/maple.webp" width={512} height={340} alt="Maple"/><h3>{"Maple"}</h3>
             <p>
               {
                 "Maple carries a rope from room to room and welcomes familiar people with a slow, full-body wag. Her day starts with a steady walk and winds down with a predictable evening."
@@ -37,7 +38,7 @@ export default function HomeChapters() {
           </article>
           <article className="home-unit">
             <small>{"Cat · 6 years · Quiet"}</small>
-            <h3>{"Fig"}</h3>
+            <Image className="resident-photo" src="/work/pawprint-house/fig.webp" width={512} height={340} alt="Fig"/><h3>{"Fig"}</h3>
             <p>
               {
                 "A smoke-grey window watcher, Fig will settle beside an open book once the room is still. A sheltered nook leaves him free to decide when to join the company."
@@ -52,7 +53,7 @@ export default function HomeChapters() {
           </article>
           <article className="home-unit">
             <small>{"Dog · 2 years · Active"}</small>
-            <h3>{"Pip"}</h3>
+            <Image className="resident-photo" src="/work/pawprint-house/pip.webp" width={512} height={340} alt="Pip"/><h3>{"Pip"}</h3>
             <p>
               {
                 "A tennis ball is a treasure worth showing you. Pip enjoys short playful sessions and sniffing games, followed by time for the busy day to settle."

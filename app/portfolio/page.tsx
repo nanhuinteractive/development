@@ -1,3 +1,4 @@
+import { LeadWork } from "@/components/studio/LeadWork";
 import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
 import { WorkGrid } from "@/components/agency/WorkGrid";
@@ -19,11 +20,12 @@ export default function Directory() {
           <div className={styles.bound}>
             <p className={styles.kicker}>NANHU INTERACTIVE · THE STUDIO PORTFOLIO</p>
             <h1>
-              Twenty distinct <em>possibilities.</em>
+              What should your website <em>help someone do?</em>
             </h1>
             <p className={styles.lead}>
-              Explore twenty independently branded web applications. Each includes an interactive design studio, deep strategic briefs, custom photography, and working client features.
+              Explore three studio selections, then browse twenty interactive portfolio projects.
             </p>
+            <LeadWork />
           </div>
         </header>
         <WorkGrid cards={cards} directory />
