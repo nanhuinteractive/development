@@ -46,4 +46,5 @@ export const faqs = [
   ["Will I own the website and source code?", "Yes. Your project includes source code and a documented handover after the agreed payments are complete. You can continue with the studio or take the project to another developer."],
   ["Can you redesign my existing website?", "Absolutely. We can review your current site, identify what should stay, and redesign the experience around your goals. Share the current URL in your project inquiry."],
   ["What happens after launch?", "Every package includes 30 days of post-launch support. Ongoing maintenance is available separately, with care plans starting at $149 per month."],
+  ["How are invoices issued and paid?", "After you approve the written scope and quote, we email a private invoice in USD, GBP, or EUR with payment instructions and your invoice reference. Milestone terms and due dates follow your signed scope and invoice."],
 ];

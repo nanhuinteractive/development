@@ -32,3 +32,31 @@ html{scroll-padding-top:100px}body{background:var(--n-paper);color:var(--n-ink);
 @media(max-width:800px){.n-apps-theme .sticky.top-16{top:76px}.portal-root .workspace{padding:20px}.n-demo-page h1{font-size:clamp(2.8rem,9vw,4rem)}.n-demo-page .n-hospitality-hero{min-height:520px}.n-demo-page main>section:first-child{padding-top:70px;padding-bottom:60px}}
 
 .n-project-focus { margin-bottom: 1.25rem; }
+
+/* Payments & Invoicing page */
+.n-page-hero-lead { max-width: 590px; margin: 30px 0 0 auto; }
+.n-page-hero-lead p { font-size: 17px; }
+.n-page-hero-lead .n-actions { margin-top: 26px; }
+.n-payment-steps { list-style: none; padding: 0; margin: 0; }
+.n-payment-steps li { border-top: 1px solid var(--n-line); padding-top: 23px; }
+.n-payment-notice { margin-top: 48px; padding: 28px 32px; background: #edf0e8; border: 1px solid var(--n-line); border-radius: 5px; display: grid; grid-template-columns: 200px 1fr; gap: 16px 32px; align-items: start; }
+.n-payment-notice .n-eyebrow { color: #3e4d2d; padding-top: 3px; }
+.n-payment-notice p { font-size: 15px; color: var(--n-ink); }
+.n-currency-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.n-currency-card { background: var(--n-paper); border: 1px solid var(--n-line); border-radius: 5px; padding: 32px; display: flex; flex-direction: column; gap: 18px; }
+.n-currency-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--n-line); padding-bottom: 16px; }
+.n-currency-code { font-family: var(--font-dm-sans), sans-serif; font-size: 40px; font-weight: 500; letter-spacing: -.05em; line-height: 1; color: var(--n-ink); }
+.n-currency-card p { font-size: 15px; }
+.n-faq-links { display: flex; flex-wrap: wrap; gap: 16px 28px; margin-top: 28px; }
+.n-faq-links .n-text-link { margin-top: 0; }
+
+@media (max-width: 800px) {
+  .n-payment-notice { grid-template-columns: 1fr; padding: 24px; }
+  .n-currency-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) {
+  .n-page-hero-lead { margin: 24px 0 0 0; }
+  .n-page-hero-lead p { font-size: 15px; }
+  .n-payment-steps { grid-template-columns: 1fr; gap: 28px; }
+  .n-currency-card { padding: 24px; }
+}

@@ -29,6 +29,7 @@ export default function Footer() {
           <Link href="/contact">Start a project</Link>
           <Link href="/services#project-types">Project types</Link>
           <Link href="/process">Our process</Link>
+          <Link href="/payments">Payments &amp; Invoicing</Link>
           <Link href="/guarantee">Our commitments</Link>
           <Link href="/standards">Build standards</Link>
         </div>
