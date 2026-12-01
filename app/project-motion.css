@@ -1,0 +1,54 @@
+/* The entry gesture follows the material or task in each project. */
+[data-project="northstar"], [data-project="strata"], [data-project="counterform"] {
+  --study-entry: study-trace;
+}
+[data-project="veyra"], [data-project="room-to-room"], [data-project="small-plot"] {
+  --study-entry: study-plan;
+}
+[data-project="press-proof"], [data-project="kiln-club"] {
+  --study-entry: study-imprint;
+}
+[data-project="harrington"], [data-project="calder-rowe"], [data-project="paper-moon"], [data-project="lexicon-lab"] {
+  --study-entry: study-leaf;
+}
+[data-project="apex"], [data-project="forme45"], [data-project="relay-cycle"], [data-project="fit60"] {
+  --study-entry: study-lift;
+}
+[data-project="northline"], [data-project="parcel-pilot"], [data-project="relayops"], [data-project="ridgeline"] {
+  --study-entry: study-route;
+}
+[data-project="aurelius-capital"], [data-project="warp-weft"], [data-project="rove"] {
+  --study-entry: study-unfold;
+}
+[data-project="side-b"], [data-project="pocket-orbit"] {
+  --study-entry: study-turn;
+}
+[data-project="velvet-seat"], [data-project="night-frame"] {
+  --study-entry: study-curtain;
+}
+[data-project="lumen-form"], [data-project="light-table"], [data-project="maison-verre"], [data-project="solis"] {
+  --study-entry: study-light;
+}
+[data-project="casa-aurea"], [data-project="supper-script"], [data-project="pawprint-house"], [data-project="daybreak-roasters"], [data-project="meridian"] {
+  --study-entry: study-focus;
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  .n-case-hero[data-project] .n-case-preview,
+  html[data-motion="full"] .project-site :is(.hero-photo img, .edition-photo img, .notebook-mast h1, .experience-page h1, .worksheet-result) {
+    animation: var(--study-entry) 620ms cubic-bezier(.22,1,.36,1) backwards;
+  }
+  [data-project="northstar"] .case-sequence figure:nth-child(2) { transition-delay: 70ms; }
+  [data-project="northstar"] .case-sequence figure:nth-child(3) { transition-delay: 140ms; }
+}
+@keyframes study-trace { from { clip-path: inset(0 18% 0 0); opacity: .76; } to { clip-path: inset(0); opacity: 1; } }
+@keyframes study-plan { from { clip-path: inset(7% 7% 0 0); translate: 0 5px; } to { clip-path: inset(0); translate: 0; } }
+@keyframes study-imprint { from { scale: 1.012; opacity: .62; } to { scale: 1; opacity: 1; } }
+@keyframes study-leaf { from { rotate: -.4deg; translate: 0 7px; opacity: .76; } to { rotate: 0deg; translate: 0; opacity: 1; } }
+@keyframes study-lift { from { translate: 0 14px; opacity: .76; } to { translate: 0; opacity: 1; } }
+@keyframes study-route { from { translate: -9px 3px; opacity: .74; } to { translate: 0; opacity: 1; } }
+@keyframes study-unfold { from { clip-path: inset(0 0 10% 0); opacity: .75; } to { clip-path: inset(0); opacity: 1; } }
+@keyframes study-turn { from { rotate: -.65deg; scale: .987; opacity: .8; } to { rotate: 0deg; scale: 1; opacity: 1; } }
+@keyframes study-curtain { from { clip-path: inset(0 8%); } to { clip-path: inset(0); } }
+@keyframes study-light { from { filter: brightness(.84); opacity: .85; } to { filter: brightness(1); opacity: 1; } }
+@keyframes study-focus { from { scale: .99; opacity: .68; } to { scale: 1; opacity: 1; } }

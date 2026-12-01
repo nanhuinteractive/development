@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Manrope, Inter, JetBrains_Mono, DM_Sans, Instrument_Serif } from "next/font/google";
 import "./globals.css";
 import "./studio.css";
+import "./project-motion.css";
 import { PHProvider, PostHogPageview } from "./providers";
 import { agency } from "@/lib/agency";
 

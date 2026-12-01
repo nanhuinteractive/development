@@ -19,7 +19,7 @@ export default function CaseStudy({ slug }: { slug: string }) {
   const sections = (content as Record<string, { title: string; paragraphs: string[] }[]>)[slug] || [];
 
   return <PageShell>
-    <section className="n-case-hero n-wrap">
+    <section className="n-case-hero n-wrap" data-project={slug}>
       <Link href="/case-studies" className="n-text-link">All selected work</Link>
       <span className="n-eyebrow">{project.category.toUpperCase()} · {project.label?.toUpperCase() || "SELF-INITIATED CONCEPT"}</span>
       <h1>{project.name}</h1>
@@ -32,13 +32,13 @@ export default function CaseStudy({ slug }: { slug: string }) {
       </div>
       {!project.label && <p className="n-case-note">An original studio concept for a fictional business.</p>}
     </section>
-    <div className="n-wrap">
+    <div className="n-wrap" data-project={slug}>
       <section className="case-walk">
         <div><span className="n-eyebrow">INSIDE THE PRODUCT</span><h2>{story.question}</h2>
           <p>{story.rationale}</p>
           <Link className="n-text-link" href={flow ? demo + "#" + flow[2] : demo}>{flow ? "Try this workflow" : "Explore the Fit60 product"}</Link>
         </div>
-        <figure className="case-device-study">
+        <figure className="case-device-study" data-reveal>
           <Image src={`/work/${slug}/workflow.webp`} width={1152} height={787} sizes="(max-width:750px) 94vw, 50vw" alt={flow?.[0] || "Fit60 training split, session and progress screens"}/>
           {flow && <Image className="case-phone" src={`/work/${slug}/mobile.webp`} width={414} height={800} sizes="(max-width:750px) 26vw, 15vw" alt={project.name + " workflow on a phone"} />}
         </figure>
@@ -47,7 +47,7 @@ export default function CaseStudy({ slug }: { slug: string }) {
         ["alert","Choose the AWS alert","The queue keeps its severity and cloud provider in view."],
         ["path","Trace the exposure","The service account, admin role and bucket explain the reach of the alert."],
         ["containment","Review the outcome","The playbook revokes the simulated session and isolates workload egress."]
-      ].map(([file,title,detail]) => <figure key={file}><Image src={`/work/northstar/${file}.webp`} width={600} height={390} sizes="(max-width:700px) 92vw, 30vw" alt={title}/><figcaption><strong>{title}</strong><p>{detail}</p></figcaption></figure>)}</div></section>}
+      ].map(([file,title,detail]) => <figure key={file} data-reveal><Image src={`/work/northstar/${file}.webp`} width={600} height={390} sizes="(max-width:700px) 92vw, 30vw" alt={title}/><figcaption><strong>{title}</strong><p>{detail}</p></figcaption></figure>)}</div></section>}
       {sections.map(section => <section key={section.title} className="n-case-content" data-reveal>
         <h2>{section.title.replace(/^\d+\.\s*/, "")}</h2><div>{section.paragraphs.map(p => <p key={p} style={{marginBottom:20}}>{p}</p>)}</div>
       </section>)}
