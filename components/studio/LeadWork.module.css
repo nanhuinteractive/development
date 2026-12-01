@@ -5,3 +5,13 @@
 .selection p { font-size: 1rem; line-height: 1.5; max-width: 36ch; }
 .selection a:hover h2, .selection a:focus-visible h2 { text-decoration: underline; text-underline-offset: .15em; }
 @media (max-width:700px) { .selection { grid-template-columns: 1fr; gap: 2rem; } }
+.frame { display: block; overflow: hidden; border-radius: 4px; }
+.frame img { display: block; }
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .selection a[data-reveal] img { transition: transform 650ms cubic-bezier(.22,1,.36,1); }
+  .selection a[data-reveal]:is(:hover,:focus-visible) img { transform: scale(1.035); }
+}
+@media (prefers-reduced-motion: no-preference) and (min-width:701px) {
+  .selection a[data-reveal]:nth-child(2) { transition-delay: 65ms; }
+  .selection a[data-reveal]:nth-child(3) { transition-delay: 130ms; }
+}
