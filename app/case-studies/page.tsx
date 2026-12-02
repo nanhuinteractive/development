@@ -20,6 +20,11 @@ export default function WorkPage() {
         description="A collection of original concepts and products exploring what thoughtful design and careful engineering can make possible."
       />
       <div className="n-wrap"><LeadWork /></div>
+      <section className="n-wrap proposal-paths"><h2>Explore work for your business</h2><div>{[
+        ["Software teams", "Investigate a cloud alert", "/concepts/northstar#dashboard", "Model an operations workflow", "/concepts/relayops#workflows"],
+        ["Property and hospitality", "Compare residences", "/concepts/veyra#residences", "Estimate a suite stay", "/concepts/maison-verre#sanctuaries"],
+        ["Specialist commerce", "Price a print run", "/portfolio/press-proof/experience?guide=0#workbench", "Compare shell fits", "/concepts/rove#fit-study"]
+      ].map(([name, first, firstUrl, second, secondUrl]) => <article key={name}><h3>{name}</h3><Link href={firstUrl}>{first}</Link><Link href={secondUrl}>{second}</Link></article>)}</div></section>
       <WorkDirectory />
       <div className="n-wrap" style={{paddingBottom:48}}><Link className="n-text-link" href="/portfolio">Explore all twenty interactive portfolio projects</Link></div>
       <ContactBlock />

@@ -106,6 +106,7 @@ export default function Studio() {
               data-motion-result=""
             ></p>
             <label className="screening-choice">The Glass Choir showing <select id="glass-showing" defaultValue="19:00"><option value="19:00">19:00 · Main screen</option><option value="17:45">17:45 · Second screen</option></select></label>
+            <a className="save" id="download-itinerary" hidden download="night-frame-itinerary.txt">Download screening itinerary</a>
             <div className="list" id="list"></div>
           </section>
           <aside

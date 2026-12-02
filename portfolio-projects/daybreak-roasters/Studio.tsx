@@ -29,6 +29,7 @@ export default function Studio() {
               </select>
             </label>
           </div>
+          <div className="heading"><label>How do you brew?<select id="brew-match"><option value="0">Filter · floral and bright</option><option value="2">French press · mellow and rounded</option><option value="3">Espresso · cocoa and citrus</option><option value="4">With milk · full-bodied</option></select></label><div><p id="match-note" aria-live="polite"></p><button type="button" id="add-match">Add recommended bag</button></div></div>
           <div className="catalog" id="catalog"></div>
           <p
             className="status"

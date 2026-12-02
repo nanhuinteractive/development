@@ -92,3 +92,8 @@ html{scroll-padding-top:100px}body{background:var(--n-paper);color:var(--n-ink);
   from { transform: rotate(-32deg) scale(.92); }
   to { transform: rotate(0) scale(1); }
 }
+
+.proposal-paths {padding-block:2rem}
+.proposal-paths>div {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:2rem;margin-top:1.5rem}
+.proposal-paths article {border-top:1px solid var(--n-line);padding-top:1rem}
+.proposal-paths a {display:block;width:fit-content;margin-top:.7rem;text-decoration:underline;text-underline-offset:4px}

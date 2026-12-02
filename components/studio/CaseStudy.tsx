@@ -1,3 +1,4 @@
+import { CaseSample } from "./CaseSample";
 import { projectRationale } from "@/lib/project-rationale";
 import Image from "next/image";
 import Link from "next/link";
@@ -48,9 +49,11 @@ export default function CaseStudy({ slug }: { slug: string }) {
         ["path","Trace the exposure","The service account, admin role and bucket explain the reach of the alert."],
         ["containment","Review the outcome","The playbook revokes the simulated session and isolates workload egress."]
       ].map(([file,title,detail]) => <figure key={file} data-reveal><Image src={`/work/northstar/${file}.webp`} width={600} height={390} sizes="(max-width:700px) 92vw, 30vw" alt={title}/><figcaption><strong>{title}</strong><p>{detail}</p></figcaption></figure>)}</div></section>}
+      <CaseSample slug={slug} />
       {sections.map(section => <section key={section.title} className="n-case-content" data-reveal>
         <h2>{section.title.replace(/^\d+\.\s*/, "")}</h2><div>{section.paragraphs.map(p => <p key={p} style={{marginBottom:20}}>{p}</p>)}</div>
       </section>)}
+      <Link className="n-text-link" href={"/contact?project="+slug+"&brief="+encodeURIComponent("A project like "+project.name)}>Discuss a similar project</Link>
       <section className="n-next-project"><div><span className="n-eyebrow">KEEP EXPLORING</span><h2>{next.name}</h2></div><Link href={`/case-studies/${next.slug}`} className="n-btn n-btn-outline">Next project</Link></section>
     </div><ContactBlock/>
   </PageShell>;

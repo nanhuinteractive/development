@@ -78,7 +78,7 @@ export default async function Page({ params }: Props) {
             </article>
           ))}
         </div>
-        <Link className="text-action" href="/contact">Discuss a similar project</Link>
+        <Link className="text-action" href={"/contact?project="+p.slug+"&brief="+encodeURIComponent("A project like "+p.name)}>Discuss a similar project</Link>
       </section>
     </main>
   );

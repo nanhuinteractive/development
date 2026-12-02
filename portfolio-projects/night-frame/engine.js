@@ -91,6 +91,13 @@ export function mount({ document }) {
     }).join(" / ");
     if (saved.has("glass") && saved.has("tollbooth") && showing.value === "17:45")
       schedule.textContent += " · These screenings overlap. Choose the 19:00 showing of The Glass Choir to keep both.";
+    const download = document.querySelector("#download-itinerary");
+    const conflict = saved.has("glass") && saved.has("tollbooth") && showing.value === "17:45";
+    download.hidden = !selected.length || conflict;
+    if (download.hidden) download.removeAttribute("href");
+    else download.href = "data:text/plain;charset=utf-8," + encodeURIComponent(
+      "Night Frame · My festival itinerary\n\n" + schedule.textContent.split(" / ").join("\n") + "\n\nPersonal shortlist · Admission requires a ticket."
+    );
     schedule.hidden = !selected.length;
     document.querySelector("#count").textContent = saved.size;
     const visible = films.filter(

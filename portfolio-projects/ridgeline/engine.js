@@ -105,6 +105,14 @@ export function mount({ document, onLeave }) {
     }
   }
   function openRoute(t) {
+    const landmarks = {
+      "Fern Hollow":["Alder Brook entrance","Meadow crossing"],
+      "Larch Pass":["Lower larch woods","Pass saddle"],
+      "Copper Edge":["Valley approach","First ridge rise"],
+      "Reedwater Bend":["Lakeside entrance","Birch woodland"],
+      "Sable Tor":["Old quarry","Stone outcrop"],
+      "High Fell Circuit":["Eastern fell gate","Sheltered saddle"]
+    };
     document.querySelector("#notes").innerHTML =
       '<h2 id="route-title">' +
       t[0] +
@@ -114,6 +122,8 @@ export function mount({ document, onLeave }) {
         ["Ascent", t[3] + " m / " + Math.round(t[3] * 3.28084) + " ft"],
         ["Difficulty", t[1]],
         ["Type", t[4]],
+        ["Illustrative trailhead", landmarks[t[0]][0]],
+        ["Route review point", landmarks[t[0]][1]],
       ]
         .map(([a, b]) => "<div><dt>" + a + "</dt><dd>" + b + "</dd></div>")
         .join("") +

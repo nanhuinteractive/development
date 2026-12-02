@@ -1,4 +1,5 @@
 "use client";
+import { fieldGuides } from "@/lib/project-samples";
 import { useEffect, useState } from "react";
 type Prompt = { name: string; hint: string };
 export function Notebook({
@@ -43,8 +44,11 @@ export function Notebook({
       setMessage("Draft available in this tab. Print a copy to keep it.");
     }
   }
+  const [guide, instruction] = fieldGuides[slug];
+  const documentText = [guide, instruction, previous && "Reference result\n" + previous, result, ...questions.map((q,i) => q.name + "\n" + (answers[i] || "Open"))].filter(Boolean).join("\n\n");
   return (
     <div className="notebook-form">
+      <section className="worksheet-guidance"><h2>{guide}</h2><p>{instruction}</p></section>
       {result && <div className="worksheet-comparison">
         {previous && previous !== result && <section className="worksheet-result"><h2>Reference result</h2><p>{previous}</p></section>}
         <section className="worksheet-result"><h2>Current result</h2><p>{result}</p></section>
@@ -67,6 +71,7 @@ export function Notebook({
         <button className="primary" onClick={() => window.print()}>
           Print worksheet
         </button>
+        <a className="text-action" download={slug + "-brief.txt"} href={"data:text/plain;charset=utf-8," + encodeURIComponent(documentText)}>Download editable brief</a>
         <span role="status">{message}</span>
       </div>
     </div>

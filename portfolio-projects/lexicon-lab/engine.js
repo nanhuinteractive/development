@@ -30,6 +30,7 @@ export function mount({ document }) {
           2,
           "Muchas gracias means “Thank you very much.”",
         ],
+        ["At a bookshop, ask the price of a notebook.", ["Hasta mañana.", "¿Cuánto cuesta?", "Muchas gracias."], 1, "The question you used at the café also works in a shop."],
       ],
     },
     {
@@ -70,6 +71,7 @@ export function mount({ document }) {
           2,
           "Merci beaucoup means “Thank you very much.”",
         ],
+        ["A museum guide hands back your bag. Thank them.", ["Merci beaucoup.", "Où est le quai trois ?", "Un aller simple."], 0, "Merci beaucoup works here just as it did at the station."],
       ],
     },
     {
@@ -105,6 +107,7 @@ export function mount({ document }) {
           2,
           "Arrivederci is a polite way to say goodbye.",
         ],
+        ["Leave a bakery after paying. Say goodbye.", ["Tre metri.", "Una pera.", "Arrivederci."], 2, "The farewell carries over from the market."],
       ],
     },
   ];
@@ -194,7 +197,7 @@ export function mount({ document }) {
       "You answered " + score + " of " + c.q.length + " correctly.";
     el("answers").replaceChildren();
     el("feedback").textContent =
-      "Say the three correct phrases aloud, then try the exchange again from memory.";
+      "Say the phrases aloud, then try the exchange again from memory.";
     el("next").hidden = true;
     el("repeat").hidden = false;
     el("repeat").focus();
@@ -222,10 +225,10 @@ export function mount({ document }) {
       el("feedback").textContent =
         (ok ? "Correct. " : "Correct answer: " + q[1][q[2]] + " ") + q[3];
       for (const b of el("answers").children) b.disabled = true;
-      el("next").textContent = step === 2 ? "Finish lesson" : "Next question";
+      el("next").textContent = step === courses[idx].q.length - 1 ? "Finish lesson" : "Next question";
     } else if (graded) {
       step++;
-      if (step === 3) completed();
+      if (step === courses[idx].q.length) completed();
       else {
         render();
         el("answers").firstElementChild.focus();

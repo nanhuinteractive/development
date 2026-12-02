@@ -199,6 +199,13 @@ export function mount({ document }) {
       beans[i][0] + " · " + counts[i] + " in your box.";
     render();
   }
+  function showMatch() {
+    const bean = beans[Number(by("brew-match").value)];
+    by("match-note").textContent = bean[0] + " · " + bean[4];
+  }
+  by("brew-match").onchange = showMatch;
+  by("add-match").onclick = () => change(Number(by("brew-match").value), 1);
+  showMatch();
   by("filter").onchange = shelf;
   by("catalog").onclick = (e) => {
     const b = e.target.closest("[data-add]");

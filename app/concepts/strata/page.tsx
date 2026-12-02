@@ -17,6 +17,8 @@ export default function StrataEnginePage() {
   // Pricing calculator state
   const [queries, setQueries] = useState(10); // in millions
 
+  const [jurisdiction, setJurisdiction] = useState("EU");
+  const [matches, setMatches] = useState<string[] | null>(null);
   const codeSnippets = {
     ts: `import { StrataClient } from "@strata-ai/sdk";
 
@@ -271,6 +273,15 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
               <pre className="p-6 md:p-8 text-xs md:text-sm font-mono overflow-x-auto text-[#cbd5e1] leading-relaxed">
                 <code>{codeSnippets[lang]}</code>
               </pre>
+              <form className="p-5 space-y-3" onSubmit={event => {
+                event.preventDefault();
+                const collection = [{id:"clause-104",region:"EU"},{id:"clause-207",region:"US"},{id:"clause-312",region:"EU"}];
+                setMatches(collection.filter(doc => doc.region === jurisdiction).slice(0,2).map(doc => doc.id));
+              }}>
+                <label className="block">Local collection sample · Jurisdiction <select className="bg-slate-900 p-2" value={jurisdiction} onChange={event => {setJurisdiction(event.target.value);setMatches(null);}}><option>EU</option><option>US</option></select></label>
+                <button className="border rounded px-3 py-2">Run sample query</button>
+                <p aria-live="polite">{matches && "Matching document IDs · " + matches.join(", ")}</p>
+              </form>
             </div>
           </div>
         </section>

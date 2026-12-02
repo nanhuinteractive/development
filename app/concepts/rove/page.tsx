@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import ConceptBanner from "@/components/concepts/ConceptBanner";
 import { ArrowLeft, ArrowRight, Check, CheckCircle2, ChevronRight, Eye, Filter, Heart, Minus, Plus, ShoppingBag, Sparkles, Star, Tag, X, Zap } from "lucide-react";
@@ -21,7 +22,7 @@ export default function RoveApparelPage() {
   ]);
 
   // Active product variant selection state
-  const [selectedSize, setSelectedSize] = useState("M");
+  const [sizes, setSizes] = useState<Record<string, string>>({});
   const [selectedColor, setSelectedColor] = useState("Obsidian Black");
   const [selectedCategory, setSelectedCategory] = useState("ALL");
 
@@ -71,6 +72,7 @@ export default function RoveApparelPage() {
   const cartSubtotal = cartItems.reduce((acc, item) => acc + item.price * item.qty, 0);
 
   const handleAddToCart = (product: typeof products[0]) => {
+    const selectedSize = sizes[product.id] || "M";
     setReceipt("");
     setCartItems((prev) => {
       const existing = prev.find((item) => item.id === product.id && item.size === selectedSize);
@@ -244,16 +246,20 @@ export default function RoveApparelPage() {
                       {p.specs}
                     </p>
 
-                    {/* Size Selector */}
+                    {p.id === "R-01" && <figure id="fit-study">
+                      <Image src="/work/rove/comparison.webp" width={1200} height={800} sizes="(max-width:750px) 90vw, 40vw" alt="Same model in the medium shell on the left and roomier large shell on the right" />
+                      <figcaption className="mt-2 text-sm text-zinc-300">Illustrated fit comparison · M sits close over a tee. L gives a midlayer more room through the shoulder and hem.</figcaption>
+                    </figure>}
                     <div className="space-y-1.5 pt-2 border-t border-white/10">
                       <span className="text-[10px] font-mono text-[#71717a] uppercase block font-bold">SELECT SIZE:</span>
                       <div className="flex gap-2 text-xs font-mono">
                         {(["S", "M", "L", "XL"] as const).map((sz) => (
                           <button
                             key={sz}
-                            onClick={() => setSelectedSize(sz)}
+                            aria-pressed={(sizes[p.id] || "M") === sz}
+                            onClick={() => setSizes(current => ({ ...current, [p.id]: sz }))}
                             className={`w-9 h-9 rounded-lg border flex items-center justify-center transition-all ${
-                              selectedSize === sz ? "bg-white text-black font-bold border-white" : "border-white/15 text-white"
+                              (sizes[p.id] || "M") === sz ? "bg-white text-black font-bold border-white" : "border-white/15 text-white"
                             }`}
                           >
                             {sz}

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { CSSProperties } from "react";
 import { Photo } from "@/components/Photo";
 import { ContentLink } from "@/components/ContentLink";
@@ -16,6 +17,7 @@ export default function Studio() {
         </section>
         <section className="classes" id="classes">
           <h2>{"At the workbench"}</h2>
+          <figure><Image src="/work/kiln-club/comparison.webp" width={1200} height={800} alt="A wheel-thrown bowl, hand-built coil vessel and glazed sample tile, from left to right" sizes="(max-width:700px) 94vw, 75vw" /><figcaption>Illustrative fired pieces · Wheel Basics, Pinch &amp; Coil, Glaze Lab</figcaption></figure>
           <div className="choices">
             <article>
               <h3>{"Wheel Basics"}</h3>
@@ -25,6 +27,7 @@ export default function Studio() {
                 }
               </p>
               <small>{"2 hours · €85 per seat"}</small>
+            <a href={"?class=wheel#book"}>See Wheel Basics sessions</a>
             </article>
             <article>
               <h3>{"Pinch & Coil"}</h3>
@@ -34,6 +37,7 @@ export default function Studio() {
                 }
               </p>
               <small>{"90 minutes · €65 per seat"}</small>
+            <a href={"?class=pinch#book"}>See Pinch &amp; Coil sessions</a>
             </article>
             <article>
               <h3>{"Glaze Lab"}</h3>
@@ -43,6 +47,7 @@ export default function Studio() {
                 }
               </p>
               <small>{"75 minutes · €50 per seat"}</small>
+            <a href={"?class=glaze#book"}>See Glaze Lab sessions</a>
             </article>
           </div>
         </section>

@@ -1,7 +1,10 @@
 "use client";
 import { useEffect, useState, type FormEvent } from "react";
+import posthog from "posthog-js";
+import { useRef } from "react";
 import Link from "next/link";
 export default function ContactForm() {
+  const started = useRef(false);
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [error, setError] = useState("");
   const [projectFocus, setProjectFocus] = useState("");
@@ -30,7 +33,12 @@ export default function ContactForm() {
     finally { window.clearTimeout(timeout); }
   }
   if (status === "sent") return <div className="n-contact-form n-form-success" role="status"><span className="n-eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><h2>Thank you.<br /><em>We’re glad you reached out.</em></h2><p>Your inquiry has been sent. Nitin will review the details and follow up using the email you provided.</p><button className="n-btn n-btn-dark" onClick={() => { setStatus("idle"); setProjectFocus(""); setSelectedPackage(""); setSelectedServices([]); }}>Send another inquiry</button></div>;
-  return <form className="n-contact-form" onSubmit={submit}>
+  return <form className="n-contact-form" onSubmit={submit} onChange={() => {
+    if (started.current || !/(^|\.)nanhuinteractive\.dev$/.test(window.location.hostname)) return;
+    started.current = true;
+    const project = new URLSearchParams(location.search).get("project");
+    posthog.capture("project_contact_start", { project: project && /^[a-z0-9-]{1,60}$/.test(project) ? project : "direct" });
+  }}>
     {projectFocus && <div className="n-field n-project-focus">
       <label htmlFor="project-focus">Project focus</label>
       <input id="project-focus" name="projectFocus" value={projectFocus} maxLength={120}

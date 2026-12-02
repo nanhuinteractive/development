@@ -28,6 +28,12 @@ function PostHogPageviewContent() {
       if (searchParams && searchParams.toString()) {
         url = url + `?${searchParams.toString()}`;
       }
+      const projectRoute = pathname.match(/^\/(case-studies|portfolio|concepts)\/([a-z0-9-]+)(?:\/([^/]+))?\/?$/);
+      if (projectRoute) {
+        const [, area, project, section] = projectRoute;
+        const demo = area === "concepts" || section === "experience";
+        if (demo || !section) posthog.capture(demo ? "project_demo_open" : "project_visit", { project, area });
+      }
       posthog.capture("$pageview", {
         $current_url: url,
       });
