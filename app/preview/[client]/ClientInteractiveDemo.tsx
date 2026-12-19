@@ -166,7 +166,7 @@ export default function ClientInteractiveDemo({ clientName }: Props) {
                 type="button"
                 className="h-11 px-6 rounded-full border border-white/20 text-white text-xs font-medium hover:bg-white/10 transition-colors"
               >
-                Schedule Interactive Demo
+                Start by email
               </button>
             </div>
 

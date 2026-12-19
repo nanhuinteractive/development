@@ -287,7 +287,7 @@ export default function FounderVoiceNote({ className = "", variant = "card" }: F
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 rounded-full bg-[#20241f] px-4 py-2 text-xs font-medium text-white transition-all hover:bg-[#3c4730] hover:shadow-sm"
         >
-          <span>Send Nitin a WhatsApp Note</span>
+          <span>Send a WhatsApp note</span>
           <ArrowRight className="h-3.5 w-3.5" />
         </a>
 
@@ -295,7 +295,7 @@ export default function FounderVoiceNote({ className = "", variant = "card" }: F
           href="/contact?package=Founding%20Sprint"
           className="inline-flex items-center gap-1.5 text-xs font-medium text-[#444a40] hover:text-[#20241f] underline underline-offset-4 decoration-[#729b22]"
         >
-          <span>Book a 48-Hour Sprint Spot</span>
+          <span>Claim a sprint spot</span>
         </Link>
       </div>
 

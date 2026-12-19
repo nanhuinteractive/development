@@ -84,7 +84,7 @@ export default async function ClientPreviewPage({ params }: Props) {
               className="inline-flex items-center gap-1.5 rounded-full bg-[#25D366]/20 border border-[#25D366]/40 text-[#54eb8c] px-3.5 py-1.5 text-xs font-medium hover:bg-[#25D366]/30 transition-all"
             >
               <MessageCircle className="w-3.5 h-3.5" />
-              <span>Chat on WhatsApp</span>
+              <span>Send a WhatsApp note</span>
             </a>
 
             <Link
@@ -183,7 +183,7 @@ export default async function ClientPreviewPage({ params }: Props) {
                 Want to tweak this concept?
               </h3>
               <p className="text-sm text-neutral-300 leading-relaxed mb-6">
-                Send your notes or specific section requests directly to Nitin. We can adjust the copy, swap layout directions, or schedule a 15-minute screen review.
+                Send your notes or specific section requests directly to Nitin. We can adjust the copy, swap layout directions, or follow up via email or a quick WhatsApp voice note.
               </p>
 
               <div className="space-y-3">

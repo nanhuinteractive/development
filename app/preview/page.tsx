@@ -95,7 +95,7 @@ export default function PreviewHubPage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 rounded-full bg-[#20241f] text-white px-3.5 py-1.5 font-medium hover:bg-[#3c4730] transition-all"
             >
-              <span>WhatsApp Founder</span>
+              <span>Send a WhatsApp note</span>
               <ArrowRight className="w-3 h-3" />
             </a>
           </div>
@@ -224,7 +224,7 @@ export default function PreviewHubPage() {
               nanhuinteractive.dev
             </a>
             <a href="https://nanhuinteractive.dev/contact" className="hover:text-[#20241f] underline underline-offset-4">
-              Book a Sprint Spot
+              Claim a sprint spot
             </a>
           </div>
         </div>
