@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
-const APP_SLUGS = new Set(["fit60", "nanhufx", "qr-maker", "runlit"]);
+const APP_SLUGS = new Set(["fit60", "nanhufx", "qr-maker", "runlit", "nanhunights"]);
 
 const SEO_SLUGS = new Set([
   "native-ios-apps",

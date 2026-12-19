@@ -26,7 +26,7 @@ const FAQS: FAQItem[] = [
   },
   {
     question: "What happens after launch?",
-    answer: "A focused 30-day post-launch support window is included for production issues and minor implementation fixes. Ongoing care starts from $149/month when needed."
+    answer: "Every website includes 30 days of support and one free revision in the first month after launch. The optional $149/month care plan includes two revisions per month. All communication is via email or WhatsApp."
   }
 ];
 

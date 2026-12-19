@@ -154,7 +154,7 @@ export default function Pricing() {
         </div>
         <div>
           <span>Optional care plan</span>
-          <strong>from $149/month</strong>
+          <strong>$149/month · Two revisions per month</strong>
         </div>
         <div>
           <span>Hosting & paid tools</span>

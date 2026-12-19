@@ -25,6 +25,43 @@ export interface AppAsset {
 
 export const APPS_DATA: AppAsset[] = [
   {
+    slug: "nanhunights",
+    name: "Nanhu Nights",
+    tagline: "100 illustrated bedtime stories & sleep sounds for ages 3–8.",
+    description: "Curl up and read an illustrated picture book aloud, or let one of two narrators tell the story with word highlighting and gentle sleep sounds. Built for iPhone and iPad, offline-ready with no ads or subscriptions.",
+    longDescription: "A sleepy fox watches the moon. A little star can’t fall asleep. Nanhu Nights brings 100 illustrated bedtime stories to iPhone and iPad for children ages 3–8. All 100 books and both narrators live on-device for offline bedtime reading anywhere. Start with 4 free books and unlock the Full Bookshelf with a single one-time purchase behind a parent gate.",
+    price: 0,
+    hoursSaved: 260,
+    buildStatus: "iOS & iPadOS · Ages 3–8",
+    techStack: ["SwiftUI", "AVFoundation", "iCloud Sync", "StoreKit 2", "Offline Audio"],
+    features: [
+      "100 illustrated bedtime stories for ages 3–8",
+      "Two built-in narrators with adjustable reading speed",
+      "Synchronized word highlighting & auto page-turning",
+      "Multiple reader shelves with favorites & private iCloud sync",
+      "Ambient sleep sounds with fade-out bedtime timer",
+      "4 free stories + single Full Bookshelf unlock behind a parent gate"
+    ],
+    acquisitionStatus: "Available",
+    verifiedRevenue: false,
+    icon: "/apps/nanhunights/icon.webp",
+    includedItems: [
+      "100 illustrated bedtime storybooks",
+      "Dual on-device voice narration & word highlighting",
+      "Ambient sleep soundscapes with sleep timer",
+      "Private iCloud reader shelf sync"
+    ],
+    growthOpportunities: [
+      "Seasonal bedtime story collections",
+      "Additional regional narrator voices",
+      "App Store family & kids showcase features"
+    ],
+    knownDependencies: [
+      "Apple Developer Program Membership ($99/year)"
+    ],
+    technicalOverview: "Native universal iOS and iPadOS SwiftUI experience bundling all 100 illustrated books and dual voice narrations on-device for instant offline playback, paired with private CloudKit reader-profile sync and StoreKit 2 one-time unlock behind a parent gate."
+  },
+  {
     slug: "qr-maker",
     name: "QR Maker",
     tagline: "Dynamic QR Code iOS Utility & Widget.",

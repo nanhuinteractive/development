@@ -11,7 +11,7 @@ interface Props {
 }
 
 export async function generateStaticParams() {
-  return APPS_DATA.map((app) => ({
+  return APPS_DATA.filter((app) => app.slug !== "nanhunights").map((app) => ({
     slug: app.slug,
   }));
 }

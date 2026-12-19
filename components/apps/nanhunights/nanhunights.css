@@ -1,0 +1,122 @@
+/* Nanhu Nights — Nocturnal Storybook Theme */
+.n-apps-theme .nn-shell {
+  --nn-night: #070b18;
+  --nn-navy: #0d152a;
+  --nn-card: #121c36;
+  --nn-card-hover: #182547;
+  --nn-border: rgba(212, 224, 255, 0.11);
+  --nn-gold: #f6d277;
+  --nn-gold-soft: rgba(246, 210, 119, 0.16);
+  --nn-lavender: #9b8cf5;
+  --nn-lavender-soft: rgba(155, 140, 245, 0.16);
+  --nn-cream: #faf4e4;
+  --nn-muted: #a6b3d1;
+  background: radial-gradient(1200px 640px at 80% -5%, rgba(65, 89, 173, 0.24), transparent 62%),
+    radial-gradient(900px 560px at 12% 18%, rgba(121, 95, 206, 0.16), transparent 60%),
+    linear-gradient(180deg, #070b18 0%, #0b1224 45%, #080d1b 100%);
+  color: var(--nn-cream);
+  font-family: var(--font-dm-sans), var(--font-inter), sans-serif;
+  position: relative;
+  overflow-x: clip;
+}
+
+.n-apps-theme .nn-shell .rounded-3xl {
+  border-radius: 1.5rem;
+}
+
+.n-apps-theme .nn-shell .rounded-2xl {
+  border-radius: 1rem;
+}
+
+.n-apps-theme .nn-shell h1,
+.n-apps-theme .nn-shell h2,
+.n-apps-theme .nn-shell h3 {
+  letter-spacing: -0.025em;
+}
+
+.n-apps-theme .nn-shell .nn-serif {
+  font-family: var(--font-instrument-serif), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.n-apps-theme .nn-shell :is(a, button) svg.lucide-arrow-right,
+.n-apps-theme .nn-shell :is(a, button) svg.lucide-arrow-up-right {
+  display: inline-block;
+}
+
+.n-apps-theme .nn-shell select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='m3 5 4 4 4-4' fill='none' stroke='%23faf4e4' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+
+.nn-card-surface {
+  background: linear-gradient(160deg, rgba(21, 32, 62, 0.85) 0%, rgba(12, 19, 39, 0.92) 100%);
+  border: 1px solid rgba(212, 224, 255, 0.12);
+  box-shadow: 0 20px 55px rgba(3, 6, 16, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+}
+
+.nn-gold-glow {
+  box-shadow: 0 0 42px rgba(246, 210, 119, 0.2), 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+@keyframes nn-twinkle {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes nn-float-slow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes nn-firefly {
+  0% {
+    opacity: 0;
+    transform: translate(0px, 16px) scale(0.7);
+  }
+  30% {
+    opacity: 0.85;
+  }
+  70% {
+    opacity: 0.65;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(12px, -34px) scale(1.1);
+  }
+}
+
+.nn-twinkle {
+  animation: nn-twinkle var(--twinkle-dur, 4.5s) ease-in-out infinite;
+  animation-delay: var(--twinkle-delay, 0s);
+}
+
+.nn-float-slow {
+  animation: nn-float-slow 7s ease-in-out infinite;
+}
+
+.nn-firefly {
+  animation: nn-firefly var(--ff-dur, 7s) ease-in-out infinite;
+  animation-delay: var(--ff-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nn-twinkle,
+  .nn-float-slow,
+  .nn-firefly {
+    animation: none !important;
+  }
+}

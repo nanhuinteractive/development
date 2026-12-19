@@ -45,6 +45,6 @@ export const faqs = [
   ["How long does a website take?", "Typical timelines range from 1–2 weeks for Foundation to 4–6 weeks for Flagship. Your final schedule depends on scope, content readiness, integrations, and review turnaround."],
   ["Will I own the website and source code?", "Yes. Your project includes source code and a documented handover after the agreed payments are complete. You can continue with the studio or take the project to another developer."],
   ["Can you redesign my existing website?", "Absolutely. We can review your current site, identify what should stay, and redesign the experience around your goals. Share the current URL in your project inquiry."],
-  ["What happens after launch?", "Every package includes 30 days of post-launch support. Ongoing maintenance is available separately, with care plans starting at $149 per month."],
+  ["What happens after launch?", "Every website includes 30 days of support and one free revision in the first month after launch. The optional $149/month care plan includes two revisions per month. All communication is via email or WhatsApp."],
   ["How are invoices issued and paid?", "After you approve the written scope and quote, we email a private invoice in USD, GBP, or EUR with payment instructions and your invoice reference. Milestone terms and due dates follow your signed scope and invoice."],
 ];
