@@ -19,7 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const paths = [
     "/services", "/process", "/payments", "/standards", "/guarantee", "/contact",
-    "/case-studies", "/concepts", "/blog", "/privacy", "/terms", "/refund-policy",
+    "/concepts", "/blog", "/privacy", "/terms", "/refund-policy",
     ...portfolioPaths,
     ...serviceBriefs.map(servicePath),
     ...projects.map(project => "/case-studies/" + project.slug),

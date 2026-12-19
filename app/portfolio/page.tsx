@@ -1,36 +1,24 @@
-import { LeadWork } from "@/components/studio/LeadWork";
-import Header from "@/components/site/Header";
-import Footer from "@/components/site/Footer";
-import { WorkGrid } from "@/components/agency/WorkGrid";
-import styles from "@/components/agency/Agency.module.css";
-import { cards } from "@/lib/cards";
+import { pageMetadata } from "@/lib/agency";
+import { PageShell, PageHero, ContactBlock } from "@/components/studio/Shared";
+import UnifiedPortfolio from "@/components/studio/UnifiedPortfolio";
 
-export const metadata = {
-  title: "Interactive Project Portfolio — 20 Concepts | Nanhu Interactive",
-  description:
-    "Explore twenty independently branded, interactive web applications by industry, city, or business need. Try complete booking, product configuration, and studio workflows.",
-};
+export const metadata = pageMetadata(
+  "/portfolio",
+  "Work & Portfolio — SaaS & Studio Concepts",
+  "Explore 36 Nanhu Interactive design concepts across B2B SaaS, interactive product workflows, hospitality, commerce, and advisory — starting with Northstar Security and RelayOps.",
+);
 
-export default function Directory() {
+export default function PortfolioPage() {
   return (
-    <div className={styles.agency}>
-      <Header />
-      <main id="main-content">
-        <header className={styles.directoryIntro}>
-          <div className={styles.bound}>
-            <p className={styles.kicker}>NANHU INTERACTIVE · THE STUDIO PORTFOLIO</p>
-            <h1>
-              What should your website <em>help someone do?</em>
-            </h1>
-            <p className={styles.lead}>
-              Explore three studio selections, then browse twenty interactive portfolio projects.
-            </p>
-            <LeadWork />
-          </div>
-        </header>
-        <WorkGrid cards={cards} directory />
-      </main>
-      <Footer />
-    </div>
+    <PageShell>
+      <PageHero
+        eyebrow="WORK & PORTFOLIO · 36 CONCEPTS"
+        title="Work &"
+        accent="Portfolio."
+        description="SaaS concepts first — followed by interactive web applications and studio explorations across hospitality, commerce, and advisory. Every project is built with real code."
+      />
+      <UnifiedPortfolio />
+      <ContactBlock />
+    </PageShell>
   );
 }

@@ -17,10 +17,8 @@ export default function Footer() {
         </div>
         <div className="n-footer-links">
           <span>EXPLORE</span>
-          <Link href="/case-studies">Selected work</Link>
-          <Link href="/portfolio">Interactive portfolio (20 concepts)</Link>
+          <Link href="/portfolio">Work &amp; Portfolio (36 concepts)</Link>
           <Link href="/services">Services &amp; pricing</Link>
-          <Link href="/concepts">Studio concepts</Link>
           <Link href="/about">The studio</Link>
           <Link href="/blog">Journal</Link>
         </div>
