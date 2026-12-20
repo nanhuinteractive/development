@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState, useSyncExternalStore, type TouchEvent } from "react";
 import {
-  categories, collection, facebook, featured, image, instagram, looks, maps, phone,
+  categories, collection, facebook, featured, image, instagram, looks, maps, mobile, phone, whatsapp,
   type Category, type Item,
 } from "./catalog";
 import s from "./shop.module.css";
@@ -53,6 +53,21 @@ function Brand() {
     <a className={s.brand} href="#home" aria-label="Trendy Gift Shop home">
       <Image src={image("emblem.webp")} alt="" width={49} height={51} unoptimized />
       <span>Trendy Gift Shop</span>
+    </a>
+  );
+}
+
+function WhatsApp({ item, compact = false }: { item?: string; compact?: boolean }) {
+  const label = item ? "Ask on WhatsApp" : "WhatsApp";
+  return (
+    <a className={compact ? s.chatIcon : s.chat} href={whatsapp(item)} {...external}
+      aria-label={compact ? "Chat on WhatsApp" : undefined} title={compact ? "Chat on WhatsApp" : undefined}>
+      <svg viewBox="0 0 24 24" width={compact ? 23 : 20} height={compact ? 23 : 20} aria-hidden="true">
+        <path fill="none" stroke="currentColor" strokeLinejoin="round"
+          d="M3.9 17.1a9.5 9.5 0 1 1 3.3 3.1L2.4 21.6z" />
+        <path fill="currentColor" d="M8.4 6.7c-.6 0-1.8 1.3-1.8 2.8 0 2.4 3.6 7 8.1 7.9 1.3.2 3.2-.8 3.2-2.5 0-.3-.1-.4-.4-.6l-2.4-1.1c-.3-.1-.5-.1-.7.2l-1.1 1.3c-.2.2-.4.1-.7 0a9.8 9.8 0 0 1-3.3-3.1c-.2-.3-.1-.5.1-.7l.9-1.1c.2-.2.1-.5 0-.8l-.9-2c-.2-.4-.5-.3-1-.3Z" />
+      </svg>
+      {!compact && label}
     </a>
   );
 }
@@ -111,6 +126,7 @@ function Header({ count, onSaved, browse }: { count: number; onSaved: () => void
             <Heart size={23} />
             {count > 0 && <span>{count}</span>}
           </a>
+          <WhatsApp compact />
           <a className={s.call} href={phone} aria-label="Call the store">
             <Phone size={17} /><span>Call store</span>
           </a>
@@ -126,6 +142,8 @@ function Header({ count, onSaved, browse }: { count: number; onSaved: () => void
               {label}<ArrowUpRight size={19} />
             </a>
           ))}
+          <a className={s.mobileCall} href={phone}>Call the store <Phone size={18} /></a>
+          <a className={s.mobileCall} href={mobile}>Call (346) 871-9422 <Phone size={18} /></a>
         </nav>
       </div>
     </header>
@@ -214,9 +232,13 @@ function Visit() {
           <div><dt>Monday – Friday</dt><dd>9:30 AM – 7 PM</dd></div>
           <div><dt>Saturday – Sunday</dt><dd>11 AM – 5 PM</dd></div>
         </dl>
+        <div className={s.numbers}>
+          <a href={phone}><Phone size={16} /> (713) 975-7300</a>
+          <a href={mobile}><Phone size={16} /> (346) 871-9422</a>
+        </div>
         <div className={s.actions}>
           <a href={maps} className={s.primary} {...external}>Get directions <ArrowUpRight size={19} /></a>
-          <a className={s.under} href={phone}><Phone size={17} /> (713) 975-7300</a>
+          <WhatsApp />
         </div>
       </div>
     </section>
@@ -286,7 +308,7 @@ export default function Boutique() {
             <p>Tap the heart on a style to save it here for your visit.</p>
             <button type="button" className={s.primary} onClick={all}>Browse all styles <ArrowRight size={18} /></button>
           </div>}
-          <p className={s.note}>Looking for a specific style or size? <a href={phone}>Call to check availability</a></p>
+          <p className={s.note}>Looking for a specific style or size? <a href={phone}>Call us</a> or <a href={whatsapp()} {...external}>ask on WhatsApp</a>.</p>
         </section>
         <section id="lookbook" className={s.lookbook}>
           <div className={s.sectionTop}>
@@ -334,10 +356,14 @@ export default function Boutique() {
                   onClick={() => toggleFavorite(product.file)}>
                   <Heart size={18} />{saved.includes(product.file) ? "Saved to favorites" : "Save to favorites"}
                 </button>
-                <a className={s.primary} href={phone}><Phone size={17} />Call for availability</a>
-                <a className={s.under} href="#visit" onClick={() => modal.current?.close()}>Visit the store <ArrowRight size={17} /></a>
+                <WhatsApp item={product.name} />
+                <div className={s.contactLinks}>
+                  <a className={s.under} href={phone}><Phone size={16} />Call store</a>
+                  <a className={s.under} href="#visit" onClick={() => modal.current?.close()}>Visit the store <ArrowRight size={17} /></a>
+                </div>
               </> : <>
                 <Arrows change={changeLook} label="look" />
+                <WhatsApp item={look?.name} />
                 <a className={s.under} href={instagram} {...external}>View Instagram <ArrowUpRight size={17} /></a>
               </>}
             </div>

@@ -37,14 +37,25 @@
 .brand span { font: 400 clamp(30px, 2.42vw, 42px)/1 var(--display); letter-spacing: -.038em; }
 .nav { display: flex; grid-column: 2; grid-row: 1; gap: clamp(24px, 2.8vw, 52px); }
 .nav a { position: relative; padding-block: 12px; font-size: 14px; font-weight: 500; }
-.nav svg, .menu { display: none; }
+.nav svg, .menu, .mobileCall { display: none; }
 .nav a[aria-current], .nav a:hover, .heartLink:hover { color: var(--red); }
 .nav a::after {
   content: ""; position: absolute; inset: auto 0 5px; height: 1.5px; background: currentColor;
   transform: scaleX(0); transform-origin: left; transition: transform .25s;
 }
 .nav a[aria-current]::after, .nav a:hover::after { transform: scaleX(1); }
-.tools { display: flex; grid-column: 3; justify-self: end; align-items: center; gap: 17px; }
+.tools { display: flex; grid-column: 3; justify-self: end; align-items: center; gap: 12px; }
+.chatIcon, .chat {
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 100px; color: white; background: #08764d;
+}
+.chatIcon { width: 43px; height: 43px; }
+.chat { gap: 8px; min-height: 52px; padding: 0 22px; font-size: 15px; font-weight: 600; white-space: nowrap; }
+.chatIcon:hover, .chat:hover { background: #045639; }
+.contactLinks, .numbers { display: flex; gap: 0 22px; flex-wrap: wrap; }
+.numbers { margin: 0 0 16px; }
+.numbers a { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; font-weight: 500; min-height: 44px; }
+.numbers a:hover { color: var(--red); text-decoration: underline; text-underline-offset: 4px; }
 .heartLink, .top, .favorite, .close, .plus, .arrows button {
   display: grid; place-items: center; border-radius: 50%; width: 44px; height: 44px;
 }
@@ -167,7 +178,7 @@
 .details .kicker, .panel .kicker { color: var(--red); }
 .details h2 { margin: 16px 0 22px; }
 .details address { font-size: clamp(17px, 1.38vw, 25px); font-style: normal; }
-.hours { border-block: 1px solid var(--line); padding: 18px 0; margin: 25px 0 28px; max-width: 425px; font-size: 15px; }
+.hours { border-block: 1px solid var(--line); padding: 18px 0; margin: 25px 0 8px; max-width: 425px; font-size: 15px; }
 .hours div { display: flex; justify-content: space-between; gap: 12px; }
 .hours div + div { margin-top: 9px; }
 .hours dd { color: var(--muted); }
@@ -213,6 +224,7 @@
   .nav { gap: 22px; }
   .tools { gap: 9px; }
   .call { padding: 0 18px; }
+  .chat { min-height: 48px; padding: 0 17px; font-size: 14px; }
   .intro { padding-right: 2.5vw; }
   .intro h1 { font-size: 9.75vw; }
   .intro p { max-width: 22em; }
@@ -242,6 +254,7 @@
   .nav a { padding: 16px 0; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); font-size: 17px; }
   .nav a::after { content: none; }
   .nav svg { display: block; }
+  .nav a.mobileCall { display: flex; color: var(--red); }
   .intro { padding-block: 38px; }
   .intro p { font-size: 15px; max-width: 20em; }
   .intro .primary { font-size: 13px; padding: 0 16px; gap: 9px; }
@@ -269,7 +282,7 @@
   .brand span { font-size: 27px; }
   .brand img { width: 37px; }
   .tools { gap: 6px; }
-  .call { width: 38px; height: 38px; padding: 0; }
+  .call, .chatIcon { width: 38px; height: 38px; padding: 0; }
   .call span { display: none; }
   .hero { display: flex; flex-direction: column; }
   .intro { width: 100%; padding: 36px var(--edge) 33px; text-align: center; }
@@ -302,7 +315,7 @@
   .itemText { padding-top: 10px; font-size: 15px; gap: 3px; }
   .itemText svg { width: 17px; }
   .note { font-size: 14px; line-height: 1.7; margin-top: 28px; }
-  .note a { display: block; }
+  .note { text-wrap: balance; }
   .lookbook .sectionTop { gap: 4px; margin-bottom: 15px; }
   .looks {
     display: flex; overflow-x: auto; overscroll-behavior-inline: contain;
@@ -316,7 +329,7 @@
   .storeImage { min-height: 0; aspect-ratio: 1.45; }
   .details { padding: 0; }
   .details h2 { margin: 13px 0 15px; }
-  .hours { max-width: none; margin: 21px 0 24px; font-size: 14px; }
+  .hours { max-width: none; margin: 21px 0 6px; font-size: 14px; }
   .footer { display: grid; grid-template-columns: auto auto 1fr; gap: 6px 20px; padding: 24px var(--edge); }
   .footer .brand { grid-column: span 2; }
   .top { grid-area: 1 / 3; justify-self: end; }
@@ -333,6 +346,11 @@
   .panelContent .arrows { margin: 8px 0; }
 }
 @media (max-width: 470px) {
+  .call { display: none; }
+  .chatIcon { width: 42px; height: 42px; }
+  .numbers { justify-content: space-between; gap: 0 8px; }
+  .contactLinks { gap: 0 15px; }
+  .details .chat { padding-inline: 14px; gap: 6px; }
   .counter { display: none; }
   .intro { padding-block: 31px; }
   .intro p { font-size: 14px; }
@@ -342,6 +360,8 @@
   .details .primary { padding-inline: 17px; gap: 10px; }
 }
 @media (max-width: 375px) {
+  .numbers a { gap: 4px; font-size: 13px; }
+  .details .chat { padding-inline: 11px; font-size: 13px; }
   .brand span { font-size: 24px; }
   .brand img { width: 33px; }
   .tools { gap: 1px; }

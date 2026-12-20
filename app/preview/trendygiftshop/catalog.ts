@@ -2,6 +2,14 @@ export const instagram = "https://www.instagram.com/trendygiftshop.houston/";
 export const facebook = "https://www.facebook.com/profile.php?id=61572647595204";
 export const maps = "https://maps.app.goo.gl/b9SJEad4bgbzYTSz5";
 export const phone = "tel:+17139757300";
+const mobileDigits = "13468719422";
+export const mobile = `tel:+${mobileDigits}`;
+export function whatsapp(itemName?: string) {
+  const message = itemName
+    ? `Hi Trendy Gift Shop! I'm interested in ${itemName}. Could you let me know the price and availability?`
+    : "Hi Trendy Gift Shop! I have a question about your collection.";
+  return `https://wa.me/${mobileDigits}?text=${encodeURIComponent(message)}`;
+}
 export const image = (file: string) => `/trendygiftshop/${file}`;
 
 export const categories = ["All", "Club heels", "Dress heels", "Fragrances"] as const;
