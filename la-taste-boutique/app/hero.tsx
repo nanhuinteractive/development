@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import BoutiqueLink from "./boutique-link";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { useRef, useState } from "react";
 import { BoutiqueGallery } from "./gallery";
@@ -86,7 +86,7 @@ export default function Hero() {
               <h1>{slide.line}<br />{slide.lead}<em>{slide.accent}</em></h1>
               <p>{slide.description}</p>
             </div>
-            <Link className="action light" href={slide.href}>{slide.action}<ArrowRight aria-hidden="true" /></Link>
+            <BoutiqueLink className="action light" href={slide.href}>{slide.action}<ArrowRight aria-hidden="true" /></BoutiqueLink>
           </div>
         </div>
         <div className="slider-controls">
