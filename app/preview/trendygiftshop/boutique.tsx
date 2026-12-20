@@ -57,7 +57,7 @@ function Brand() {
   );
 }
 
-function Header({ count, onSaved }: { count: number; onSaved: () => void }) {
+function Header({ count, onSaved, browse }: { count: number; onSaved: () => void; browse: () => void }) {
   const [active, setActive] = useState("home");
   const [open, setOpen] = useState(false);
   const header = useRef<HTMLElement>(null);
@@ -121,7 +121,8 @@ function Header({ count, onSaved }: { count: number; onSaved: () => void }) {
         </div>
         <nav id="shop-navigation" className={s.nav} data-open={open} aria-label="Main">
           {links.map(([id, label]) => (
-            <a key={id} href={"#" + id} aria-current={active === id ? "location" : undefined}>
+            <a key={id} href={"#" + id} aria-current={active === id ? "location" : undefined}
+              onClick={id === "collection" ? browse : undefined}>
               {label}<ArrowUpRight size={19} />
             </a>
           ))}
@@ -249,7 +250,7 @@ export default function Boutique() {
 
   return (
     <div id="home" className={s.shop}>
-      <Header count={saved.length} onSaved={() => setFilter("Favorites")} />
+      <Header count={saved.length} onSaved={() => setFilter("Favorites")} browse={all} />
       <main>
         <Hero showItem={item => open({ item })} browse={all} />
         <section id="collection" className={s.collection}>
