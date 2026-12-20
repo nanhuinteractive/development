@@ -7,7 +7,21 @@ const sizes = {
   desktop: {viewport:{width:1440,height:900}},
   mobile: {...devices['Pixel 7'],viewport:{width:390,height:844}},
 };
-const test = async (device, options) => {
+// Test the public build only once its new native anchor is visible.
+const probe = await browser.newPage();
+const deadline = Date.now()+300000;
+let live = false;
+while(Date.now()<deadline) {
+  try {
+    await probe.goto(url,{waitUntil:'domcontentloaded',timeout:15000});
+    if(await probe.locator('header .visit-nav a').getAttribute('href',{timeout:3000})==='#visit') {live=true;break}
+  } catch {}
+  await new Promise(resolve=>setTimeout(resolve,8000));
+}
+await probe.close();
+assert(live,'Updated navigation was not served by the preview host yet.');
+console.log('Running checks against',url);
+const test = async (device, options, suite) => {
   const ctx = await browser.newContext({...options, locale:'en-US'});
   const page = await ctx.newPage();
   page.setDefaultTimeout(6500);
@@ -37,7 +51,7 @@ const test = async (device, options) => {
   const hit = async (name,scope)=>activate(btn(name,scope));
   const follow = async (name,scope)=>activate(link(name,scope));
   const dest = async route=>{
-    await page.waitForURL(url+route,{timeout:10000});
+    await page.waitForURL(url+route,{timeout:10000});await page.waitForLoadState("load");
     await loc(route.startsWith('/collections')?'main .pieces':'main .hero').waitFor();
     assert.equal(await loc('dialog[open]').count(),0);
   };
@@ -76,18 +90,19 @@ const test = async (device, options) => {
     await follow(name,mobile?nav('Mobile'):loc('header'));
   };
   const contact={phone:'tel:+17135200027',email:'mailto:info@latasteboutique.com',facebook:'https://www.facebook.com/LaTasteBoutique/',maps:'https://maps.app.goo.gl/iXG9Yc3kMaZpLX8s8'};
-  const href=async(el,value)=>{assert.equal(await el.getAttribute('href'),value);await el.click({trial:true});passed++};
+  const href=async(el,value)=>{assert.equal(await el.getAttribute('href'),value);await (mobile?el.tap({trial:true}):el.click({trial:true}));passed++};
   const email=async(el,names)=>{
     const u=new URL(await el.getAttribute('href'));
     assert.equal(u.protocol+u.pathname,contact.email);
     for(const n of names)assert(u.searchParams.get('body').includes(n));
     assert.equal(u.searchParams.get('subject'),names.length===1?names[0]:'My La Taste favorites');
-    await el.click({trial:true});passed++;
+    await (mobile?el.tap({trial:true}):el.click({trial:true}));passed++;
   };
   const ready = async route=>{await go(route);await page.waitForLoadState('networkidle',{timeout:3500}).catch(()=>{});await fits()};
   const close=async scope=>{await hit('Close',scope);await scope.waitFor({state:'hidden'})};
   const dialog=name=>role('dialog',name);
   const zoom=async (scope=page)=>{const image=scope.locator('img').first();await image.scrollIntoViewIfNeeded(); await page.waitForFunction(el=>el.complete&&el.naturalWidth>0,await image.elementHandle(),{timeout:4800})};
+  if(suite==='links'){
   await check('check six pages and all rendered link targets',async()=>{
     for(const route of ['',...groups.map(g=>routeFor(g[1]))]){
       await ready(route);
@@ -167,11 +182,149 @@ const test = async (device, options) => {
     await ready('/collections/pottery');await hit('Search the boutique');await role('searchbox','Search pieces').fill('qwertyzzz');await follow('Explore Collections',dialog('Search the boutique'));await dest('/collections');
     await ready('/collections/home');await hit('Favorites (0)');await follow('Explore Collections',dialog('Your favorites'));await dest('/collections');
   });
-  console.log(device,'page errors',JSON.stringify(errors.slice(0,8)));
+  } else if(suite==='dialogs'){
+  await check('gallery all nine photos, both arrows, wrap, links and close',async()=>{
+    await ready('');
+    const gallery=dialog('La Taste photo gallery');
+    await hit('View boutique photos',loc('.hero'));
+    const titles=['Inside La Taste','Pottery by Sylvie','Fragonard’s Belle d’Amour','The Fragonard shelves','Mistral bath and body','At the candy counter','A morning on Rice Boulevard','A look through the window','2417 Rice Boulevard'];
+    for(let i=0;i<9;i++){
+      await role('heading',titles[i],gallery).waitFor();await zoom(gallery);await fits();
+      await href(gallery.getByRole('link'),[0,1,2,6].includes(i)?contact.facebook:contact.maps);
+      await hit('Next photo',gallery);
+    }
+    await role('heading',titles[0],gallery).waitFor();
+    await hit('Previous photo',gallery);await role('heading',titles[8],gallery).waitFor();
+    await page.keyboard.press('ArrowRight');await role('heading',titles[0],gallery).waitFor();
+    await page.keyboard.press('ArrowLeft');await role('heading',titles[8],gallery).waitFor();
+    await hit('Close gallery');await gallery.waitFor({state:'hidden'});
+    await hit('View boutique photos',loc('#visit'));await role('heading',titles[8],gallery).waitFor();
+    await page.keyboard.press('Escape');await gallery.waitFor({state:'hidden'});
+    for(const i of [1,2]){
+      await hit('Next slide'); await hit('View boutique photos',loc('.hero'));
+      await role('heading',titles[i],gallery).waitFor();await hit('Close gallery');
+    }
+  });
+  await check('all 12 detail buttons, inquiries, calls and hearts',async()=>{
+    await ready('/collections');
+    const cards=loc('.piece'); assert.equal(await cards.count(),12);
+    for(let i=0;i<12;i++){
+      const card=cards.nth(i);
+      const name=(await card.locator('.piece-name').textContent()).trim();
+      await hit('View '+name,card);
+      const details=dialog(name);
+      await role('heading',name,details).waitFor();await zoom(details);await fits();
+      await email(link('Email the Boutique',details),[name]);
+      await href(details.locator('.phone'),contact.phone);
+      await hit('Save '+name+' to favorites',details);
+      await btn('Remove '+name+' from favorites',details).waitFor();
+      await close(details);
+      await hit('Remove '+name+' from favorites',card);
+      await btn('Save '+name+' to favorites',card).waitFor();
+    }
+    await btn('Favorites (0)').waitFor();
+  });
+  await check('empty favorites CTA',async()=>{
+    await ready('');
+    await hit('Favorites (0)');await follow('Explore Collections',dialog('Your favorites'));await dest('/collections');
+  });
+  await check('search, unmatched entry, empty CTA',async()=>{
+    await ready(''); await hit('Search the boutique');
+    const drawer=dialog('Search the boutique');
+    const input=role('searchbox','Search pieces',drawer);
+    await input.fill('L\'Occitane');await btn('View L’Occitane Gift Sets',drawer).waitFor();
+    await input.fill('Fragonard');await btn('View Fleur de Citronnier',drawer).waitFor();
+    await input.fill('qqxxunknown');await drawer.getByText('0 matches').waitFor();
+    await follow('Explore Collections',drawer);await dest('/collections');
+  });
+  await check('search to detail, return, hearts and persistence',async()=>{
+    await ready('');
+    const first='Wildflower Teapot',second='Colorful Taper Candles';
+    const drawer=dialog('Search the boutique');
+    await hit('Search the boutique');const input=role('searchbox','Search pieces',drawer);
+    await input.fill('Wildflower');await hit('Save '+first+' to favorites',drawer);
+    await input.fill('candles');await hit('View '+second,drawer);
+    await hit('Save '+second+' to favorites',dialog(second));await close(dialog(second));assert.equal(await input.inputValue(),'candles');
+    await close(drawer);await btn('Favorites (2)').waitFor();
+    await page.reload({waitUntil:'load'});await hit('Favorites (2)');
+    const fav=dialog('Your favorites');
+    await email(link('Email My List to La Taste',fav),[first,second]);await hit('View '+first,fav);
+    await page.keyboard.press('Escape');await dialog(first).waitFor({state:'hidden'});
+    await hit('Remove '+first+' from favorites',fav);await email(link('Email My List to La Taste',fav),[second]);
+    await hit('Remove '+second+' from favorites',fav);await close(fav);
+    await btn('Favorites (0)').waitFor();
+  });
+  await check('category product buttons',async()=>{
+    for(const [,slug] of groups.slice(0,4)){
+      await ready(routeFor(slug));const cards=loc('.piece');
+      for(let i=0;i<3;i++){
+        const card=cards.nth(i);const name=(await card.locator('.piece-name').textContent()).trim();
+        await hit('Save '+name+' to favorites',card);await hit('Remove '+name+' from favorites',card);
+        await hit('View '+name,card);await role('heading',name,dialog(name)).waitFor();await close(dialog(name));
+      }
+    }
+  });
+  } else {
+  await check('all search results, saving, and list removal',async()=>{
+    await ready('');
+    await hit('Search the boutique');
+    const search=dialog('Search the boutique');
+    const results=search.locator('li');
+    assert.equal(await results.count(),12);
+    const names=[];
+    for(let i=0;i<12;i++){
+      const row=results.nth(i);
+      const name=(await row.locator('button.result').getAttribute('aria-label')).slice(5);
+      names.push(name);
+      await hit('View '+name,row);await close(dialog(name));
+      await hit('Save '+name+' to favorites',row);
+    }
+    await close(search);
+    await follow('View All Collections');await dest('/collections');
+    await hit('Favorites (12)');
+    const fav=dialog('Your favorites');
+    await email(link('Email My List to La Taste',fav),names);
+    for(const name of names){
+      await hit('View '+name,fav);await close(dialog(name));await hit('Remove '+name+' from favorites',fav);
+    }
+    await close(fav);
+    await btn('Favorites (0)').waitFor();
+  });
+  await check('keyboard gallery, slider and overlay dismissal',async()=>{
+    await ready('');
+    await btn('Next slide').focus();await page.keyboard.press('ArrowRight');
+    await link('Explore Pottery').waitFor();
+    await page.keyboard.press('ArrowLeft');await link('Explore Collections').waitFor();
+    await hit('View boutique photos',loc('.hero'));await page.keyboard.press('Escape');
+    await loc('dialog[open]').waitFor({state:'hidden'});
+    await hit('Search the boutique');await page.keyboard.press('Escape');await loc('dialog[open]').waitFor({state:'hidden'});
+    if(!mobile){
+      await hit('Favorites (0)');await dialog('Your favorites').waitFor();
+      await page.mouse.click(25,220);await loc('dialog[open]').waitFor({state:'hidden'});
+    }
+  });
+  if(mobile)await check('compact phone 360px',async()=>{
+    await page.setViewportSize({width:360,height:740});
+    await ready('');await mainLink('Visit Us');await expectAnchor('visit');
+    await hit('View boutique photos',loc('#visit'));await fits();await hit('Previous photo');await fits();await hit('Close gallery');
+    await ready('/collections');await hit('View Sylvie’s Painted Pottery');
+    await fits();await close(dialog('Sylvie’s Painted Pottery'));
+    await page.setViewportSize(options.viewport);
+  });
+  if(!mobile)for(const target of ['maps','facebook']){
+    const ext=await ctx.newPage();
+    try {
+      const res=await ext.goto(contact[target],{waitUntil:'domcontentloaded',timeout:16000});
+      console.log('external',target,res?.status(),(await ext.title()).slice(0,100),ext.url().split('?')[0].slice(0,145));
+    }catch(e){console.log('external',target,e.message.slice(0,125))}
+    await ext.close();
+  }
+  }
+  console.log(device,suite,'actions',passed,'page errors',JSON.stringify(errors.slice(0,8)));
   if(errors.length) process.exitCode=1;
   await ctx.close();
 };
 try {
-  const run = await Promise.allSettled(Object.entries(sizes).map(args=>test(...args)));
+  const run = await Promise.allSettled(Object.entries(sizes).flatMap(([device,options])=>['links','dialogs','extras'].map(suite=>test(device,options,suite))));
   for(const result of run) if(result.status==='rejected') {console.error(result.reason); process.exitCode=1;}
 } finally {await browser.close()}
