@@ -1,0 +1,23 @@
+name: La Taste browser checks
+on:
+  push:
+    branches: [qa/lataste-navigation-c66302a]
+permissions:
+  contents: read
+jobs:
+  navigation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: la-taste-boutique/tests
+      - name: Install isolated browser tests
+        run: |
+          cd la-taste-boutique/tests
+          npm init -y
+          npm install --no-save --ignore-scripts --no-audit --no-fund playwright@1.56.1
+          npx playwright install chromium
+      - name: Desktop and mobile
+        run: node la-taste-boutique/tests/navigation.mjs
