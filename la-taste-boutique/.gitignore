@@ -1,0 +1,10 @@
+.next/
+node_modules/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.vercel/
+.DS_Store
+La-Taste-Preview.html
+Deploy-La-Taste.command
+out/

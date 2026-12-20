@@ -13,6 +13,9 @@ const eslintConfig = defineConfig([
     "build/**",
     "next-env.d.ts",
     "scratch/**",
+    "la-taste-boutique/.next/**",
+    "la-taste-boutique/out/**",
+    "public/latasteboutique/**",
   ]),
 ]);
 

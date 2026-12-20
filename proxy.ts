@@ -51,6 +51,17 @@ export function proxy(request: NextRequest) {
   }
 
   if (isPreviewSubdomain) {
+    // Serve only this client’s exported pages. Files with extensions bypass the proxy.
+    if (lowerPath === "/preview/latasteboutique") {
+      url.pathname = "/latasteboutique";
+      return NextResponse.redirect(url);
+    }
+    if (/^\/latasteboutique(?:\/collections(?:\/[a-z0-9-]+)?)?$/i.test(pathname)) {
+      url.pathname = lowerPath === "/latasteboutique" ? "/latasteboutique/index.html" : lowerPath + ".html";
+      const response = NextResponse.rewrite(url);
+      response.headers.set("X-Robots-Tag", "noindex, nofollow");
+      return response;
+    }
     if (pathname === "/" || pathname === "") {
       url.pathname = "/preview";
       return NextResponse.rewrite(url);

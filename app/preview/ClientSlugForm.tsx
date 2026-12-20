@@ -11,6 +11,11 @@ export default function ClientSlugForm() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const clean = slug.trim().toLowerCase().replace(/[^a-z0-9-_]/g, "-");
+    if (clean === "latasteboutique") {
+      // The boutique has its own Next.js runtime and needs a document navigation.
+      window.location.assign("https://preview.nanhuinteractive.dev/latasteboutique");
+      return;
+    }
     if (clean) {
       router.push(`/preview/${clean}`);
     }

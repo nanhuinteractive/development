@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "npm run build:lataste && next build",
+    "build:lataste": "node scripts/build-lataste.mjs",
     "start": "next start",
     "lint": "eslint",
     "build:review": "node scripts/build-review.mjs"
