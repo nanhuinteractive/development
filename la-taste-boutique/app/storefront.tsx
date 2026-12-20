@@ -77,6 +77,12 @@ export function Storefront({ children }: { children: ReactNode }) {
   );
 }
 
+export function StoryLink({ className, onClick }: { className?: string; onClick?: () => void }) {
+  // Let the browser scroll even when the URL already ends in #story.
+  const home = usePathname() === "/" ? "" : process.env.NEXT_PUBLIC_LA_TASTE_BASE || "/";
+  return <a className={className} href={`${home}#story`} onClick={onClick}>Our Story</a>;
+}
+
 function Header({ show, count }: { show: (panel: Panel) => void; count: number }) {
   const [expanded, setExpanded] = useState(false);
   const pathname = usePathname();
@@ -116,7 +122,7 @@ function Header({ show, count }: { show: (panel: Panel) => void; count: number }
               <CollectionLinks close={() => setExpanded(false)} />
             </div>
           </div>
-          <Link className="nav-link" href="/#story">Our Story</Link>
+          <StoryLink className="nav-link" />
         </nav>
         <button aria-label="Open menu" className="icon-button menu-trigger" onClick={() => show("menu")}><Menu /></button>
         <Wordmark />
@@ -150,7 +156,7 @@ function MobileMenu({ close }: { close: () => void }) {
     <nav className="mobile-nav" aria-label="Mobile">
       <Link href="/#top" onClick={close}>Home</Link>
       <div className="mobile-groups"><CollectionLinks close={close} /></div>
-      <Link href="/#story" onClick={close}>Our Story</Link>
+      <StoryLink onClick={close} />
       <Link href="/#visit" onClick={close}>Visit Us</Link>
       <a className="phone" href={boutique.telephone}><Phone size={16} /> {boutique.phone}</a>
     </nav>

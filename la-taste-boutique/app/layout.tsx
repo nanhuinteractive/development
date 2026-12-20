@@ -7,7 +7,7 @@ import "@fontsource/instrument-serif/latin-400-italic.css";
 import "./globals.css";
 import { Wordmark } from "./brand";
 import { boutique } from "./catalog";
-import { Storefront } from "./storefront";
+import { Storefront, StoryLink } from "./storefront";
 
 export const metadata: Metadata = {
   title: { default: "La Taste | French Boutique in Rice Village, Houston", template: "%s | La Taste Houston" },
@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Wordmark />
             <nav aria-label="Footer">
               <Link href="/collections">Collections</Link>
-              <Link href="/#story">Our Story</Link>
+              <StoryLink />
               <Link href="/#visit">Visit Us</Link>
               <a href={boutique.facebook} target="_blank" rel="noopener noreferrer">Facebook <ArrowUpRight size={15} /></a>
             </nav>
