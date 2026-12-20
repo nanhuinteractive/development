@@ -1,4 +1,4 @@
-import Link from "next/link";
+import BoutiqueLink from "../boutique-link";
 import { ArrowRight } from "lucide-react";
 import { collections, pieces, type Collection } from "../catalog";
 import { PieceCard } from "../storefront";
@@ -13,10 +13,10 @@ export default function CollectionPage({ category }: { category?: Collection }) 
       </div>
       <p>{category?.description ?? "A guide to the French goods you’ll find in our Rice Village boutique."}</p>
       <nav className="filters" aria-label="Collection">
-        <Link href="/collections" aria-current={!category ? "page" : undefined}>All</Link>
+        <BoutiqueLink href="/collections" aria-current={!category ? "page" : undefined}>All</BoutiqueLink>
         {collections.map((group) => (
-          <Link href={`/collections/${group.slug}`} key={group.slug}
-            aria-current={group === category ? "page" : undefined}>{group.name}</Link>
+          <BoutiqueLink href={`/collections/${group.slug}`} key={group.slug}
+            aria-current={group === category ? "page" : undefined}>{group.name}</BoutiqueLink>
         ))}
       </nav>
       <div className="pieces">
@@ -24,7 +24,7 @@ export default function CollectionPage({ category }: { category?: Collection }) 
       </div>
       <div className="catalog-end">
         <p>Photographed at La Taste. Our selection changes, so please ask about current availability.</p>
-        <Link href="/#visit" className="underlink">Plan Your Visit <ArrowRight /></Link>
+        <BoutiqueLink href="/#visit" className="underlink">Plan Your Visit <ArrowRight /></BoutiqueLink>
       </div>
     </section>
   );

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import BoutiqueLink from "./boutique-link";
 import { ArrowRight, ArrowUpRight, MapPin, Phone, Mail } from "lucide-react";
 import { boutique, collections } from "./catalog";
 import { Sprig } from "./brand";
@@ -17,15 +17,15 @@ export default function Home() {
         </div>
         <div className="categories">
           {collections.map((group) => (
-            <Link className="category" href={`/collections/${group.slug}`} key={group.slug}>
+            <BoutiqueLink className="category" href={`/collections/${group.slug}`} key={group.slug}>
               <div className="crop">
                 <Image src={photoUrl(group.slug)} width={group.width} height={group.height} alt={group.alt} unoptimized />
               </div>
               <h3>{group.name}<ArrowRight aria-hidden="true" /></h3>
-            </Link>
+            </BoutiqueLink>
           ))}
         </div>
-        <Link href="/collections" className="underlink">View All Collections <ArrowRight /></Link>
+        <BoutiqueLink href="/collections" className="underlink">View All Collections <ArrowRight /></BoutiqueLink>
       </section>
       <section id="story" className="story">
         <div className="split frame">

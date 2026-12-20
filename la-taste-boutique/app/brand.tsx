@@ -1,11 +1,11 @@
-import Link from "next/link";
+import BoutiqueLink from "./boutique-link";
 
 export function Wordmark() {
   return (
-    <Link className="wordmark" href="/#top" aria-label="La Taste French Boutique home">
+    <BoutiqueLink className="wordmark" href="/#top" aria-label="La Taste French Boutique home">
       <span>La Taste</span>
       <small>French Boutique</small>
-    </Link>
+    </BoutiqueLink>
   );
 }
 

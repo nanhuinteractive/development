@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
+import BoutiqueLink from "./boutique-link";
 import { usePathname } from "next/navigation";
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowRight, ChevronDown, Heart, Mail, MapPin, Menu, Phone, Search, X } from "lucide-react";
@@ -77,12 +77,6 @@ export function Storefront({ children }: { children: ReactNode }) {
   );
 }
 
-export function StoryLink({ className, onClick }: { className?: string; onClick?: () => void }) {
-  // Let the browser scroll even when the URL already ends in #story.
-  const home = usePathname() === "/" ? "" : process.env.NEXT_PUBLIC_LA_TASTE_BASE || "/";
-  return <a className={className} href={`${home}#story`} onClick={onClick}>Our Story</a>;
-}
-
 function Header({ show, count }: { show: (panel: Panel) => void; count: number }) {
   const [expanded, setExpanded] = useState(false);
   const pathname = usePathname();
@@ -114,7 +108,7 @@ function Header({ show, count }: { show: (panel: Panel) => void; count: number }
     <header className="site-header">
       <div className="header-content frame">
         <nav className="primary-nav" aria-label="Main">
-          <Link className="nav-link" href="/#top" aria-current={pathname === "/" ? "page" : undefined}>Home</Link>
+          <BoutiqueLink className="nav-link" href="/#top" aria-current={pathname === "/" ? "page" : undefined}>Home</BoutiqueLink>
           <div ref={menu} className="dropdown">
             <button className="nav-link" ref={trigger} aria-expanded={expanded} aria-controls="collection-menu"
               onClick={() => setExpanded(!expanded)}>Collections <ChevronDown size={15} /></button>
@@ -122,7 +116,7 @@ function Header({ show, count }: { show: (panel: Panel) => void; count: number }
               <CollectionLinks close={() => setExpanded(false)} />
             </div>
           </div>
-          <StoryLink className="nav-link" />
+          <BoutiqueLink href="/#story" className="nav-link">Our Story</BoutiqueLink>
         </nav>
         <button aria-label="Open menu" className="icon-button menu-trigger" onClick={() => show("menu")}><Menu /></button>
         <Wordmark />
@@ -132,7 +126,7 @@ function Header({ show, count }: { show: (panel: Panel) => void; count: number }
             <Heart />{count > 0 && <span className="count">{count}</span>}
           </button>
           <div className="visit-nav">
-            <Link href="/#visit" className="nav-link"><MapPin size={19} />Visit Us</Link>
+            <BoutiqueLink href="/#visit" className="nav-link"><MapPin size={19} />Visit Us</BoutiqueLink>
           </div>
         </div>
       </div>
@@ -144,9 +138,9 @@ function CollectionLinks({ close }: { close: () => void }) {
   return (
     <>
       {collections.map((group) => (
-        <Link key={group.slug} href={`/collections/${group.slug}`} onClick={close}>{group.name}</Link>
+        <BoutiqueLink key={group.slug} href={`/collections/${group.slug}`} onClick={close}>{group.name}</BoutiqueLink>
       ))}
-      <Link className="all-link" href="/collections" onClick={close}>All Collections <ArrowRight size={17} /></Link>
+      <BoutiqueLink className="all-link" href="/collections" onClick={close}>All Collections <ArrowRight size={17} /></BoutiqueLink>
     </>
   );
 }
@@ -154,10 +148,10 @@ function CollectionLinks({ close }: { close: () => void }) {
 function MobileMenu({ close }: { close: () => void }) {
   return (
     <nav className="mobile-nav" aria-label="Mobile">
-      <Link href="/#top" onClick={close}>Home</Link>
+      <BoutiqueLink href="/#top" onClick={close}>Home</BoutiqueLink>
       <div className="mobile-groups"><CollectionLinks close={close} /></div>
-      <StoryLink onClick={close} />
-      <Link href="/#visit" onClick={close}>Visit Us</Link>
+      <BoutiqueLink href="/#story" onClick={close}>Our Story</BoutiqueLink>
+      <BoutiqueLink href="/#visit" onClick={close}>Visit Us</BoutiqueLink>
       <a className="phone" href={boutique.telephone}><Phone size={16} /> {boutique.phone}</a>
     </nav>
   );
@@ -240,7 +234,7 @@ function PieceList({ favorites, close }: { favorites: boolean; close: () => void
       {results.length === 0 ? (
         <div className="empty">
           {favorites ? <Heart size={34} /> : <p>We couldn’t find that. Try a different search or browse all four collections.</p>}
-          <Link className="action dark" href="/collections" onClick={close}>Explore Collections <ArrowRight /></Link>
+          <BoutiqueLink className="action dark" href="/collections" onClick={close}>Explore Collections <ArrowRight /></BoutiqueLink>
         </div>
       ) : (
         <>
